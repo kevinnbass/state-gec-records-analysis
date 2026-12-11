@@ -1,0 +1,252 @@
+{
+ "form": "timeline",
+ "mast": [
+  "mast",
+  "State Department records · USAID and the GEC"
+ ],
+ "kicker": [
+  "kick",
+  "Nov. 15 to Dec. 22, 2021: USAID, the State Department's Global Engagement Center (GEC) and the platforms"
+ ],
+ "headline": [
+  "head",
+  "A USAID question to the State Department: how to elevate content moderation issues to Facebook, Twitter and YouTube"
+ ],
+ "foot": "Source: State Department records on the Global Engagement Center, released on Senator Rand Paul's Senate page, quoted word for word; each line names its file, its page and the number printed on the page. The writers' names are blacked out on these pages: each writer is named by the title its signature prints.",
+ "key": [
+  [
+   "order",
+   "Blue: words of the State Department's GEC. Grey and red: words of USAID."
+  ]
+ ],
+ "type_px": {
+  "quote": 18.72,
+  "big": 33,
+  "who": 15.8,
+  "cardwords": 15.8,
+  "source": 13.46,
+  "date": 19.89,
+  "headline": 28,
+  "kicker": 13
+ },
+ "css": ".ed{padding:6px 4px 6px 8px}.eb{padding:5px 12px 6px 0}.qt{margin-top:3px}.qt.big{margin-top:5px;margin-bottom:6px}",
+ "rows": [
+  {
+   "did": "d1115",
+   "voice": "gec",
+   "who": [
+    "w1",
+    [
+     [
+      "k",
+      "The GEC's "
+     ],
+     [
+      "r",
+      "afme"
+     ],
+     [
+      "k",
+      ", to State's AF and USAID colleagues. The subject line:"
+     ]
+    ]
+   ],
+   "src": [
+    [
+     "State3_Part_01",
+     "429"
+    ]
+   ],
+   "items": [
+    [
+     "q",
+     "subj"
+    ],
+    [
+     "lq",
+     "bodyl",
+     [
+      [
+       "k",
+       "From the e-mail:"
+      ]
+     ],
+     "inform"
+    ]
+   ]
+  },
+  {
+   "did": "d1215a",
+   "voice": "usaid",
+   "who": [
+    "w2",
+    [
+     [
+      "k",
+      "A USAID writer, "
+     ],
+     [
+      "r",
+      "sdta"
+     ],
+     [
+      "k",
+      ", starts a thread with the GEC:"
+     ]
+    ]
+   ],
+   "src": [
+    [
+     "State2_Part_15",
+     "322"
+    ]
+   ],
+   "items": [
+    [
+     "q",
+     "spin"
+    ],
+    [
+     "k",
+     "ag",
+     [
+      [
+       "k",
+       "Two of the four lines of its rough agenda:"
+      ]
+     ]
+    ],
+    [
+     "il",
+     [
+      [
+       "q",
+       "ag1"
+      ],
+      [
+       "q",
+       "ag2"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "did": "d1215b",
+   "voice": "gec",
+   "who": [
+    "w3",
+    [
+     [
+      "k",
+      "The GEC's "
+     ],
+     [
+      "r",
+      "sate"
+     ],
+     [
+      "k",
+      ", replying in the thread:"
+     ]
+    ]
+   ],
+   "src": [
+    [
+     "State2_Part_15",
+     "321"
+    ]
+   ],
+   "items": [
+    [
+     "q",
+     "eng"
+    ]
+   ]
+  },
+  {
+   "did": "d1222a",
+   "voice": "usaid",
+   "red": "elev",
+   "big": [
+    "elev"
+   ],
+   "who": [
+    "w4line",
+    [
+     [
+      "k",
+      "A USAID writer, "
+     ],
+     [
+      "r",
+      "sdta2"
+     ],
+     [
+      "k",
+      ", to the GEC: the writer was connected to two people, names blacked out, based on a conversation related to USAID/Ethiopia and"
+     ]
+    ]
+   ],
+   "src": [
+    [
+     "State2_Part_15",
+     "317-318"
+    ]
+   ],
+   "items": [
+    [
+     "q",
+     "elev"
+    ]
+   ]
+  },
+  {
+   "did": "d1222b",
+   "voice": "gec",
+   "who": [
+    "w5",
+    [
+     [
+      "k",
+      "The GEC's "
+     ],
+     [
+      "r",
+      "plead"
+     ],
+     [
+      "k",
+      ", a contractor by the signature, answering a USAID e-mail about USAID's Information Domain Task Team on Jan. 4:"
+     ]
+    ]
+   ],
+   "src": [
+    [
+     "State2_Part_15",
+     "317"
+    ]
+   ],
+   "items": [
+    [
+     "q",
+     "jan4"
+    ],
+    [
+     "k",
+     "subjl",
+     [
+      [
+       "k",
+       "The thread's subject line:"
+      ]
+     ]
+    ],
+    [
+     "q",
+     "subj2"
+    ]
+   ]
+  }
+ ]
+}

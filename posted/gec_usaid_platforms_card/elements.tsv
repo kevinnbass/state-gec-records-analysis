@@ -1,0 +1,43 @@
+element	card	kind	text	claims	waiting	whose_words
+c1.mast01	1	mast	State Department records · USAID and the GEC	K:mast		
+c1.kicker02	1	kicker	Nov. 15 to Dec. 22, 2021: USAID, the State Department's Global Engagement Center (GEC) and the platforms	K:kick		
+c1.headline03	1	headline	A USAID question to the State Department: how to elevate content moderation issues to Facebook, Twitter and YouTube	K:head		
+c1.date04	1	date	Nov. 15, 2021	D:d1115		
+c1.cardwords05	1	cardwords	The GEC's 	K:w1		
+c1.role06	1	role	Lead for Africa and the Middle East	R:afme		
+c1.cardwords07	1	cardwords	, to State's AF and USAID colleagues. The subject line:	K:w1		
+c1.quote08	1	quote	"""Flagging for AF and USAID: Facebook's Inaction on Ethiopia Hate Speech"""	Q:subj		gec
+c1.cardwords09	1	cardwords	From the e-mail:	K:bodyl		
+c1.quote10	1	quote	"""It might inform AF’s call with Facebook today to take specific, deliberate action against a network that has been left untouched."""	Q:inform		gec
+c1.source11	1	source	State3_Part_01_pp_00001-00441.pdf, p. 429 (STATE-2025-00004-0004187)	T:State3_Part_01_pp_00001-00441.pdf:429		
+c1.date12	1	date	Dec. 15, 2021	D:d1215a		
+c1.cardwords13	1	cardwords	A USAID writer, 	K:w2		
+c1.role14	1	role	Senior Digital Technology Advisor for Field Programs Division	R:sdta		
+c1.cardwords15	1	cardwords	, starts a thread with the GEC:	K:w2		
+c1.quote16	1	quote	"""Spinning off from our conversation on Ethiopia and starting a fresh thread here."""	Q:spin		usaid
+c1.cardwords17	1	cardwords	Two of the four lines of its rough agenda:	K:ag		
+c1.quote18	1	quote	"""Recent Content Moderation Issues"""	Q:ag1		usaid
+c1.quote19	1	quote	"""Process for Engaging Tech Platforms"""	Q:ag2		usaid
+c1.source20	1	source	State2_Part_15_pp_06250-06695.pdf, p. 322 (STATE-2025-00004-0003634)	T:State2_Part_15_pp_06250-06695.pdf:322		
+c1.date21	1	date	Dec. 15, 2021	D:d1215b		
+c1.cardwords22	1	cardwords	The GEC's 	K:w3		
+c1.role23	1	role	Senior Advisor, Technology Engagement Team	R:sate		
+c1.cardwords24	1	cardwords	, replying in the thread:	K:w3		
+c1.quote25	1	quote	"""We have had regular ongoing engagements with major companies (Microsoft, Twitter, Facebook/Meta, Google/YouTube, etc.) since 2019"""	Q:eng		gec
+c1.source26	1	source	State2_Part_15_pp_06250-06695.pdf, p. 321 (STATE-2025-00004-0003633)	T:State2_Part_15_pp_06250-06695.pdf:321		
+c1.date27	1	date	Dec. 22, 2021	D:d1222a		
+c1.cardwords28	1	cardwords	A USAID writer, 	K:w4line		
+c1.role29	1	role	Senior Digital Technology Advisor for Field Programs Division	R:sdta2		
+c1.cardwords30	1	cardwords	, to the GEC: the writer was connected to two people, names blacked out, based on a conversation related to USAID/Ethiopia and	K:w4line		
+c1.quote31	1	quote	"""questions about how we elevate content moderation issues related to mis/dis/mal-information (MDM) to global technology platforms like Facebook, Twitter and YouTube."""	Q:elev		usaid
+c1.source32	1	source	State2_Part_15_pp_06250-06695.pdf, pp. 317-318 (STATE-2025-00004-0003629 and STATE-2025-00004-0003630)	T:State2_Part_15_pp_06250-06695.pdf:317 T:State2_Part_15_pp_06250-06695.pdf:318		
+c1.date33	1	date	Dec. 22, 2021	D:d1222b		
+c1.cardwords34	1	cardwords	The GEC's 	K:w5		
+c1.role35	1	role	Program Lead	R:plead		
+c1.cardwords36	1	cardwords	, a contractor by the signature, answering a USAID e-mail about USAID's Information Domain Task Team on Jan. 4:	K:w5		
+c1.quote37	1	quote	"""I plan on being part of the IDTT conversation on Jan. 4."""	Q:jan4		gec
+c1.cardwords38	1	cardwords	The thread's subject line:	K:subjl		
+c1.quote39	1	quote	"""Re: Brainstorm Session: How to Elevate Content Moderation Issues"""	Q:subj2		thread
+c1.source40	1	source	State2_Part_15_pp_06250-06695.pdf, p. 317 (STATE-2025-00004-0003629)	T:State2_Part_15_pp_06250-06695.pdf:317		
+c1.key41	1	key	Blue: words of the State Department's GEC. Grey and red: words of USAID.	K:order		
+c1.foot42	1	foot	Source: State Department records on the Global Engagement Center, released on Senator Rand Paul's Senate page, quoted word for word; each line names its file, its page and the number printed on the page. The writers' names are blacked out on these pages: each writer is named by the title its signature prints.	F:Source_State_Department_records_on_the_G		

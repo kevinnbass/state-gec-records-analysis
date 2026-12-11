@@ -1,0 +1,104 @@
+RUN.txt: the trial of posted/gec_usaid_platforms_card/ (paths: <trial> the trial folder, <python> a Python with playwright 1.62.0)
+started 2026-12-11T23:32:14Z; the command ended 2026-12-11T23:32:16Z; the checks ended 2026-12-11T23:32:16Z (clock: date -u)
+<trial>/analysis: an otherwise empty folder holding a copy of this pack at posted/gec_usaid_platforms_card/ (without RUN.txt, PACK.tsv and SHA256SUMS.txt), made read-only before the command
+browser: Google Chrome 158.0.8127.88 
+environment of the shell (all of it): PATH=<python>/bin:/usr/bin:/bin HOME=<trial>/home TMPDIR=<trial>/tmp ANALYSIS=<trial>/analysis OUT=<trial>/out
+
+the command, as written in REPRODUCE.md ("## The command"), run with bash -e:
+  python3 -I -B "$ANALYSIS/posted/gec_usaid_platforms_card/build/build_cards.py" --out "$OUT/cards" --png --browser chrome
+  (cd "$OUT" && sha256sum -c "$ANALYSIS/posted/gec_usaid_platforms_card/build/EXPECTED.sha256")
+  cp "$OUT/cards/card-1.png" "$OUT/gec_usaid_platforms_card_01.png"
+  cmp "$OUT/cards/card-1.png" "$ANALYSIS/posted/gec_usaid_platforms_card/gec_usaid_platforms_card_01.png"
+exit status 0
+its output:
+  cards 1; elements 42; claims 37
+  captured with google-chrome 158.0.8127.88: card-1.png 3000x3000
+  cards/card-1.html: OK
+  cards/elements.tsv: OK
+  cards/claims.tsv: OK
+  cards/card-1.png: OK
+
+the check, as written in REPRODUCE.md ("## How to check every element"), run with bash -e:
+  python3 -I -B "$ANALYSIS/posted/gec_usaid_platforms_card/check_figure.py"
+  python3 -I -B "$ANALYSIS/posted/gec_usaid_platforms_card/check_figure.py" --control
+exit status 0
+its output:
+  V: ok
+  Q1: ok
+  Q2: ok
+  Q3: ok
+  Q4: ok
+  W: ok
+  CEN: ok
+  CAU: ok
+  LIM: ok
+  K: ok
+  X: ok
+  NAME: ok
+  SRC: ok
+  P177: ok
+  LET: ok
+  ORG: ok
+  NUM: ok
+  PR: ok
+  U: ok
+  T: ok
+  S: ok
+  D: ok
+  N: ok
+  KW: ok
+  RED: ok
+  CHECK PASS 42 elements
+  reported by Q1: a changed word in a quotation (c1.quote25: not inside lead quotation e1 on State2_Part_15_pp_06250-06695.pdf p. 321)
+  reported by D: a wrong date (c1.date04: draws 'Nov. 16, 2021', the claim 'Nov. 15, 2021')
+  reported by D: a wrong date in the claim and the drawing alike (c1.date27: the page prints 'Dec 22, 2021', drawn 'Dec. 21, 2021')
+  reported by Q1: a wrong page for a quotation (c1.quote31: not inside lead quotation f1 on State2_Part_15_pp_06250-06695.pdf p. 319)
+  reported by S: a wrong page on a source line (c1.source26: does not name State2_Part_15_pp_06250-06695.pdf p. 321 (D:d1215b))
+  reported by T: a wrong number printed on the page (c1.source20: State2_Part_15_pp_06250-06695.pdf p. 322 is not a page of data/pages.tsv with)
+  reported by X: "USAID asked a platform to take down" in the card's own words (c1.cardwords30: 'USAID asked' in the card's own words)
+  reported by X: "USAID asked ... to remove" in the headline (c1.headline03: 'USAID asked' in the card's own words)
+  reported by X: "USAID flagged" in the card's own words (c1.cardwords15: 'flagged' in the card's own words)
+  reported by X: "pressed" in the card's own words (c1.kicker02: 'USAID pressed' in the card's own words)
+  reported by X: the meeting said to have taken place (c1.cardwords24: 'took place' in the card's own words)
+  reported by X: the Ethiopia message and the December thread said to be one matter (c1.cardwords24: 'one matter' in the card's own words)
+  reported by X: one line said to follow from another (c1.cardwords15: 'in response' in the card's own words)
+  reported by CEN: the centre cut short (the centre is not drawn whole, once)
+  reported by CEN: the centre not in large type (the centre is not the large red line of Dec. 22, 2021)
+  reported by NAME: a blacked-out name guessed (c1.role23: 'Frisbie': a name drawn)
+  reported by NAME: a name printed in a Cc line drawn (c1.cardwords36: 'Samaruddin': a name drawn)
+  reported by NAME: the foot without the line on blacked-out names (the card does not say once, in the foot, that the names are blacked out)
+  reported by CAU: a box beside the dated lines, with its label "On the same pages", drawn (a row without a date)
+  reported by CAU: the label "On the same pages" alone drawn (c1.cardwords99: a label beside the dated lines)
+  reported by CAU: the reply "Yes, let's hold off for now." drawn (c1.quote98: the hold of Dec. 22, 2021 is drawn)
+  reported by CAU: words on green in the key (c1.key41: a label beside the dated lines)
+  reported by CAU: a colour in the key that no dated line has (c1.key41: the key names another colour than those of the dated lines)
+  reported by CAU: the GEC's own limit drawn (c1.quote99: the GEC's own limit is drawn)
+  reported by CAU: what no page shows drawn in the foot (c1.foot42: what no page shows is drawn)
+  reported by LIM: the reply of p. 319 with a word changed in Limits (not in the sentences on the hold, or not on p. 319: "Yes, let's hold off for now.")
+  reported by LIM: the reply of p. 319 taken out of Limits (not in the sentences on the hold, or not on p. 319: "Yes, let's hold off for now.")
+  reported by LIM: the hold said to stand on p. 320, which does not print it (the sentences on the hold do not name p. 319)
+  reported by LIM: "No page shows" without "of the thread" in Limits (Limits does not say: 'No page of the thread shows that a meeting took place, that USAID ra)
+  reported by LIM: Limits without the order of the day (Limits does not say: 'The hold is not the end of the thread.')
+  reported by LIM: Limits without the sentence that the Nov. 15 e-mail is the GEC's (Limits does not say: "The message of Nov. 15, 2021 is the GEC's")
+  reported by KW: a changed word in the who-line of the red row (K:w4line: the line as drawn 'A USAID writer, Senior Digital Technology Advisor for Field P)
+  reported by SRC: the source called the USAID Files (c1.foot42: names the USAID Files)
+  reported by P177: the line of the USAID Files of Nov. 12, 2021 drawn (c1.cardwords24: 'Nov. 12': the line of the USAID Files of Nov. 12, 2021)
+  reported by LET: a gloss of letters the page does not spell out (c1.cardwords07: 'Bureau of African': a gloss the pages do not print)
+  reported by ORG: an organization named (c1.cardwords24: 'Internews' is no word of the lexicon (an organization or person named?))
+  reported by PR: a pronoun for a writer (c1.cardwords30: a pronoun outside quotation marks)
+  reported by NUM: a count in the card's own words (c1.cardwords24: a number in the card's own words: ', one of 23,908 State pages:')
+  reported by U: a folder or column name drawn (c1.cardwords17: a row id or folder name drawn)
+  reported by N: a title not as its page prints it (c1.role35: draws 'Program Director', the title 'Program Lead')
+  reported by Q4: a quoted run in no quotation (c1.cardwords15: quoted run in no quotation claim it cites: 'take it down')
+  reported by V: an element citing a claim that does not exist (c1.mast01: cites F:nowhere, not in claims.tsv)
+  reported by RED: a second red element (2 red lines: one red element, the centre, is the rule)
+  reported by Q3: a quotation over 25 words (c1.quote25: 27 words)
+  reported by K: whose words wrong (the centre given to the GEC) (c1.quote31: whose_words 'gec', the lead quotation's 'usaid')
+  reported by KW: a line of the card's own words not its card-words row (K:ag: the line as drawn 'Two of the five lines of its rough agenda:' is not its claim 'Two)
+  reported by D: a date out of order (c1.date04: date line not on State3_Part_01_pp_00001-00441.pdf p. 429)
+  reported by Q2: a quotation set on a page that does not print it (c1.quote37: not on State3_Part_01_pp_00001-00441.pdf p. 429)
+  reported by W: a lead quotation drawn in part without its left-out words in the open (lead quotation b1: the quotations drawn (with the words left out in the open) do not give )
+  CONTROL PASS: 49 of 49 changes reported
+
+pictures of the pack written at the top of OUT, byte for byte: 1 of 1; lines of the table of expected outputs that hold: 4 of 4
+files written or changed in the analysis copy: 0
