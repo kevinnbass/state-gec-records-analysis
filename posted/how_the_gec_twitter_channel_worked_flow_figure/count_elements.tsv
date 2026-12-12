@@ -1,0 +1,86 @@
+id	kind	text	font	size_px	x0	y0	x1	y1	rests_on
+H1.1	headline	How the channel worked: Twitter's answer to each of	bold	104	110	110	2716	214	
+H1.2	headline	the 21 State Department e-mails, on the pages read	bold	104	110	229	2636	333	
+H2.1	subhead	The State Department's Global Engagement Center (GEC) and Twitter, in their own e-mails. Bars: what the pages read show Twitter writing back to	regular	42	110	360	2842	402	
+H2.2	subhead	each e-mail the State Department sent; the e-mails Twitter wrote first stand apart. Strip: each message on the day its header prints. Sorting and band	regular	42	110	413	2877	455	
+H2.3	subhead	names are this figure's own. Messages dated Jan. 20, 2021 to Oct. 27, 2022.	regular	42	110	466	1540	508	
+F1.1	foot	Source: State Department records released on Senator Rand Paul's Senate page; the file and page stand beside each day, and the rows behind each bar and each mark are listed with the	regular	33	110	2712	2846	2745	
+F1.2	foot	figure's data. Picture pages, read by eye: State3_Part_03 pp. 215, 251-252, 289; the rest are text pages, also read on the image.	regular	33	110	2754	1990	2787	
+F2.1	foot	The three lines on the meetings are not among the messages counted. State Department writers' names are blacked out on the pages; no hours are drawn. GEC: the State Department's	regular	33	110	2806	2816	2839	
+F2.2	foot	Global Engagement Center, charged by law with countering foreign propaganda. Twitter here is the company as it stood on each day. Red type: this figure's emphasis.	regular	33	110	2848	2538	2881	
+B1.name.1	band_name	The standing meetings	bold	66	110	563	829	629	this figure's own band name
+B1.q1.who.1	who	May 26, 2021  ·  State Department writer	bold	35	110	652	769	687	M1 C04 State3_Part_03 pp. 251-252
+B1.q1.who.2	who	(name blacked out), GEC Technology Engagement	bold	35	110	697	947	732	M1 C04 State3_Part_03 pp. 251-252
+B1.q1.who.3	who	Team  ·  State3_Part_03 pp. 251-252	bold	35	110	742	689	777	M1 C04 State3_Part_03 pp. 251-252
+B1.q1.quote.1	quote	"""I wanted to circle back about getting"	regular	50	110	793	926	843	M1 C04 State3_Part_03 pp. 251-252 (M1)
+B1.q1.quote.2	quote	some time for the next recurring	regular	50	110	853	852	903	M1 C04 State3_Part_03 pp. 251-252 (M1)
+B1.q1.quote.3	quote	"30-minute meeting."""	regular	50	110	913	589	963	M1 C04 State3_Part_03 pp. 251-252 (M1)
+B1.q2.who.1	who	Jan. 18, 2022  ·  Neema Guliani, Twitter  ·	bold	35	1057	652	1729	687	M2 C06 State3_Part_11 p. 173
+B1.q2.who.2	who	State3_Part_11 p. 173	bold	35	1057	697	1404	732	M2 C06 State3_Part_11 p. 173
+B1.q2.quote.1	quote	"""In terms of the quarterly meetings,"	regular	50	1057	748	1875	798	M2 C06 State3_Part_11 p. 173 (M2)
+B1.q2.quote.2	quote	we had our last meeting at the end of	regular	50	1057	808	1880	858	M2 C06 State3_Part_11 p. 173 (M2)
+B1.q2.quote.3	quote	"December."""	regular	50	1057	868	1316	918	M2 C06 State3_Part_11 p. 173 (M2)
+B1.q3.who.1	who	March 24, 2022  ·  State Department writer	bold	35	2003	652	2698	687	M3 C07 State3_Part_03 p. 289
+B1.q3.who.2	who	(name blacked out), GEC Technology Engagement	bold	35	2003	697	2841	732	M3 C07 State3_Part_03 p. 289
+B1.q3.who.3	who	Team  ·  State3_Part_03 p. 289	bold	35	2003	742	2493	777	M3 C07 State3_Part_03 p. 289
+B1.q3.quote.1	quote	"""I also want to provide a quick overview"	regular	50	2003	793	2877	843	M3 C07 State3_Part_03 p. 289 (M3)
+B1.q3.quote.2	quote	of some of the topics that I know will be	regular	50	2003	853	2873	903	M3 C07 State3_Part_03 p. 289 (M3)
+B1.q3.quote.3	quote	raised by GEC colleagues on the line	regular	50	2003	913	2826	963	M3 C07 State3_Part_03 p. 289 (M3)
+B1.q3.quote.4	quote	for our Twitter<>GEC Quarterly	regular	50	2003	973	2733	1023	M3 C07 State3_Part_03 p. 289 (M3)
+B1.q3.quote.5	quote	"today."""	regular	50	2003	1033	2171	1083	M3 C07 State3_Part_03 p. 289 (M3)
+B2.title.1	panel_title	Twitter's answer to each of the 21 State Department e-mails, on the pages read	bold	66	110	1145	2571	1211	the panel title as passed for these records
+B2.note.1	panel_note	(this figure's own sorting)	regular	42	110	1224	576	1266	words as passed for these records
+B2.bar1.label.1	bar_label	no answer on a page read	regular	56	110	1319	761	1375	L05 L08 L10 L12 L15 L22 L24 L25 L26 L27
+B2.bar1.bar	bar	10		0	1710	1303	2710	1399	L05 L08 L10 L12 L15 L22 L24 L25 L26 L27
+B2.bar1.num	bar_number	10	bold	120	2738	1284	2871	1404	L05 L08 L10 L12 L15 L22 L24 L25 L26 L27
+B2.bar2.label.1	bar_label	Twitter writes that it has passed it on, or will	regular	56	110	1441	1187	1497	L06 L13 L16 L17 L18 L19 L21 L23
+B2.bar2.bar	bar	8		0	1710	1425	2510	1521	L06 L13 L16 L17 L18 L19 L21 L23
+B2.bar2.num	bar_number	8	bold	120	2538	1406	2605	1526	L06 L13 L16 L17 L18 L19 L21 L23
+B2.bar3.label.1	bar_label	Twitter writes that the flagged account was suspended	regular	56	110	1563	1455	1619	L07
+B2.bar3.bar	bar	1		0	1710	1547	1810	1643	L07
+B2.bar3.num	bar_number	1	bold	120	1838	1528	1905	1648	L07
+B2.bar4.label.1	bar_label	Twitter asks the State Department for the specific accounts	regular	56	110	1685	1570	1741	L20
+B2.bar4.bar	bar	1		0	1710	1669	1810	1765	L20
+B2.bar4.num	bar_number	1	bold	120	1838	1650	1905	1770	L20
+B2.bar5.label.1	bar_label	Twitter explains its labelling	regular	56	110	1807	788	1863	L09
+B2.bar5.bar	bar	1		0	1710	1791	1810	1887	L09
+B2.bar5.num	bar_number	1	bold	120	1838	1772	1905	1892	L09
+B3.name.1	band_name	2 e-mails Twitter wrote first, each following up on a meeting	bold	66	110	1931	1979	1997	the heading as passed for these records
+B3.q1.who.1	who	July 14, 2021  ·  Neema Guliani, Twitter  ·  State3_Part_03 p. 215	bold	35	110	2020	1152	2055	W1 L11 State3_Part_03 p. 215
+B3.q1.quote.1	quote	"""1. This account which your team flag was suspended:"""	regular	50	110	2071	1366	2121	W1 L11 State3_Part_03 p. 215 (W1)
+B3.q2.who.1	who	Oct. 27, 2021  ·  Neema Guliani, Twitter  ·  State3_Part_07 p. 158	bold	35	1530	2020	2570	2055	W2 L14 State3_Part_07 p. 158
+B3.q2.quote.1	quote	"""Did you have any additional information about these"	regular	50	1530	2071	2699	2121	W2 L14 State3_Part_07 p. 158 (W2)
+B3.q2.quote.2	quote	"accounts beyond what was mentioned in the article?"""	regular	50	1530	2131	2707	2181	W2 L14 State3_Part_07 p. 158 (W2)
+B4.label.1	count_label	23 messages read on the released pages that raise accounts, reports or events with the other side (this figure's own sorting), Feb. 4, 2021 to	regular	44	110	2243	2845	2287	the count in its one passed form, word for word
+B4.label.2	count_label	July 11, 2022: 21 from the State Department to Twitter, 2 from Twitter to the State Department. Answers to them are not counted. Not a	regular	44	110	2299	2831	2343	the count in its one passed form, word for word
+B4.label.3	count_label	complete list.	regular	44	110	2355	367	2399	the count in its one passed form, word for word
+B4.mark.L05	mark	L05 2021-02-04 State Department		0	171.2	2435	178.2	2545	L05 2021-02-04
+B4.mark.L06	mark	L06 2021-04-06 State Department		0	434.1	2435	441.1	2545	L06 2021-04-06
+B4.mark.L07	mark	L07 2021-04-12 State Department		0	459.9	2435	466.9	2545	L07 2021-04-12
+B4.mark.L08	mark	L08 2021-04-20 State Department		0	489.4	2435	496.4	2545	L08 2021-04-20
+B4.mark.L09	mark	L09 2021-04-20 State Department		0	499.4	2435	506.4	2545	L09 2021-04-20
+B4.mark.L10	mark	L10 2021-05-10 State Department		0	580.6	2435	587.6	2545	L10 2021-05-10
+B4.mark.L11	mark	L11 2021-07-14 Twitter		0	860.8	2435	867.8	2545	L11 2021-07-14
+B4.mark.L12	mark	L12 2021-09-10 State Department		0	1110.7	2435	1117.7	2545	L12 2021-09-10
+B4.mark.L13	mark	L13 2021-10-20 State Department		0	1283.2	2435	1290.2	2545	L13 2021-10-20
+B4.mark.L14	mark	L14 2021-10-27 Twitter		0	1313.3	2435	1320.3	2545	L14 2021-10-27
+B4.mark.L15	mark	L15 2021-12-22 State Department		0	1554.7	2435	1561.7	2545	L15 2021-12-22
+B4.mark.L16	mark	L16 2022-01-04 State Department		0	1610.7	2435	1617.7	2545	L16 2022-01-04
+B4.mark.L17	mark	L17 2022-01-14 State Department		0	1653.8	2435	1660.8	2545	L17 2022-01-14
+B4.mark.L18	mark	L18 2022-02-01 State Department		0	1731.4	2435	1738.4	2545	L18 2022-02-01
+B4.mark.L19	mark	L19 2022-02-08 State Department		0	1761.6	2435	1768.6	2545	L19 2022-02-08
+B4.mark.L20	mark	L20 2022-02-25 State Department		0	1834.8	2435	1841.8	2545	L20 2022-02-25
+B4.mark.L21	mark	L21 2022-02-27 State Department		0	1843.5	2435	1850.5	2545	L21 2022-02-27
+B4.mark.L22	mark	L22 2022-04-04 State Department		0	1998.6	2435	2005.6	2545	L22 2022-04-04
+B4.mark.L23	mark	L23 2022-05-02 State Department		0	2119.3	2435	2126.3	2545	L23 2022-05-02
+B4.mark.L24	mark	L24 2022-06-03 State Department		0	2257.2	2435	2264.2	2545	L24 2022-06-03
+B4.mark.L25	mark	L25 2022-06-17 State Department		0	2317.6	2435	2324.6	2545	L25 2022-06-17
+B4.mark.L26	mark	L26 2022-06-27 State Department		0	2360.7	2435	2367.7	2545	L26 2022-06-27
+B4.mark.L27	mark	L27 2022-07-11 State Department		0	2421.0	2435	2428.0	2545	L27 2022-07-11
+B4.tick.2021-04-01	tick	April 2021	regular	42	321	2577	511	2619	calendar tick
+B4.tick.2021-07-01	tick	July 2021	regular	42	718	2577	898	2619	calendar tick
+B4.tick.2021-10-01	tick	Oct. 2021	regular	42	1114	2577	1296	2619	calendar tick
+B4.tick.2022-01-01	tick	Jan. 2022	regular	42	1509	2577	1694	2619	calendar tick
+B4.tick.2022-04-01	tick	April 2022	regular	42	1895	2577	2084	2619	calendar tick
+B4.tick.2022-07-01	tick	July 2022	regular	42	2292	2577	2471	2619	calendar tick
+B4.tick.2022-10-01	tick	Oct. 2022	regular	42	2687	2577	2869	2619	calendar tick

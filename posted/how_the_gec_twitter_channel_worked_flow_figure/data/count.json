@@ -1,0 +1,338 @@
+{
+ "size": 3000,
+ "margin": 110,
+ "ink": "#111111",
+ "grey": "#5a5a5a",
+ "red": "#c0141c",
+ "party": {
+  "state": "#1f3a68",
+  "twitter": "#0a87ad"
+ },
+ "line": "#8f9aab",
+ "headline": {
+  "size": 104,
+  "text": "How the channel worked: Twitter's answer to each of the 21 State Department e-mails, on the pages read",
+  "red": [
+   "Twitter's answer"
+  ]
+ },
+ "subhead": {
+  "size": 42,
+  "text": "The State Department's Global Engagement Center (GEC) and Twitter, in their own e-mails. Bars: what the pages read show Twitter writing back to each e-mail the State Department sent; the e-mails Twitter wrote first stand apart. Strip: each message on the day its header prints. Sorting and band names are this figure's own. Messages dated Jan. 20, 2021 to Oct. 27, 2022."
+ },
+ "quote_size": 50,
+ "who_size": 35,
+ "band_size": 66,
+ "gap": 44,
+ "meetings_name": "The standing meetings",
+ "bars": {
+  "title": "Twitter's answer to each of the 21 State Department e-mails, on the pages read",
+  "note": "(this figure's own sorting)",
+  "label_width": 1560,
+  "label_size": 56,
+  "unit_px": 100,
+  "bar_h": 96,
+  "bar_gap": 26,
+  "num_size": 120,
+  "bar": "#0a87ad",
+  "grey_bar": "#b4b4b4",
+  "bars": [
+   {
+    "label": "no answer on a page read",
+    "n": 10,
+    "rows": "L05 L08 L10 L12 L15 L22 L24 L25 L26 L27",
+    "grey": true
+   },
+   {
+    "label": "Twitter writes that it has passed it on, or will",
+    "n": 8,
+    "rows": "L06 L13 L16 L17 L18 L19 L21 L23",
+    "grey": false
+   },
+   {
+    "label": "Twitter writes that the flagged account was suspended",
+    "n": 1,
+    "rows": "L07",
+    "grey": false
+   },
+   {
+    "label": "Twitter asks the State Department for the specific accounts",
+    "n": 1,
+    "rows": "L20",
+    "grey": false
+   },
+   {
+    "label": "Twitter explains its labelling",
+    "n": 1,
+    "rows": "L09",
+    "grey": false
+   }
+  ]
+ },
+ "twitter_first_name": "2 e-mails Twitter wrote first, each following up on a meeting",
+ "strip": {
+  "label": "23 messages read on the released pages that raise accounts, reports or events with the other side (this figure's own sorting), Feb. 4, 2021 to July 11, 2022: 21 from the State Department to Twitter, 2 from Twitter to the State Department. Answers to them are not counted. Not a complete list.",
+  "state_run": "21 from the State Department to Twitter",
+  "twitter_run": "2 from Twitter to the State Department",
+  "label_size": 44,
+  "axis_from": "2021-01-20",
+  "axis_to": "2022-10-27",
+  "inset": 0,
+  "mark_h": 110,
+  "mark_w": 7,
+  "pair_gap": 3,
+  "tick_size": 42,
+  "ticks": [
+   {
+    "day": "2021-04-01",
+    "label": "April 2021"
+   },
+   {
+    "day": "2021-07-01",
+    "label": "July 2021"
+   },
+   {
+    "day": "2021-10-01",
+    "label": "Oct. 2021"
+   },
+   {
+    "day": "2022-01-01",
+    "label": "Jan. 2022"
+   },
+   {
+    "day": "2022-04-01",
+    "label": "April 2022"
+   },
+   {
+    "day": "2022-07-01",
+    "label": "July 2022"
+   },
+   {
+    "day": "2022-10-01",
+    "label": "Oct. 2022"
+   }
+  ],
+  "marks": [
+   {
+    "row": "L05",
+    "day": "2021-02-04",
+    "writer": "State Department"
+   },
+   {
+    "row": "L06",
+    "day": "2021-04-06",
+    "writer": "State Department"
+   },
+   {
+    "row": "L07",
+    "day": "2021-04-12",
+    "writer": "State Department"
+   },
+   {
+    "row": "L08",
+    "day": "2021-04-20",
+    "writer": "State Department"
+   },
+   {
+    "row": "L09",
+    "day": "2021-04-20",
+    "writer": "State Department"
+   },
+   {
+    "row": "L10",
+    "day": "2021-05-10",
+    "writer": "State Department"
+   },
+   {
+    "row": "L11",
+    "day": "2021-07-14",
+    "writer": "Twitter"
+   },
+   {
+    "row": "L12",
+    "day": "2021-09-10",
+    "writer": "State Department"
+   },
+   {
+    "row": "L13",
+    "day": "2021-10-20",
+    "writer": "State Department"
+   },
+   {
+    "row": "L14",
+    "day": "2021-10-27",
+    "writer": "Twitter"
+   },
+   {
+    "row": "L15",
+    "day": "2021-12-22",
+    "writer": "State Department"
+   },
+   {
+    "row": "L16",
+    "day": "2022-01-04",
+    "writer": "State Department"
+   },
+   {
+    "row": "L17",
+    "day": "2022-01-14",
+    "writer": "State Department"
+   },
+   {
+    "row": "L18",
+    "day": "2022-02-01",
+    "writer": "State Department"
+   },
+   {
+    "row": "L19",
+    "day": "2022-02-08",
+    "writer": "State Department"
+   },
+   {
+    "row": "L20",
+    "day": "2022-02-25",
+    "writer": "State Department"
+   },
+   {
+    "row": "L21",
+    "day": "2022-02-27",
+    "writer": "State Department"
+   },
+   {
+    "row": "L22",
+    "day": "2022-04-04",
+    "writer": "State Department"
+   },
+   {
+    "row": "L23",
+    "day": "2022-05-02",
+    "writer": "State Department"
+   },
+   {
+    "row": "L24",
+    "day": "2022-06-03",
+    "writer": "State Department"
+   },
+   {
+    "row": "L25",
+    "day": "2022-06-17",
+    "writer": "State Department"
+   },
+   {
+    "row": "L26",
+    "day": "2022-06-27",
+    "writer": "State Department"
+   },
+   {
+    "row": "L27",
+    "day": "2022-07-11",
+    "writer": "State Department"
+   }
+  ]
+ },
+ "foot": {
+  "size": 33,
+  "lines": [
+   "Source: State Department records released on Senator Rand Paul's Senate page; the file and page stand beside each day, and the rows behind each bar and each mark are listed with the figure's data. Picture pages, read by eye: State3_Part_03 pp. 215, 251-252, 289; the rest are text pages, also read on the image.",
+   "The three lines on the meetings are not among the messages counted. State Department writers' names are blacked out on the pages; no hours are drawn. GEC: the State Department's Global Engagement Center, charged by law with countering foreign propaganda. Twitter here is the company as it stood on each day. Red type: this figure's emphasis."
+  ]
+ },
+ "meetings": {
+  "name": "The standing meetings",
+  "quotes": [
+   {
+    "box": "M1",
+    "row": "C04",
+    "party": "state",
+    "day": "May 26, 2021",
+    "who": "State Department writer (name blacked out), GEC Technology Engagement Team",
+    "page": "State3_Part_03 pp. 251-252",
+    "texts": [
+     {
+      "box": "M1",
+      "text": "I wanted to circle back about getting some time for the next recurring 30-minute meeting.",
+      "red": [
+       "the next recurring 30-minute meeting"
+      ]
+     }
+    ],
+    "tail": ""
+   },
+   {
+    "box": "M2",
+    "row": "C06",
+    "party": "twitter",
+    "day": "Jan. 18, 2022",
+    "who": "Neema Guliani, Twitter",
+    "page": "State3_Part_11 p. 173",
+    "texts": [
+     {
+      "box": "M2",
+      "text": "In terms of the quarterly meetings, we had our last meeting at the end of December.",
+      "red": [
+       "the quarterly meetings"
+      ]
+     }
+    ],
+    "tail": ""
+   },
+   {
+    "box": "M3",
+    "row": "C07",
+    "party": "state",
+    "day": "March 24, 2022",
+    "who": "State Department writer (name blacked out), GEC Technology Engagement Team",
+    "page": "State3_Part_03 p. 289",
+    "texts": [
+     {
+      "box": "M3",
+      "text": "I also want to provide a quick overview of some of the topics that I know will be raised by GEC colleagues on the line for our Twitter<>GEC Quarterly today.",
+      "red": [
+       "our Twitter<>GEC Quarterly today"
+      ]
+     }
+    ],
+    "tail": ""
+   }
+  ]
+ },
+ "twitter_first": {
+  "name": "2 e-mails Twitter wrote first, each following up on a meeting",
+  "quotes": [
+   {
+    "box": "W1",
+    "row": "L11",
+    "party": "twitter",
+    "day": "July 14, 2021",
+    "who": "Neema Guliani, Twitter",
+    "page": "State3_Part_03 p. 215",
+    "texts": [
+     {
+      "box": "W1",
+      "text": "1. This account which your team flag was suspended:",
+      "red": [
+       "was suspended"
+      ]
+     }
+    ],
+    "tail": ""
+   },
+   {
+    "box": "W2",
+    "row": "L14",
+    "party": "twitter",
+    "day": "Oct. 27, 2021",
+    "who": "Neema Guliani, Twitter",
+    "page": "State3_Part_07 p. 158",
+    "texts": [
+     {
+      "box": "W2",
+      "text": "Did you have any additional information about these accounts beyond what was mentioned in the article?",
+      "red": []
+     }
+    ],
+    "tail": ""
+   }
+  ]
+ }
+}

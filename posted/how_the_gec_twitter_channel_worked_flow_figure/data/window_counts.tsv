@@ -1,0 +1,42 @@
+row	kind	day_as_the_header_prints	day	where	writer
+L01	L	Tue, Mar 17, 2020	2020-03-17	before	State
+L02	L	Tue, 24 Mar 2020	2020-03-24	before	State
+L03	L	Fri, Dec 11, 2020	2020-12-11	before	State
+L04	L	Friday, January 15, 2021	2021-01-15	before	State
+L05	L	Thu, 4 Feb 2021	2021-02-04	inside	State
+L06	L	Tue, Apr 6, 2021	2021-04-06	inside	State
+L07	L	Mon, 12 Apr 2021	2021-04-12	inside	State
+L08	L	Tue, 20 Apr 2021	2021-04-20	inside	State
+L09	L	Tue, Apr 20, 2021	2021-04-20	inside	State
+L10	L	Monday, May 10, 2021	2021-05-10	inside	State
+L11	L	Wednesday, July 14, 2021	2021-07-14	inside	Twitter
+L12	L	Fri, 10 Sep 2021	2021-09-10	inside	State
+L13	L	Wed, Oct 20, 2021	2021-10-20	inside	State
+L14	L	Wednesday, October 27, 2021	2021-10-27	inside	Twitter
+L15	L	Wed, 22 Dec 2021	2021-12-22	inside	State
+L16	L	Tue, Jan 4, 2022	2022-01-04	inside	State
+L17	L	Fri, Jan 14, 2022	2022-01-14	inside	State
+L18	L	Tue, Feb 1, 2022	2022-02-01	inside	State
+L19	L	Tue, 8 Feb 2022	2022-02-08	inside	State
+L20	L	Fri, Feb 25, 2022	2022-02-25	inside	State
+L21	L	Sun, 27 Feb 2022	2022-02-27	inside	State
+L22	L	Mon, 4 Apr 2022	2022-04-04	inside	State
+L23	L	Mon, May 2, 2022	2022-05-02	inside	State
+L24	L	Fri, 3 Jun 2022	2022-06-03	inside	State
+L25	L	Fri, 17 Jun 2022	2022-06-17	inside	State
+L26	L	Mon, 27 Jun 2022	2022-06-27	inside	State
+L27	L	Mon, 11 Jul 2022	2022-07-11	inside	State
+L28	L	Mon, Nov 28, 2022	2022-11-28	after	State
+L29	L	Mon, Apr 24, 2023	2023-04-24	after	State
+N01	N	Wednesday, March 25, 2020	2020-03-25	before	State
+N02	N	Wednesday, March 25, 2020	2020-03-25	before	State
+N03	N	Wednesday, March 25, 2020	2020-03-25	before	State
+N04	N	Tue, 31 Mar 2020	2020-03-31	before	State
+C01	C	Mon, Jan 4, 2021 ("On Mon, Jan 4, 2021 at 6:31 PM", quoting line)	2021-01-04	before	
+C02	C	Monday, March 15, 2021 ("Sent: Monday, March 15, 2021 10:35 AM")	2021-03-15	inside	
+C03	C	Tue, Apr 6, 2021 (quoting line)	2021-04-06	inside	
+C04	C	Wed, May 26, 2021 ("On Wed, May 26, 2021 at 5:39 PM", quoting line on p. 251)	2021-05-26	inside	
+C05	C	Fri, 29 Oct 2021	2021-10-29	inside	
+C06	C	Tue, 18 Jan 2022	2022-01-18	inside	
+C07	C	Thu, 24 Mar 2022 ("Sent: Thu, 24 Mar 2022 13:58:24 +0000"; subject "Quarterly Meeting Today and Confirming Monday for El Salvador")	2022-03-24	inside	
+C08	C	Mon, Nov 28, 2022 (quoting line on p. 65)	2022-11-28	after	

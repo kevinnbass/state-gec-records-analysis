@@ -1,0 +1,341 @@
+{
+ "size": 3000,
+ "margin": 110,
+ "ink": "#111111",
+ "grey": "#5a5a5a",
+ "red": "#c0141c",
+ "party": {
+  "state": "#1f3a68",
+  "twitter": "#0a87ad"
+ },
+ "line": "#8f9aab",
+ "headline": {
+  "size": 100,
+  "text": "How the channel worked, in their own e-mails: three threads between the State Department's GEC and Twitter",
+  "red": [
+   "in their own e-mails"
+  ]
+ },
+ "subhead": {
+  "size": 42,
+  "text": "Each row is one thread of e-mails, read left to right: the State Department's message, Twitter's answer the same day, and what a later page of that thread prints. Step names are this figure's own. Messages dated Jan. 20, 2021 to Oct. 27, 2022."
+ },
+ "quote_size": 48,
+ "who_size": 35,
+ "band_size": 66,
+ "gap": 40,
+ "row_gap": 42,
+ "arrow_dy": 150,
+ "columns": [
+  975,
+  735,
+  780
+ ],
+ "col_gap": 145,
+ "heads": [
+  "The State Department's e-mail",
+  "Twitter's answer, the same day",
+  "A later line of the same thread"
+ ],
+ "grey_cells": {
+  "2": "nothing more on these accounts on a page read"
+ },
+ "t34_two_sentences": true,
+ "no_answer": {
+  "name": "No answer on a page read",
+  "boxes": [
+   "N1",
+   "N2"
+  ]
+ },
+ "suspension_name": "Two more e-mails that name a suspension",
+ "foot": {
+  "size": 33,
+  "lines": [
+   "Source: State Department records released on Senator Rand Paul's Senate page; the file and page stand beside each day. Picture pages, read by eye: State3_Part_03 pp. 215, 252-253; the rest are text pages, also read on the image. State Department writers' names are blacked out on the pages; no hours are drawn.",
+   "GEC: the State Department's Global Engagement Center, charged by law with countering foreign propaganda. Twitter here is the company as it stood on each day. Red type: this figure's emphasis."
+  ]
+ },
+ "threads": [
+  {
+   "n": 1,
+   "cells": [
+    {
+     "box": "T1.2",
+     "row": "L06",
+     "party": "state",
+     "day": "April 6, 2021",
+     "who": "State Department writer (name blacked out), GEC Technology Engagement Team",
+     "page": "State3_Part_03 p. 229",
+     "texts": [
+      {
+       "box": "T1.2",
+       "text": "It is our understanding that this Twitter account is connected to Iran-aligned militia Kata'ib Hezbollah (KH)",
+       "red": []
+      }
+     ],
+     "tail": "",
+     "kind": "quote"
+    },
+    {
+     "box": "T1.3",
+     "row": "L06",
+     "party": "twitter",
+     "day": "April 6, 2021",
+     "who": "Neema Guliani, Twitter, the same day",
+     "page": "State3_Part_03 p. 229",
+     "texts": [
+      {
+       "box": "T1.3",
+       "text": "Thanks for that info - I will flag it for our teams and follow-up if we have additional questions.",
+       "red": [
+        "I will flag it for our teams"
+       ]
+      }
+     ],
+     "tail": "",
+     "kind": "quote"
+    },
+    {
+     "box": "T1.4",
+     "row": "L07",
+     "party": "twitter",
+     "day": "April 12, 2021",
+     "who": "Neema Guliani, Twitter, answering \"a quick update to the information sent on April 6\"",
+     "page": "State3_Part_11 p. 144",
+     "texts": [
+      {
+       "box": "T1.4",
+       "text": "I will follow-up with our team about this (the original account you flagged was suspended).",
+       "red": [
+        "the original account you flagged was suspended"
+       ]
+      }
+     ],
+     "tail": "",
+     "kind": "quote"
+    }
+   ],
+   "arrows": [
+    {
+     "from": 0,
+     "to": 1,
+     "rests": "T1.2 -> T1.3: the answer stands on the same page above the message it quotes, the same day (State3_Part_03 p. 229)"
+    },
+    {
+     "from": 1,
+     "to": 2,
+     "label": [
+      "6 days",
+      "later"
+     ],
+     "rests": "T1.3 -> T1.4: the same subject line (pp. 229, 191; p. 144) and the line's own \"the original account you flagged\"; 6 days by script (2021-04-06 to 2021-04-12)"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "cells": [
+    {
+     "box": "T2.2",
+     "row": "L13",
+     "party": "state",
+     "day": "Oct. 20, 2021",
+     "who": "State Department writer (name blacked out), on five accounts of Iran's supreme leader",
+     "page": "State3_Part_07 p. 159",
+     "texts": [
+      {
+       "box": "T2.2",
+       "text": "we wanted to highlight some additional information for your situational awareness.",
+       "red": [
+        "for your situational awareness"
+       ]
+      }
+     ],
+     "tail": "",
+     "kind": "quote"
+    },
+    {
+     "box": "T2.3",
+     "row": "L13",
+     "party": "twitter",
+     "day": "Oct. 20, 2021",
+     "who": "Neema Guliani, Twitter, the same day",
+     "page": "State3_Part_07 p. 159",
+     "texts": [
+      {
+       "box": "T2.3",
+       "text": "I'll pass on this additional information to our enforcement teams.",
+       "red": [
+        "to our enforcement teams"
+       ]
+      }
+     ],
+     "tail": "",
+     "kind": "quote"
+    },
+    {
+     "kind": "grey",
+     "text": "nothing more on these accounts on a page read"
+    }
+   ],
+   "arrows": [
+    {
+     "from": 0,
+     "to": 1,
+     "rests": "T2.2 -> T2.3: the answer stands on the same page above the message it quotes, the same day (State3_Part_07 p. 159)"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "cells": [
+    {
+     "box": "T3.2",
+     "row": "L20",
+     "party": "state",
+     "day": "Feb. 25, 2022",
+     "who": "State Department writer (name blacked out), GEC Technology Engagement Team",
+     "page": "State3_Part_11 p. 232",
+     "texts": [
+      {
+       "box": "T3.2",
+       "text": "we identified 40 unique accounts that we believe are either inauthentic and controlled by the Bukele administration, or real belonging to individuals who are dedicated to amplifying (either manually or automatically) pro-Bukele narratives.",
+       "red": [
+        "40 unique accounts"
+       ]
+      }
+     ],
+     "tail": "",
+     "kind": "quote"
+    },
+    {
+     "box": "T3.3",
+     "row": "L20",
+     "party": "twitter",
+     "day": "Feb. 25, 2022",
+     "who": "Neema Guliani, Twitter, the same day",
+     "page": "State3_Part_11 p. 231",
+     "texts": [
+      {
+       "box": "T3.3",
+       "text": "Are you able to share any specific accounts, etc. related to the analysis you conducted, so our teams can review to determine if the content violates our policies?",
+       "red": [
+        "share any specific accounts"
+       ]
+      }
+     ],
+     "tail": "",
+     "kind": "quote"
+    },
+    {
+     "box": "T3.4",
+     "row": "L20",
+     "party": "state",
+     "day": "Feb. 26, 2022",
+     "who": "State Department writer (name blacked out), GEC Technology Engagement Team",
+     "page": "State3_Part_11 p. 231",
+     "texts": [
+      {
+       "box": "T3.4",
+       "text": "There are accounts we can share that we identified as showing indices of inauthenticity.",
+       "red": [
+        "accounts we can share"
+       ]
+      },
+      {
+       "box": "T3.4b",
+       "text": "I think we would flag those in the meeting, if permissible on your end.",
+       "red": []
+      }
+     ],
+     "tail": "",
+     "kind": "quote"
+    }
+   ],
+   "arrows": [
+    {
+     "from": 0,
+     "to": 1,
+     "rests": "T3.2 -> T3.3: the answer stands on the page before the message it quotes, the same day (State3_Part_11 pp. 231-232)"
+    },
+    {
+     "from": 1,
+     "to": 2,
+     "rests": "T3.3 -> T3.4: the reply stands on the same page above the answer, \"Re: El Salvador and Ukraine\" (State3_Part_11 p. 231)"
+    }
+   ]
+  }
+ ],
+ "bands": [
+  {
+   "name": "No answer on a page read",
+   "quotes": [
+    {
+     "box": "N1",
+     "row": "L10",
+     "party": "state",
+     "day": "May 10, 2021",
+     "who": "State Department writer (name blacked out), GEC Technology Engagement Team",
+     "page": "State3_Part_03 pp. 252-253",
+     "texts": [
+      {
+       "box": "N1",
+       "text": "We wanted to flag for your situational awareness that Global Research's primary Twitter account (38.5K followers) we believe is heavily pushing vaccine dis- and misinformation (examples attached).",
+       "red": []
+      },
+      {
+       "box": "N2",
+       "text": "As always, we highlight this information for your situational awareness only.",
+       "red": [
+        "for your situational awareness only"
+       ]
+      }
+     ],
+     "tail": "no answer on a page read"
+    }
+   ]
+  },
+  {
+   "name": "Two more e-mails that name a suspension",
+   "quotes": [
+    {
+     "box": "O1",
+     "row": "L11",
+     "party": "twitter",
+     "day": "July 14, 2021",
+     "who": "Neema Guliani, Twitter, \"following-up from our last meeting\"",
+     "page": "State3_Part_03 p. 215",
+     "texts": [
+      {
+       "box": "O1",
+       "text": "1. This account which your team flag was suspended:",
+       "red": [
+        "was suspended"
+       ]
+      }
+     ],
+     "tail": ""
+    },
+    {
+     "box": "O2",
+     "row": "L24",
+     "party": "state",
+     "day": "June 3, 2022",
+     "who": "State Department writer (name blacked out), GEC Technology Engagement Team, of another account",
+     "page": "State3_Part_05 p. 36",
+     "texts": [
+      {
+       "box": "O2",
+       "text": "We recall having previously raised this account with Twitter, and your group took independent action in suspending/banning it from the platform",
+       "red": [
+        "your group took independent action"
+       ]
+      }
+     ],
+     "tail": ""
+    }
+   ]
+  }
+ ]
+}

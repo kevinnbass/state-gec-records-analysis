@@ -1,0 +1,8 @@
+class_this_figures_own_sorting	my_count	owners_count	beside	my_rows	owners_rows	the_ruled_tables_answer_kind_of_each_row
+no answer on a page read	10	10	EQUAL	L05 L08 L10 L12 L15 L22 L24 L25 L26 L27	L05 L08 L10 L12 L15 L22 L24 L25 L26 L27	L05: none on a page | L08: none on a page | L10: none on a page | L12: none on a page | L15: none on a page | L22: none on a page | L24: none on a page | L25: none on a page | L26: none on a page | L27: none on a page
+Twitter writes that it has passed it on, or will	8	8	EQUAL	L06 L13 L16 L17 L18 L19 L21 L23	L06 L13 L16 L17 L18 L19 L21 L23	"L06: passes it on | L13: passes it on (""enforcement teams"") | L16: passes it on (""T&S colleagues"") | L17: passes it on | L18: passes it on (""circulate it here"") | L19: passes it on | L21: will share it | L23: passes it on"
+Twitter writes that the flagged account was suspended	1	1	EQUAL	L07	L07	L07: says an account State flagged was suspended
+Twitter asks the State Department for the specific accounts	1	1	EQUAL	L20	L20	L20: asks for the accounts
+Twitter explains its labelling	1	1	EQUAL	L09	L09	L09: explains its labelling
+sum (the State Department e-mails)	21	21	EQUAL			
+Twitter's own e-mails (not in the bars)	2	2	EQUAL	L11 L14	L11 L14	

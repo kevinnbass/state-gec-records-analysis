@@ -12,3 +12,4 @@ the repository and its line changes when its picture is posted.
 | `posted/twitter_and_gec_technology_engagement_team_2021_thread_card/` | 1 | not posted when this line was written (2026-12-11, US Central) |
 | `posted/twitter_and_state_on_ethiopia_what_came_after_card/` | 1 | not posted when this line was written (2026-12-12, US Central) |
 | `posted/gec_twitter_meeting_readout_dec_2021_card/` | 1 | not posted when this line was written (2026-12-12, US Central) |
+| `posted/how_the_gec_twitter_channel_worked_flow_figure/` | 2 | not posted when this line was written (2026-12-12, US Central) |
