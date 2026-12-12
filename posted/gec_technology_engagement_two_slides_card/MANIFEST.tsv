@@ -1,0 +1,26 @@
+file	what	bytes	sha256
+CHECKS.md	what the checks do	1848	2fba9e54a77e6891bd246c6012d9c8bcc5dc2e925cfc704451e81f99bbaf6fcb
+LIMITS.md	what the slides do not say; what the card counts	4059	dddcde7059f3ceaa077aab223eaea199d87c9061cf024106f4b008ed118f0e54
+REPRODUCE.md	how to rebuild the card from the released file	3747	afa4500af52ca91b17a1eaa1e1bf3b29cc76c82eba9059c6aa4956920aa77a2f
+build/EXPECTED.sha256	the sha256 of what the builder writes	340	88d72a77a34aa545f321b944f38434cb97643c6302df7a066b65821430eac799
+build/build_card.py	the builder	3524	004e50e119255df0b5d99f286996f298454eedbf9d9b90e7e96432f92f1903c8
+build/fonts/LICENSE_Liberation_fonts_SIL_OFL_1.1.txt	font or font licence	5756	f32df582a2aab128c07b2f7e36e7b928dc5f6bd82657b905c04f91459f9e5cf9
+build/fonts/LiberationSans-Bold.ttf	font or font licence	414568	b72c65e551d653b54217ffad0d1454ce0657e4e8d4a28bcc79e0acd2598f4bf3
+build/fonts/LiberationSans-Regular.ttf	font or font licence	410820	075e71be4c58beda172ecb574a799308f04c3d054c6a5b7434954d3b0f1b28d8
+check_figure.py	the checks	10444	f5fe66ee44751e055d181ccab0da5b4be9592a97e9e37d62744fd09b87c9395b
+data/card.json	the card's strings, crop boxes and boxes	3172	00631f05dd7360829d8ede826e1ccc9a765d87cfe008c54d2af4dd376bc46135
+data/counts.tsv	the counts	321	2d8e06412e06eb2cbfe6be7522475106db720d15253f2985f0a48c3f526e7b27
+data/crops.tsv	the two crops: box, size, sha256 of the pixels	354	0813da69862e48b1fb38c5a24bc0a7a9c18252597f3746b634de03c5713f1e30
+data/names_on_the_two_slides.tsv	every name of p. 247 and every bullet of p. 248	6141	3cdfcde4bdba2c6ae02df9b6882b5bc92b4eeae9d235d11f097f970721113b33
+data/pages.tsv	the pages in pages/: words read by eye, markings, sha256	8653	5949ecfafd68d2c9643b16286256fed61175ebf210fbd1aff8b586e131d6c98e
+data/slides.tsv	the twelve slide pages as read	11734	cdb04d2f015304ef35625d65730a86b6c35458b2dec2190d3121e52ef6f37801
+elements.tsv	every drawn string and crop of the card, with its place	1479	4ed7cb08fe45627c404858e9033a0ff7c510d6d7ac2e344df91b851460164825
+elements_with_boxes.tsv	the same for the card with boxes	1974	efc5e6eaef0378bbcd8f543f54869595e775619003c104fa1cea59ad7e5ed7fc
+gec_technology_engagement_two_slides_card.png	the card	1447201	f70aa1f79152a0c1fcc58d2c34b62be93d68b94d9295edf840d787997c097d7f
+gec_technology_engagement_two_slides_card_with_boxes.png	the card with boxes added	1443599	65f7ad70df9e7ce23acf6a047382275ff32b0f8f51a8f80043afa643df536f0b
+pages/State3_Part_01_p-237.png	p. 237 at 300 dpi	548244	11bf071a5f551b951a1e8414b083cb63fd8c814d19376781f86972785d986d76
+pages/State3_Part_01_p-238.png	p. 238 at 300 dpi	2188231	232832934d6fb480c09de9928ad1949af19f6ed890d2dc15f1dcf8206f83d2e7
+pages/State3_Part_01_p-241.png	p. 241 at 300 dpi	663768	8ca936faecad5e28815a9a7e5d1cc6dfc9f5407a3bf66af13ee6aba32e90082d
+pages/State3_Part_01_p-243.png	p. 243 at 300 dpi	1330711	4212396fd084f01766c12ecccb269353e5d004598c7cb3afccdcb785f492f94c
+pages/State3_Part_01_p-247.png	p. 247 at 300 dpi	429782	960de0a10489f88258c5cf931c8bcea2320fd34f29f29a21a8e96f5ac74a4906
+pages/State3_Part_01_p-248.png	p. 248 at 300 dpi	1026192	0915fbe4f12e87c01d234e100e4d29e8af687ec96ca1ba94c9e7a2ea1a446049

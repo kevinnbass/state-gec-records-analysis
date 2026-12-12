@@ -1,0 +1,11 @@
+id	kind	text	font	size_px	x0	y0	x1	y1	taken_from
+H1	headline	"""TE Outreach To Major Platforms""   ·   ""Partners Supported"""	bold	88	50	48	2553	130	
+H2	subhead	Two slide pages in State Department records on the Global Engagement Center (GEC)	regular	50	50	147	1976	193	
+L1a	label	"Slide ""TE Outreach To Major Platforms"". State Department records, State3_Part_01, p. 247 (STATE-2025-00004-0004005)."	bold	35	50	223	2044	255	
+L1b	label	"The run of twelve slides opens on p. 237 with ""GEC"", ""Technology Engagement Division (TE)"" and ""January 26, 2023""."	regular	35	50	265	1883	297	
+S1	slide				42	306	2957	1190	pages/State3_Part_01_p-247.png region 540,676,3455,1560
+L2a	label	"Slide ""TE's Four Year Strategy: Partners Supported"". State Department records, State3_Part_01, p. 248 (STATE-2025-00004-0004006)."	bold	35	50	1215	2253	1247	
+L2b	label	"The run of twelve slides opens on p. 237 with ""GEC"", ""Technology Engagement Division (TE)"" and ""January 26, 2023""."	regular	35	50	1257	1883	1289	
+S2	slide				150	1298	2850	2878	pages/State3_Part_01_p-248.png region 570,348,3270,1928
+F1	foot	Source: State Department records released on Senator Rand Paul's Senate page, State3_Part_01_pp_00001-00441.pdf, pp. 247 and 248.	regular	33	50	2898	2077	2929	
+F2	foot	"Each page is marked ""U.S. DEPARTMENT OF STATE - PRODUCED TO HSGAC"", ""NOT FOR PUBLIC RELEASE"" and ""Released by Chairman Rand Paul"". Slides cropped at 300 dpi, unchanged."	regular	33	50	2937	2911	2968	

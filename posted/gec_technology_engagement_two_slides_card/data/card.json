@@ -1,0 +1,37 @@
+{
+  "size": 3000,
+  "background": [250, 249, 245],
+  "ink": [18, 22, 30],
+  "soft_ink": [70, 74, 82],
+  "box_colours": {"list": [228, 32, 32], "word": [255, 196, 0]},
+  "box_width": 7,
+  "text_left": 50,
+  "fonts": {"bold": "build/fonts/LiberationSans-Bold.ttf", "regular": "build/fonts/LiberationSans-Regular.ttf"},
+  "blocks": [
+    {"id": "H1", "kind": "headline", "font": "bold", "size": 88, "colour": "ink", "gap_after": 6,
+     "text": "\"TE Outreach To Major Platforms\"   ·   \"Partners Supported\""},
+    {"id": "H2", "kind": "subhead", "font": "regular", "size": 50, "colour": "ink", "gap_after": 22,
+     "text": "Two slide pages in State Department records on the Global Engagement Center (GEC)"},
+    {"id": "L1a", "kind": "label", "font": "bold", "size": 35, "colour": "soft_ink", "gap_after": 2,
+     "text": "Slide \"TE Outreach To Major Platforms\". State Department records, State3_Part_01, p. 247 (STATE-2025-00004-0004005)."},
+    {"id": "L1b", "kind": "label", "font": "regular", "size": 35, "colour": "soft_ink", "gap_after": 8,
+     "text": "The run of twelve slides opens on p. 237 with \"GEC\", \"Technology Engagement Division (TE)\" and \"January 26, 2023\"."},
+    {"id": "S1", "kind": "slide", "page": 247, "image": "pages/State3_Part_01_p-247.png", "box": [540, 676, 3455, 1560], "gap_after": 18},
+    {"id": "L2a", "kind": "label", "font": "bold", "size": 35, "colour": "soft_ink", "gap_after": 2,
+     "text": "Slide \"TE's Four Year Strategy: Partners Supported\". State Department records, State3_Part_01, p. 248 (STATE-2025-00004-0004006)."},
+    {"id": "L2b", "kind": "label", "font": "regular", "size": 35, "colour": "soft_ink", "gap_after": 8,
+     "text": "The run of twelve slides opens on p. 237 with \"GEC\", \"Technology Engagement Division (TE)\" and \"January 26, 2023\"."},
+    {"id": "S2", "kind": "slide", "page": 248, "image": "pages/State3_Part_01_p-248.png", "box": [570, 348, 3270, 1928], "gap_after": 14},
+    {"id": "F1", "kind": "foot", "font": "regular", "size": 33, "colour": "soft_ink", "gap_after": 2,
+     "text": "Source: State Department records released on Senator Rand Paul's Senate page, State3_Part_01_pp_00001-00441.pdf, pp. 247 and 248."},
+    {"id": "F2", "kind": "foot", "font": "regular", "size": 33, "colour": "soft_ink", "gap_after": 0,
+     "text": "Each page is marked \"U.S. DEPARTMENT OF STATE - PRODUCED TO HSGAC\", \"NOT FOR PUBLIC RELEASE\" and \"Released by Chairman Rand Paul\". Slides cropped at 300 dpi, unchanged.",
+     "text_with_boxes": "Slides cropped at 300 dpi. Boxes added: the list headed \"Funding recipients:\" (red); the three places that print \"USAID\" (yellow)."}
+  ],
+  "boxes_on_page_248": [
+    {"id": "B1", "kind": "list", "what": "the list headed \"Funding recipients:\"", "box": [2049, 1232, 2668, 1923]},
+    {"id": "B2", "kind": "word", "what": "\"USAID\" in the bullet \"DOE, DHS, and USAID\" (CPD Gaming)", "box": [1006, 1402, 1141, 1460]},
+    {"id": "B3", "kind": "word", "what": "\"USAID\" (Tech Challenges)", "box": [2124, 917, 2261, 974]},
+    {"id": "B4", "kind": "word", "what": "\"USAID\" (Synthetic Text Detector)", "box": [2797, 812, 2934, 869]}
+  ]
+}
