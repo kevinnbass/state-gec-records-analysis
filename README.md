@@ -38,13 +38,20 @@ units repeat an earlier unit's text. The remaining 127 units (973 pages, 665 of 
 independently, by an AI model, and the pages on which the two readings differed a third time. A line stands on a card only after it was
 read on the image of its page.
 
-What this search could not see. No text recognition was run for it. Of the 23,908 pages, the text layer of 4,651 (4,585 in the three sets
-and all 66 of the package) holds nothing beside the three marking lines and the page's number, and that of 496 more holds fewer than 40
-other characters. In a sample of every 40th of these 5,147 pages (128 pages), text recognition by machine found words on 102 (40
-characters or more beside the marks): slides and e-mails saved as images are among them. The words of these pages were neither searched
-nor read (31 of the pages stand among the 973 pages of the units that were read). A count on a card is therefore a count of what the
-other 18,761 pages print, and it may rise: this holds for the "9 matters" of `posted/usaid_and_platforms_roster_card`. A page that speaks
-of USAID without those words was not found either.
+What this search could not see, and what was done about it. The text layer of 5,147 of the 23,908 pages holds no words of its own:
+4,651 pages (4,585 in the three sets and all 66 of the package) hold nothing beside the three marking lines and the page's number, and
+496 more fewer than 40 other characters. Such a page is a picture: slides and e-mails saved as images are among them. The search above
+did not see them (31 of them stand among the 973 pages of the units that were read).
+
+On 2026-12-12, after the two cards listed below were made, the embedded picture of every such page was hashed (4,873 pages embed one;
+they are 2,128 distinct pictures, because the same thread or paper stands in several files; 274 pages embed none) and every distinct
+picture was sent for transcription by machine (Gemini Flash; five pages have no transcription: four the service declined and one it refused). The
+transcriptions were searched for USAID as the text layer had been, and text layer and transcriptions were searched for nine office
+labels in round brackets, such as "(DDI/DRG)", that these files print only before usaid.gov addresses, on pages where a name is blacked
+out. This found three further matters that put USAID on a page with a named platform, each read on its page (Aug. 30, 2021; Nov. 17,
+2021; April 28, 2023). The "9 matters" of `posted/usaid_and_platforms_roster_card` are therefore twelve by the same rule; that card was
+not posted and will be replaced. A transcription is a lead and no more: a line stands on a card only after it was read on the image of
+its page. A page that speaks of USAID in other words was not found by any of these searches.
 
 ## What is here
 
@@ -52,7 +59,7 @@ of USAID without those words was not found either.
 |---|---|
 | `SOURCE_FILES.tsv` | the 54 files: set, pages, length, sha256, address, the date the server gave, when fetched |
 | `posted/gec_usaid_platforms_card/` | one card: USAID and the Global Engagement Center, Nov. 15 to Dec. 22, 2021. `REPRODUCE.md` there says what it shows, what its pages do not say, how to rebuild the picture and how to check every element |
-| `posted/usaid_and_platforms_roster_card/` | one card: nine matters in these records that put USAID on a page with a named platform, 2021 to 2024, one dated row each. `REPRODUCE.md` there says what it shows, what its pages do not say, how to rebuild the picture and how to check every element |
+| `posted/usaid_and_platforms_roster_card/` | one card: nine matters in these records that put USAID on a page with a named platform, 2021 to 2024, one dated row each. Its count is superseded (twelve by the same rule: see "How the pages were found"); not posted, to be replaced. `REPRODUCE.md` there says what it shows, what its pages do not say, how to rebuild the picture and how to check every element |
 | `POSTED.md` | whether and where each card was posted by the compiler |
 | `LICENSE.md` | the licences |
 | `MANIFEST.sha256` | the sha256 of every file of this repository but itself |
