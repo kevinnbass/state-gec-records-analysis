@@ -43,7 +43,7 @@ What this search could not see, and what was done about it. The text layer of 5,
 496 more fewer than 40 other characters. Such a page is a picture: slides and e-mails saved as images are among them. The search above
 did not see them (31 of them stand among the 973 pages of the units that were read).
 
-On 2026-12-12, after the two cards listed below were made, the embedded picture of every such page was hashed (4,873 pages embed one;
+On 2026-12-12, after the first two cards listed below were made, the embedded picture of every such page was hashed (4,873 pages embed one;
 they are 2,128 distinct pictures, because the same thread or paper stands in several files; 274 pages embed none) and every distinct
 picture was sent for transcription by machine (Gemini Flash; five pages have no transcription: four the service declined and one it refused). The
 transcriptions were searched for USAID as the text layer had been, and text layer and transcriptions were searched for nine office
@@ -61,6 +61,7 @@ its page. A page that speaks of USAID in other words was not found by any of the
 | `posted/gec_usaid_platforms_card/` | one card: USAID and the Global Engagement Center, Nov. 15 to Dec. 22, 2021. `REPRODUCE.md` there says what it shows, what its pages do not say, how to rebuild the picture and how to check every element |
 | `posted/usaid_and_platforms_roster_card/` | one card: nine matters in these records that put USAID on a page with a named platform, 2021 to 2024, one dated row each. Its count is superseded (twelve by the same rule: see "How the pages were found"); not posted, to be replaced. `REPRODUCE.md` there says what it shows, what its pages do not say, how to rebuild the picture and how to check every element |
 | `posted/gec_technology_engagement_two_slides_card/` | one card that shows two slide pages as released: "TE Outreach To Major Platforms" (p. 247) and "TE's Four Year Strategy: Partners Supported" (p. 248) of State3_Part_01, cropped from the pages at 300 dpi and unchanged, and the same card with boxes added round the list headed "Funding recipients:" and the three places that print "USAID". These pages are pictures: the folder holds the page images and the words as read by eye. `REPRODUCE.md` and `LIMITS.md` there say what it shows, what the slides do not say, how to rebuild the pictures and how to check them |
+| `posted/twitter_and_state_on_ethiopia_thread_card/` | one card: six dated rows from one e-mail thread of Twitter and the State Department on Ethiopia, Nov. 15 to Dec. 22, 2021, oldest message first (State3_Part_03, pp. 185 to 192), and, set apart from the rows, an invitation sent Nov. 17, 2021 in the same file (p. 170) whose To line carries a USAID office label. The thread's pages are pictures: the folder holds the page images and every message of those pages as read by eye. `REPRODUCE.md` and `LIMITS.md` there say what it shows, what the pages do not show, how to rebuild the picture and how to check every string |
 | `POSTED.md` | whether and where each card was posted by the compiler |
 | `LICENSE.md` | the licences |
 | `MANIFEST.sha256` | the sha256 of every file of this repository but itself |

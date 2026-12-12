@@ -1,0 +1,174 @@
+{
+ "size": 3000,
+ "margin": 70,
+ "day_col": 540,
+ "quote_size": 62,
+ "who_size": 37,
+ "day_size": 64,
+ "page_size": 34,
+ "accent": {
+  "twitter": "#1d6fb8",
+  "state": "#4a4f5a"
+ },
+ "bold_ink": "#b3261e",
+ "headline": {
+  "size": 92,
+  "text": "Twitter to the State Department, Nov. 15, 2021: \"getting any additional insights on dangerous narratives that are taking hold in/focused on Ethiopia that risk fueling ethnic violence\"",
+  "red": [
+   "dangerous narratives"
+  ]
+ },
+ "subhead": {
+  "size": 44,
+  "text": "One e-mail thread in State Department records, Nov. 15 to Dec. 22, 2021, oldest message first. Each row quotes whole sentences of one message (the last row a whole line of a list), dated by that message's own header."
+ },
+ "rows": [
+  {
+   "id": "R1",
+   "msg": "3",
+   "party": "twitter",
+   "who": "John Hughes, Global Head of Geopolitical and Economic Public Policy Strategy, Twitter, to the State Department",
+   "day": "Nov. 15, 2021",
+   "page": "pp. 191-192",
+   "quotes": [
+    {
+     "text": "Separately, we'd welcome the chance to plug in to the process if there is an interagency effort focused on the role of hate speech in Ethiopia.",
+     "bold": [
+      "plug in to the process"
+     ]
+    }
+   ],
+   "rests_on": "message 3, State3_Part_03_pp_00883-01323.pdf pp. 191-192, header \"Sent: Monday, November 15, 2021 3:14 PM\"",
+   "who_rests_on": "message 3, State3_Part_03_pp_00883-01323.pdf pp. 191-192, header \"Sent: Monday, November 15, 2021 3:14 PM\"; the title: State3_Part_03_pp_00883-01323.pdf p. 193 (STATE-2025-00004-0004833)"
+  },
+  {
+   "id": "R2",
+   "msg": "7",
+   "party": "state",
+   "who": "A State Department writer (name blacked out), East Africa, Bureau of African Affairs, to John Hughes",
+   "day": "Nov. 16, 2021",
+   "page": "pp. 189-190",
+   "quotes": [
+    {
+     "text": "Thanks so much for your outreach.",
+     "bold": [
+      "your outreach"
+     ]
+    },
+    {
+     "text": "If you'd like to feed me a few windows that could work for you this week, I'll work with GEC to get the right people around the proverbial table.",
+     "bold": [
+      "work with GEC to get the right people around the proverbial table"
+     ]
+    }
+   ],
+   "rests_on": "message 7, State3_Part_03_pp_00883-01323.pdf pp. 189-190, header \"On Tue, Nov 16, 2021 at 5:16 PM [blacked out] <[blacked out]state.gov> wrote:\""
+  },
+  {
+   "id": "R3",
+   "msg": "13",
+   "party": "twitter",
+   "who": "John Hughes, Twitter, to the State Department",
+   "day": "Nov. 30, 2021",
+   "page": "p. 188",
+   "quotes": [
+    {
+     "text": "We also continue to take action on a range of accounts that violate our Terms of Service, and to look at ways we can help ensure safety on and off the platform.",
+     "bold": [
+      "take action on a range of accounts that violate our Terms of Service"
+     ]
+    }
+   ],
+   "rests_on": "message 13, State3_Part_03_pp_00883-01323.pdf p. 188, header \"Sent: Tuesday, November 30, 2021 12:29\""
+  },
+  {
+   "id": "R4",
+   "msg": "14",
+   "party": "state",
+   "who": "A State Department writer (name blacked out), Global Engagement Center, to John Hughes",
+   "day": "Nov. 30, 2021",
+   "page": "pp. 187-188",
+   "quotes": [
+    {
+     "text": "We would approach it from an analyst perspective rather than a policy perspective – commenting on what we've seen from our recent products – so it should complement your discussions with AF/E.",
+     "bold": [
+      "from an analyst perspective rather than a policy perspective"
+     ]
+    }
+   ],
+   "rests_on": "message 14, State3_Part_03_pp_00883-01323.pdf pp. 187-188, header \"On Tue, Nov 30, 2021 at 1:01 PM [blacked out] <[blacked out]@state.gov> wrote:\""
+  },
+  {
+   "id": "R5",
+   "msg": "21",
+   "party": "state",
+   "who": "A State Department writer (name blacked out), to John Hughes",
+   "day": "Dec. 21, 2021",
+   "page": "p. 185",
+   "quotes": [
+    {
+     "text": "Hope all is well – just circling back to this as GEC recently released an updated Twitter analysis yesterday.",
+     "bold": [
+      "GEC recently released an updated Twitter analysis"
+     ]
+    }
+   ],
+   "rests_on": "message 21, State3_Part_03_pp_00883-01323.pdf p. 185, header \"On Tue, Dec 21, 2021 at 8:44 AM [blacked out] <[blacked out]@state.gov> wrote:\""
+  },
+  {
+   "id": "R6",
+   "msg": "23",
+   "party": "state",
+   "who": "A State Department writer (name blacked out), to John Hughes",
+   "day": "Dec. 22, 2021",
+   "page": "p. 185",
+   "quotes": [
+    {
+     "text": "Before Meeting: GEC shares toplines with Twitter for T&S to prepare/bring the correct attendees",
+     "bold": [
+      "GEC shares toplines with Twitter"
+     ]
+    }
+   ],
+   "rests_on": "message 23, State3_Part_03_pp_00883-01323.pdf p. 185, header \"Sent: Wed, 22 Dec 2021 14:55:20 +0000\""
+  }
+ ],
+ "invitation": {
+  "ground": "#eceef1",
+  "title_size": 42,
+  "size": 40,
+  "title": "Apart from the thread: an invitation in the same file (p. 170). No page joins it to the messages above.",
+  "rests_on": "the invitation, State3_Part_03_pp_00883-01323.pdf p. 170, header \"Sent: Wed, 17 Nov 2021 17:09:28 +0000\"; the label: State2_Part_15_pp_06250-06695.pdf p. 321",
+  "lines": [
+   {
+    "id": "INV.sent",
+    "text": "Invitation sent Wed. Nov. 17, 2021",
+    "bold": true
+   },
+   {
+    "id": "INV.subject",
+    "text": "Subject: \"USG/Twitter discussion\""
+   },
+   {
+    "id": "INV.to",
+    "text": "To: \"John Hughes;Shannon Raj;\" [blacked out] \"(CPS/OTI/OFC TRANSTN INTIATVES);\" [blacked out]"
+   },
+   {
+    "id": "INV.body",
+    "text": "Below the header: \"Microsoft Teams meeting\""
+   },
+   {
+    "id": "INV.label",
+    "text": "\"(CPS/OTI/OFC TRANSTN INTIATVES)\" is a USAID office label: State2_Part_15, p. 321 prints it before a usaid.gov address."
+   }
+  ]
+ },
+ "foot": {
+  "size": 31,
+  "pitch": 42,
+  "lines": [
+   "Source: State Department records released on Senator Rand Paul's Senate page: State3_Part_03_pp_00883-01323.pdf, pp. 185 to 193 (STATE-2025-00004-0004825 to 0004833) and p. 170 (0004810); State2_Part_15_pp_06250-06695.pdf, p. 321 (0003633).",
+   "Pages 185 to 192 are pictures; read by eye. The pages print the thread newest first; the rows run oldest first. No hours are drawn: the headers print them in different forms. Red type: this card's emphasis."
+  ]
+ }
+}
