@@ -1,0 +1,156 @@
+{
+ "size": 3000,
+ "margin": 70,
+ "day_col": 540,
+ "quote_size": 62,
+ "who_size": 36,
+ "day_size": 64,
+ "page_size": 34,
+ "accent": {
+  "twitter": "#1d6fb8",
+  "state": "#4a4f5a"
+ },
+ "bold_ink": "#b3261e",
+ "headline": {
+  "size": 88,
+  "text": "Twitter to the State Department, July 14, 2021: \"This account which your team flag was suspended: https://twitter.com/knyrikks\"",
+  "red": [
+   "your team flag was suspended"
+  ]
+ },
+ "subhead": {
+  "size": 42,
+  "text": "An e-mail thread and one further e-mail in State Department records, July 14 to Sept. 16, 2021, oldest message first: the thread \"Transparency Report\" and an e-mail of Sept. 10 under its own subject. The headline is a whole line of a list in Twitter's e-mail of July 14 (its list number left out); each row quotes whole sentences or whole lines of one message, dated by that message's own header."
+ },
+ "rows": [
+  {
+   "id": "R1",
+   "msg": "M1",
+   "party": "twitter",
+   "who": "Neema Guliani, Twitter, to a State Department address",
+   "day": "July 14, 2021",
+   "page": "p. 215",
+   "quotes": [
+    {
+     "text": "Separately, following-up from our last meeting:",
+     "bold": [
+      "our last meeting"
+     ]
+    },
+    {
+     "text": "2. You had asked about the Propublica/NYTimes story. As I thought, the accounts raised in the story were suspended for violating our platform manipulation and spam policy.",
+     "bold": [
+      "suspended for violating our platform manipulation and spam policy"
+     ]
+    }
+   ],
+   "rests_on": "message M1, State3_Part_03_pp_00883-01323.pdf p. 215, header \"Sent: Wednesday, July 14, 2021 7:54 AM\""
+  },
+  {
+   "id": "R2",
+   "msg": "M2",
+   "party": "state",
+   "who": "A State Department writer (name blacked out), Technology Engagement Team, Global Engagement Center, to Neema Guliani",
+   "day": "July 14, 2021",
+   "page": "pp. 214-215",
+   "quotes": [
+    {
+     "text": "Thank you for the updates, I will share widely and return and questions or comments.",
+     "bold": [
+      "I will share widely"
+     ]
+    }
+   ],
+   "rests_on": "message M2, State3_Part_03_pp_00883-01323.pdf pp. 214-215, header \"Sent: Wednesday, July 14, 2021 9:23 AM\"",
+   "who_rests_on": "message M2, State3_Part_03_pp_00883-01323.pdf pp. 214-215, header \"Sent: Wednesday, July 14, 2021 9:23 AM\"; the signature: p. 214, foot, and p. 215, top"
+  },
+  {
+   "id": "R3",
+   "msg": "M3",
+   "party": "state",
+   "who": "A State Department writer (name blacked out), Technology Engagement Team, Global Engagement Center, to Neema Guliani and Todd O'Boyle",
+   "day": "Sept. 10, 2021",
+   "page": "p. 139",
+   "quotes": [
+    {
+     "text": "The GEC has become aware of potentially inauthentic behavior amplifying PRC narratives about Xinjiang.",
+     "bold": [
+      "potentially inauthentic behavior amplifying PRC narratives about Xinjiang"
+     ]
+    },
+    {
+     "text": "We wanted to share for your awareness in case this merits further review on your end.",
+     "bold": [
+      "further review on your end"
+     ]
+    }
+   ],
+   "rests_on": "message M3, State3_Part_03_pp_00883-01323.pdf p. 139, header \"Sent: Fri, 10 Sep 2021 21:04:11 +0000\""
+  },
+  {
+   "id": "R4",
+   "msg": "M4",
+   "party": "state",
+   "who": "A State Department writer (name blacked out), Technology Engagement Team, Global Engagement Center, to Neema Guliani",
+   "day": "Sept. 10, 2021",
+   "page": "p. 214",
+   "quotes": [
+    {
+     "text": "I also wanted to reach out to see about setting up another meeting, as our last sync was July 2.",
+     "bold": [
+      "our last sync was July 2"
+     ]
+    }
+   ],
+   "rests_on": "message M4, State3_Part_03_pp_00883-01323.pdf p. 214, header \"On Fri, Sep 10, 2021 at 5:07 PM [blacked out] <[blacked out] state.gov> wrote:\"; its own header \"Sent: Fri, 10 Sep 2021 21:07:26 +0000\": State3_Part_08 p. 269 (STATE-2025-00004-0007114)"
+  },
+  {
+   "id": "R5",
+   "msg": "M5",
+   "party": "twitter",
+   "who": "Neema Guliani, Twitter, to a State Department address",
+   "day": "Sept. 15, 2021",
+   "page": "pp. 213-214",
+   "quotes": [
+    {
+     "text": "Separately, let me know if you have a sense of specific topics/issues your team might want to raise.",
+     "bold": [
+      "topics/issues your team might want to raise"
+     ]
+    }
+   ],
+   "rests_on": "message M5, State3_Part_03_pp_00883-01323.pdf pp. 213-214, header \"Sent: Wednesday, September 15, 2021 7:52 AM\""
+  },
+  {
+   "id": "R6",
+   "msg": "M6",
+   "party": "state",
+   "who": "A State Department writer (name blacked out), Technology Engagement Team, Global Engagement Center, to Neema Guliani",
+   "day": "Sept. 16, 2021",
+   "page": "p. 213",
+   "quotes": [
+    {
+     "text": "Lastly, can you confirm any actions on the potentially inauthentic behavior amplifying PRC narratives about Xinjiang sent last week?",
+     "bold": [
+      "can you confirm any actions"
+     ]
+    },
+    {
+     "text": "At my cursory check, there seemed to have been independent enforcement action.",
+     "bold": [
+      "independent enforcement action"
+     ]
+    }
+   ],
+   "rests_on": "message M6, State3_Part_03_pp_00883-01323.pdf p. 213, header \"Sent: Thu, 16 Sep 2021 20:50:38 +0000\""
+  }
+ ],
+ "foot": {
+  "size": 31,
+  "pitch": 42,
+  "lines": [
+   "Source: State Department records released on Senator Rand Paul's Senate page: State3_Part_03_pp_00883-01323.pdf, pp. 139 to 141 (STATE-2025-00004-0004779 to 0004781) and pp. 213 to 215 (0004853 to 0004855); State3_Part_08_pp_03088-03528.pdf, pp. 269 and 270 (0007114 and 0007115), a second copy of the thread's first three messages, the one of Sept. 10 under its own header. The e-mail of Sept. 10 under its own subject: \"PRC narratives about Xinjiang - potentially inauthentic behavior\".",
+   "Pages 139 to 141, 213 to 215 and 269 are pictures, read by eye; p. 270 holds its words in the file's text. Pages 213 to 215 print the thread newest first; the rows run oldest first. No hours are drawn: the headers print them in different forms. Red type: this card's emphasis. Twitter here is the company of 2021."
+  ]
+ }
+}

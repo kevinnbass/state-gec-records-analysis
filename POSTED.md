@@ -9,3 +9,4 @@ the repository and its line changes when its picture is posted.
 | `posted/usaid_and_platforms_roster_card/` | 1 | not posted when this line was written (2026-12-11, US Central) |
 | `posted/gec_technology_engagement_two_slides_card/` | 2 | not posted when this line was written (2026-12-11, US Central) |
 | `posted/twitter_and_state_on_ethiopia_thread_card/` | 1 | not posted when this line was written (2026-12-11, US Central) |
+| `posted/twitter_and_gec_technology_engagement_team_2021_thread_card/` | 1 | not posted when this line was written (2026-12-11, US Central) |
