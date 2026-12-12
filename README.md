@@ -36,8 +36,15 @@ The text layer of every page was searched for "USAID" and the agency's full name
 Disinformation Primer, attached to e-mails, and were not read. The other 739 were grouped with the pages around them into 175 units; 48
 units repeat an earlier unit's text. The remaining 127 units (973 pages, 665 of them pages that print USAID) were read twice,
 independently, by an AI model, and the pages on which the two readings differed a third time. A line stands on a card only after it was
-read on the image of its page. No text recognition was run: of the 23,908 pages, one has no text layer, and a page that speaks of USAID
-without those words was not found by this search.
+read on the image of its page.
+
+What this search could not see. No text recognition was run for it. Of the 23,908 pages, the text layer of 4,651 (4,585 in the three sets
+and all 66 of the package) holds nothing beside the three marking lines and the page's number, and that of 496 more holds fewer than 40
+other characters. In a sample of every 40th of these 5,147 pages (128 pages), text recognition by machine found words on 102 (40
+characters or more beside the marks): slides and e-mails saved as images are among them. The words of these pages were neither searched
+nor read (31 of the pages stand among the 973 pages of the units that were read). A count on a card is therefore a count of what the
+other 18,761 pages print, and it may rise: this holds for the "9 matters" of `posted/usaid_and_platforms_roster_card`. A page that speaks
+of USAID without those words was not found either.
 
 ## What is here
 
