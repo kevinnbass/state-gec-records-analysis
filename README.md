@@ -45,7 +45,7 @@ did not see them (31 of them stand among the 973 pages of the units that were re
 
 On 2026-12-12, after the first two cards listed below were made, the embedded picture of every such page was hashed (4,873 pages embed one;
 they are 2,128 distinct pictures, because the same thread or paper stands in several files; 274 pages embed none) and every distinct
-picture was sent for transcription by machine (Gemini Flash; five pages have no transcription: four the service declined and one it refused). The
+picture was sent for transcription by machine (Gemini Flash; five pages have no transcription: one the service declined, and four that are copies of one picture it refused, a magazine cover). The
 transcriptions were searched for USAID as the text layer had been, and text layer and transcriptions were searched for nine office
 labels in round brackets, such as "(DDI/DRG)", that these files print only before usaid.gov addresses, on pages where a name is blacked
 out. This found three further matters that put USAID on a page with a named platform, each read on its page (Aug. 30, 2021; Nov. 17,
