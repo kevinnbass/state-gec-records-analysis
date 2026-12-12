@@ -1,0 +1,418 @@
+{
+ "mast": [
+  "mast",
+  "State Department records · USAID and the platforms"
+ ],
+ "number": [
+  "num",
+  "9"
+ ],
+ "headline": [
+  "head",
+  "matters in the State Department's records put USAID on a page with a named platform"
+ ],
+ "kicker": [
+  "kick",
+  "2021 to 2024, from 23,908 released pages on the State Department's Global Engagement Center (GEC)"
+ ],
+ "column": [
+  "col",
+  "Named platform"
+ ],
+ "foot": "Source: State Department records on the Global Engagement Center, released on Senator Rand Paul's Senate page, quoted word for word; each line names its file, its pages and the number printed on each page. The writers' names are blacked out or not drawn: a writer is named by a title only where a signature prints one.",
+ "type_px": {
+  "number": 92,
+  "headline": 32,
+  "kicker": 13.4,
+  "quote": 15.6,
+  "big": 33,
+  "who": 13.3,
+  "source": 10.2,
+  "date": 16.2,
+  "platform": 12.2
+ },
+ "css": ".pf.few{font-size:14.2px;line-height:1.2}",
+ "rows": [
+  {
+   "row": "R2",
+   "did": [
+    "R2"
+   ],
+   "red": null,
+   "src": [
+    [
+     "State2_Part_04",
+     [
+      "212",
+      "215"
+     ]
+    ]
+   ],
+   "platforms": [
+    "R2-Twitter"
+   ],
+   "lines": [
+    [
+     "w",
+     "R2",
+     [
+      [
+       "k",
+       "The GEC's weekly report, on its U.S.-Africa Tech Challenge. Twitter is on the list of partners:"
+      ]
+     ]
+    ],
+    [
+     "q",
+     "R2"
+    ]
+   ]
+  },
+  {
+   "row": "R3",
+   "did": [
+    "R3"
+   ],
+   "red": null,
+   "src": [
+    [
+     "State3_Part_01",
+     [
+      "429"
+     ]
+    ]
+   ],
+   "platforms": [
+    "R3-Facebook"
+   ],
+   "lines": [
+    [
+     "w",
+     "R3",
+     [
+      [
+       "k",
+       "The GEC's "
+      ],
+      [
+       "r",
+       "R3"
+      ],
+      [
+       "k",
+       " to State's AF and USAID colleagues. The subject line:"
+      ]
+     ]
+    ],
+    [
+     "q",
+     "R3"
+    ]
+   ]
+  },
+  {
+   "row": "R4",
+   "did": [
+    "R4a",
+    "R4b"
+   ],
+   "red": null,
+   "src": [
+    [
+     "State2_Part_15",
+     [
+      "317",
+      "318",
+      "322"
+     ]
+    ]
+   ],
+   "platforms": [
+    "R4-Facebook",
+    "R4-Twitter",
+    "R4-YouTube"
+   ],
+   "lines": [
+    [
+     "w",
+     "R4",
+     [
+      [
+       "k",
+       "A USAID writer, "
+      ],
+      [
+       "r",
+       "R4"
+      ],
+      [
+       "k",
+       ", to the GEC:"
+      ]
+     ]
+    ],
+    [
+     "q",
+     "R4"
+    ]
+   ]
+  },
+  {
+   "row": "R5",
+   "did": [
+    "R5"
+   ],
+   "red": "R5",
+   "src": [
+    [
+     "State3_Part_08",
+     [
+      "330",
+      "331",
+      "357"
+     ]
+    ]
+   ],
+   "platforms": [
+    "R5-Twitter"
+   ],
+   "lines": [
+    [
+     "w",
+     "R5",
+     [
+      [
+       "k",
+       "The GEC to a Twitter address. A "
+      ],
+      [
+       "r",
+       "R5"
+      ],
+      [
+       "k",
+       " sends a social media monitoring report on Ethiopia:"
+      ]
+     ]
+    ],
+    [
+     "q",
+     "R5b"
+    ],
+    [
+     "w",
+     "R5a",
+     [
+      [
+       "k",
+       "The report's acknowledgement:"
+      ]
+     ]
+    ],
+    [
+     "big",
+     "R5"
+    ]
+   ]
+  },
+  {
+   "row": "R6",
+   "did": [
+    "R6"
+   ],
+   "red": null,
+   "src": [
+    [
+     "State3_Part_11",
+     [
+      "108"
+     ]
+    ]
+   ],
+   "platforms": [
+    "R6-Meta"
+   ],
+   "lines": [
+    [
+     "w",
+     "R6",
+     [
+      [
+       "k",
+       "U.S. Embassy Khartoum to Meta staff, USAID looped in. Its "
+      ],
+      [
+       "r",
+       "R6"
+      ],
+      [
+       "k",
+       ":"
+      ]
+     ]
+    ],
+    [
+     "q",
+     "R6"
+    ]
+   ]
+  },
+  {
+   "row": "R8",
+   "did": [
+    "R8"
+   ],
+   "red": null,
+   "src": [
+    [
+     "State3_Part_07",
+     [
+      "236"
+     ]
+    ]
+   ],
+   "platforms": [
+    "R8-Meta",
+    "R8-TikTok",
+    "R8-Twitter",
+    "R8-Microsoft",
+    "R8-Discord"
+   ],
+   "lines": [
+    [
+     "w",
+     "R8",
+     [
+      [
+       "k",
+       "An invitation from a gifct.org address. The To line: a USAID address beside company addresses. The subject line:"
+      ]
+     ]
+    ],
+    [
+     "q",
+     "R8"
+    ]
+   ]
+  },
+  {
+   "row": "R7",
+   "did": [
+    "R7a",
+    "R7b"
+   ],
+   "red": null,
+   "src": [
+    [
+     "State3_Part_15",
+     [
+      "280",
+      "281"
+     ]
+    ]
+   ],
+   "platforms": [
+    "R7-Twitter",
+    "R7-Meta"
+   ],
+   "lines": [
+    [
+     "w",
+     "R7",
+     [
+      [
+       "k",
+       "State to Twitter staff, USAID addresses in the Cc line of the reply. The "
+      ],
+      [
+       "r",
+       "R7"
+      ],
+      [
+       "k",
+       ":"
+      ]
+     ]
+    ],
+    [
+     "q",
+     "R7"
+    ]
+   ]
+  },
+  {
+   "row": "R9",
+   "did": [
+    "R9"
+   ],
+   "red": null,
+   "src": [
+    [
+     "State1_Part_12",
+     [
+      "84",
+      "130"
+     ]
+    ]
+   ],
+   "platforms": [
+    "R9-Facebook",
+    "R9-Instagram",
+    "R9-Twitter",
+    "R9-YouTube",
+    "R9-WhatsApp"
+   ],
+   "lines": [
+    [
+     "w",
+     "R9",
+     [
+      [
+       "k",
+       "A State writer to the GEC's teams, on a paper that speaks of what platforms do:"
+      ]
+     ]
+    ],
+    [
+     "q",
+     "R9"
+    ]
+   ]
+  },
+  {
+   "row": "R10",
+   "did": [
+    "R10"
+   ],
+   "red": null,
+   "src": [
+    [
+     "State2_Part_08",
+     [
+      "69",
+      "84"
+     ]
+    ]
+   ],
+   "platforms": [
+    "R10-YouTube"
+   ],
+   "lines": [
+    [
+     "w",
+     "R10",
+     [
+      [
+       "k",
+       "A conflict assessment for USAID/Côte d'Ivoire monitored YouTube. Its authors:"
+      ]
+     ]
+    ],
+    [
+     "q",
+     "R10"
+    ]
+   ]
+  }
+ ]
+}

@@ -6,3 +6,4 @@ the repository and its line changes when its picture is posted.
 | folder | pictures | posted |
 |---|---|---|
 | `posted/gec_usaid_platforms_card/` | 1 | posted on 2026-12-11 at 6:04 PM US Central (2026-12-12T00:04:42Z): https://x.com/kevinnbass/status/2131540711409373335 . The picture saved from the post (2026-12-12T00:19:00Z) is byte for byte the folder's: sha256 `ae6573df24b955b6a75f2c9464ecef3f41a540676d71360db8a83c270b245180` |
+| `posted/usaid_and_platforms_roster_card/` | 1 | not posted when this line was written (2026-12-11, US Central) |

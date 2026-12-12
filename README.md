@@ -45,6 +45,7 @@ without those words was not found by this search.
 |---|---|
 | `SOURCE_FILES.tsv` | the 54 files: set, pages, length, sha256, address, the date the server gave, when fetched |
 | `posted/gec_usaid_platforms_card/` | one card: USAID and the Global Engagement Center, Nov. 15 to Dec. 22, 2021. `REPRODUCE.md` there says what it shows, what its pages do not say, how to rebuild the picture and how to check every element |
+| `posted/usaid_and_platforms_roster_card/` | one card: nine matters in these records that put USAID on a page with a named platform, 2021 to 2024, one dated row each. `REPRODUCE.md` there says what it shows, what its pages do not say, how to rebuild the picture and how to check every element |
 | `POSTED.md` | whether and where each card was posted by the compiler |
 | `LICENSE.md` | the licences |
 | `MANIFEST.sha256` | the sha256 of every file of this repository but itself |
