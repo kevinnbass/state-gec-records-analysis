@@ -1,0 +1,183 @@
+{
+ "size": 3000,
+ "margin": 70,
+ "day_col": 540,
+ "quote_size": 64,
+ "who_size": 37,
+ "day_size": 64,
+ "page_size": 34,
+ "accent": {
+  "twitter": "#1d6fb8",
+  "state": "#4a4f5a"
+ },
+ "bold_ink": "#b3261e",
+ "headline": {
+  "size": 92,
+  "msg": "9@08p330",
+  "text": "The State Department to Twitter, Feb. 1, 2022: \"Thanks for facilitating a great analyst exchange this past month.\"",
+  "quote": "Thanks for facilitating a great analyst exchange this past month.",
+  "red": [
+   "great analyst exchange"
+  ],
+  "rests_on": "message 9@08p330 of data/messages.tsv, State3_Part_08_pp_03088-03528.pdf pp. 330-331, header \"On Tue, Feb 1, 2022 at 8:25 AM [blacked out] <[blacked out]@state.gov> wrote:\""
+ },
+ "subhead": {
+  "size": 44,
+  "text": "What came after the Ethiopia thread, in State Department records, Jan. 4 to Feb. 1, 2022, oldest first. Each row quotes whole sentences of one message (the calendar row, two lines of one acceptance), dated by its own header. CARD, in these e-mails: \"a local Ethiopian civil society organization\".",
+  "card_quote": "a local Ethiopian civil society organization",
+  "card_msg": "9@08p330",
+  "rests_on": "the headers of the five rows below; \"a local Ethiopian civil society organization\": message 9@08p330, State3_Part_08_pp_03088-03528.pdf p. 330"
+ },
+ "rows": [
+  {
+   "id": "R1",
+   "msg": "1@08p294",
+   "party": "state",
+   "day": "Jan. 4, 2022",
+   "page": "Part_08, p. 294",
+   "who": "A State Department writer (name blacked out), to John Hughes of Twitter",
+   "quotes": [
+    {
+     "text": "Please see below for the top lines so you can at least socialize this with T&S.",
+     "red": [
+      "socialize this with T&S"
+     ]
+    },
+    {
+     "text": "Analysis of a sample of more than 1.2 million tweets showed that communities of accounts—both supporting and opposing Ethiopia's Abiy government—have engaged in the coordinated amplification of targeted narratives on Twitter.",
+     "red": [
+      "supporting and opposing"
+     ]
+    }
+   ],
+   "rests_on": "message 1@08p294 of data/messages.tsv, State3_Part_08_pp_03088-03528.pdf p. 294, header \"On Tue, Jan 4, 2022 at 11:56 AM [blacked out] <[blacked out]@state.gov> wrote:\""
+  },
+  {
+   "id": "R2",
+   "msg": "3@08p293",
+   "party": "twitter",
+   "day": "Jan. 5, 2022",
+   "page": "Part_08, p. 293",
+   "who": "John Hughes of Twitter, to State Department addresses (names blacked out)",
+   "quotes": [
+    {
+     "text": "Thanks again for the helpful material.",
+     "red": []
+    },
+    {
+     "text": "I've passed along to my T&S colleagues, and they look forward to the conversation.",
+     "red": [
+      "passed along to my T&S colleagues"
+     ]
+    }
+   ],
+   "rests_on": "message 3@08p293 of data/messages.tsv, State3_Part_08_pp_03088-03528.pdf p. 293, header \"Sent: Wednesday, January 5, 2022 12:18 PM\""
+  },
+  {
+   "id": "R3",
+   "msg": "ACC3@11p37",
+   "party": "state",
+   "day": "Jan. 7, 2022",
+   "page": "Part_11, p. 37",
+   "kind": "calendar",
+   "who": "A calendar invitation, as accepted from an address ending twitter.com (name blacked out); the day is this acceptance's \"Sent\" line",
+   "quotes": [
+    {
+     "text": "Ethiopia: Twitter/State Exchange on GEC's Analysis",
+     "red": [
+      "Twitter/State Exchange on GEC's Analysis"
+     ],
+     "line": "title"
+    },
+    {
+     "label": "When",
+     "text": "Fri Jan 14, 2022 11am – 12pm Pacific Time - Los Angeles",
+     "line": "when"
+    }
+   ],
+   "note": "The invitation's text is signed \"Foreign Affairs Officer / Global Engagement Center / U.S. Department of State\"; this copy is the acceptance from an address ending twitter.com; 7 entries under \"Who\", 4 of them ending \"@twitter.com\" (names blacked out).",
+   "note_facts": {
+    "signature": "Foreign Affairs Officer / Global Engagement Center / U.S. Department of State",
+    "listed": 7,
+    "at_twitter": 4
+   },
+   "rests_on": "message ACC3@11p37 of data/messages.tsv, State3_Part_11_pp_04411-04851.pdf p. 37, header \"Sent: Fri, 7 Jan 2022 16:21:50 +0000\""
+  },
+  {
+   "id": "R4",
+   "msg": "9@08p330",
+   "party": "state",
+   "day": "Feb. 1, 2022",
+   "page": "Part_08, pp. 330-331",
+   "who": "A State Department writer (name blacked out), Foreign Affairs Officer, Global Engagement Center, to John Hughes of Twitter",
+   "quotes": [
+    {
+     "text": "I've the latest biweekly social media monitoring report for the period of January 1-15, 2022 from CARD.",
+     "red": []
+    },
+    {
+     "text": "This is a public report that can be shared broadly.",
+     "red": []
+    }
+   ],
+   "rests_on": "message 9@08p330 of data/messages.tsv, State3_Part_08_pp_03088-03528.pdf pp. 330-331, header \"On Tue, Feb 1, 2022 at 8:25 AM [blacked out] <[blacked out]@state.gov> wrote:\"",
+   "who_rests_on": "message 9@08p330 of data/messages.tsv, State3_Part_08_pp_03088-03528.pdf pp. 330-331, header \"On Tue, Feb 1, 2022 at 8:25 AM [blacked out] <[blacked out]@state.gov> wrote:\"; its signature on p. 331: \"Foreign Affairs Officer / Global Engagement Center / U.S. Department of State\""
+  },
+  {
+   "id": "R5",
+   "msg": "10@08p330",
+   "party": "twitter",
+   "day": "Feb. 1, 2022",
+   "page": "Part_08, pp. 330-331",
+   "who": "John Hughes of Twitter, to the State Department writer; as the page prints under the chain: Global Head of Geopolitical and Economic Public Policy Strategy",
+   "quotes": [
+    {
+     "text": "We enjoyed the exchange last month as well, and look forward to keeping in touch on that and other issues.",
+     "red": [
+      "We enjoyed the exchange last month"
+     ]
+    },
+    {
+     "text": "And thanks for forwarding the CARD report.",
+     "red": []
+    },
+    {
+     "text": "I'll make sure to circulate it here.",
+     "red": [
+      "circulate it here"
+     ]
+    }
+   ],
+   "rests_on": "message 10@08p330 of data/messages.tsv, State3_Part_08_pp_03088-03528.pdf p. 330, header \"On Tue, Feb 1, 2022 at 5:02 PM John Hughes <[blacked out]@twitter.com> wrote:\"",
+   "who_rests_on": "message 10@08p330 of data/messages.tsv, State3_Part_08_pp_03088-03528.pdf p. 330, header \"On Tue, Feb 1, 2022 at 5:02 PM John Hughes <[blacked out]@twitter.com> wrote:\"; the title: the signature \"John Hughes / Global Head of Geopolitical and Economic Public Policy Strategy\" on State3_Part_08_pp_03088-03528.pdf p. 331, the first of the two, standing at the quoting level of message 10"
+  }
+ ],
+ "apart": {
+  "ground": "#eceef1",
+  "title_size": 40,
+  "size": 42,
+  "msg": "12@08p357",
+  "title": "Set apart: not an e-mail. The last page of the CARD report that the e-mail of Feb. 1 forwards (Part_08, p. 357), under \"Acknowledgement\":",
+  "quotes": [
+   {
+    "text": "This report was produced as part of the CARD Social Media Monitoring Project."
+   },
+   {
+    "text": "The Project is supported by technical assistance and a sub-grant from the USAID.",
+    "red": [
+     "a sub-grant from the USAID"
+    ]
+   }
+  ],
+  "rests_on": "item 12@08p357 of data/messages.tsv, State3_Part_08_pp_03088-03528.pdf p. 357 (STATE-2025-00004-0007202), the report attached to message 11b@08p330 (\"Attachments: 02 - 007 - SM Monitoring Reports - CARD.pdf\")"
+ },
+ "foot": {
+  "size": 31,
+  "pitch": 42,
+  "lines": [
+   "Source: State Department e-mails released on Senator Rand Paul's Senate page: State3_Part_08_pp_03088-03528.pdf, pp. 293, 294, 330, 331, 357 (STATE-2025-00004-0007138, 0007139, 0007175, 0007176, 0007202); State3_Part_11_pp_04411-04851.pdf, p. 37 (0008205).",
+   "Pages 294 and 37 are pictures, read by eye. The pages print each thread newest first; the rows run oldest first. The days are the headers' own; their hours are not drawn. Red type: this card's emphasis. Twitter here is the company of early 2022."
+  ],
+  "rests_on": "data/pages.tsv"
+ }
+}
