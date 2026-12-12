@@ -1,6 +1,6 @@
 file	what	bytes	sha256
 CHECKS.md	what the checks do	1879	1a9d604bb2d21935b8e73fc64d9ac8936f5fdd756f2db215b27b9cae95d88f58
-LIMITS.md	what the pages do not show; limits of the card	4659	4dacaeebf7a15ca48f7027c0e48c00ee192944eb7b54a75b357217649ebadce6
+LIMITS.md	what the pages do not show; limits of the card	4981	4ff9e9dac4d315e0d8467b6cc4d56a437b2869831f284a1c0072b8f6fdaaee11
 REPRODUCE.md	how to rebuild the card from the released files	4292	afbf1fc1d20af9ec2f606816d62a83eeab41e772e8d5ff16e81a8554915d29fd
 build/EXPECTED.sha256	the sha256 of what the builder writes	159	1642ec11c10a6fac76726b6424af3cb2b48faea4ad48b9593a35621a95e4f134
 build/build_card.py	the builder	7085	23de0870258c3f8b067ec681259cc7d11b8a8cedc9329d5422126131bbf4ff00

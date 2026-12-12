@@ -1,7 +1,7 @@
 file	what	bytes	sha256
 CHECKS.md	what the checks do	1848	2fba9e54a77e6891bd246c6012d9c8bcc5dc2e925cfc704451e81f99bbaf6fcb
 LIMITS.md	what the slides do not say; what the card counts	4059	dddcde7059f3ceaa077aab223eaea199d87c9061cf024106f4b008ed118f0e54
-REPRODUCE.md	how to rebuild the card from the released file	3747	afa4500af52ca91b17a1eaa1e1bf3b29cc76c82eba9059c6aa4956920aa77a2f
+REPRODUCE.md	how to rebuild the card from the released file	3756	b2f70fd55c8fd08e0377c21defcab5261505bf1577dcc74d0723ac62c1c3a9cd
 build/EXPECTED.sha256	the sha256 of what the builder writes	340	88d72a77a34aa545f321b944f38434cb97643c6302df7a066b65821430eac799
 build/build_card.py	the builder	3524	004e50e119255df0b5d99f286996f298454eedbf9d9b90e7e96432f92f1903c8
 build/fonts/LICENSE_Liberation_fonts_SIL_OFL_1.1.txt	font or font licence	5756	f32df582a2aab128c07b2f7e36e7b928dc5f6bd82657b905c04f91459f9e5cf9

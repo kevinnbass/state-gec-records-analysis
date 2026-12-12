@@ -4,7 +4,7 @@ For an agent that has only this repository: this folder stands in it as `posted/
 
 ## What the card shows
 
-Two slide pages of State Department records on the Global Engagement Center (GEC), as the State Department released them: p. 247,
+Two slide pages of State Department records on the Global Engagement Center (GEC), as released on Senator Rand Paul's Senate page: p. 247,
 "TE Outreach To Major Platforms", and p. 248, "TE's Four Year Strategy: Partners Supported". Each slide is a region of its page rendered at
 300 dpi, placed unchanged. Above each slide a label names the slide, the file, the page and the number printed on it, and says where the date
 stands: the run of twelve slides (pp. 237 to 248) opens on p. 237 with "GEC", "Technology Engagement Division (TE)" and "January 26, 2023".
