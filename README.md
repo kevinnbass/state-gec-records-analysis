@@ -49,8 +49,8 @@ picture was sent for transcription by machine (Gemini Flash; five pages have no 
 transcriptions were searched for USAID as the text layer had been, and text layer and transcriptions were searched for nine office
 labels in round brackets, such as "(DDI/DRG)", that these files print only before usaid.gov addresses, on pages where a name is blacked
 out. This found three further matters that put USAID on a page with a named platform, each read on its page (Aug. 30, 2021; Nov. 17,
-2021; April 28, 2023). The "9 matters" of `posted/usaid_and_platforms_roster_card` are therefore twelve by the same rule; that card was
-not posted and will be replaced. A transcription is a lead and no more: a line stands on a card only after it was read on the image of
+2021; April 28, 2023). The card of `posted/usaid_and_platforms_roster_card` first stood here with nine matters; it was not posted in
+that form and now has twelve rows by the same rule (the nine-row form is in this repository's history). A transcription is a lead and no more: a line stands on a card only after it was read on the image of
 its page. A page that speaks of USAID in other words was not found by any of these searches.
 
 ## What is here
@@ -59,7 +59,7 @@ its page. A page that speaks of USAID in other words was not found by any of the
 |---|---|
 | `SOURCE_FILES.tsv` | the 54 files: set, pages, length, sha256, address, the date the server gave, when fetched |
 | `posted/gec_usaid_platforms_card/` | one card: USAID and the Global Engagement Center, Nov. 15 to Dec. 22, 2021. `REPRODUCE.md` there says what it shows, what its pages do not say, how to rebuild the picture and how to check every element |
-| `posted/usaid_and_platforms_roster_card/` | one card: nine matters in these records that put USAID on a page with a named platform, 2021 to 2024, one dated row each. Its count is superseded (twelve by the same rule: see "How the pages were found"); not posted, to be replaced. `REPRODUCE.md` there says what it shows, what its pages do not say, how to rebuild the picture and how to check every element |
+| `posted/usaid_and_platforms_roster_card/` | one card: twelve matters in these records that put USAID on a page with a named platform, 2021 to 2024, one dated row each (two of the rows rest on a USAID office label and one on a list of suggested invitees, as its Limits say). `REPRODUCE.md` there says what it shows, what its pages do not say, how to rebuild the picture and how to check every element |
 | `posted/gec_technology_engagement_two_slides_card/` | one card that shows two slide pages as released: "TE Outreach To Major Platforms" (p. 247) and "TE's Four Year Strategy: Partners Supported" (p. 248) of State3_Part_01, cropped from the pages at 300 dpi and unchanged, and the same card with boxes added round the list headed "Funding recipients:" and the three places that print "USAID". These pages are pictures: the folder holds the page images and the words as read by eye. `REPRODUCE.md` and `LIMITS.md` there say what it shows, what the slides do not say, how to rebuild the pictures and how to check them |
 | `posted/twitter_and_state_on_ethiopia_thread_card/` | one card: six dated rows from one e-mail thread of Twitter and the State Department on Ethiopia, Nov. 15 to Dec. 22, 2021, oldest message first (State3_Part_03, pp. 185 to 192), and, set apart from the rows, an invitation sent Nov. 17, 2021 in the same file (p. 170) whose To line carries a USAID office label. The thread's pages are pictures: the folder holds the page images and every message of those pages as read by eye. `REPRODUCE.md` and `LIMITS.md` there say what it shows, what the pages do not show, how to rebuild the picture and how to check every string |
 | `POSTED.md` | whether and where each card was posted by the compiler |

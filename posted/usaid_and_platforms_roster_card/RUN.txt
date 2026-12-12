@@ -1,5 +1,5 @@
 RUN.txt: the trial of posted/usaid_and_platforms_roster_card/ (paths: <trial> the trial folder, <python> a Python with playwright 1.62.0)
-started 2026-12-12T00:32:39Z; the command ended 2026-12-12T00:32:42Z; the checks ended 2026-12-12T00:32:42Z (clock: date -u)
+started 2026-12-12T04:29:02Z; the command ended 2026-12-12T04:29:04Z; the checks ended 2026-12-12T04:29:05Z (clock: date -u)
 <trial>/analysis: an otherwise empty folder holding a copy of this pack at posted/usaid_and_platforms_roster_card/ (without RUN.txt, PACK.tsv and SHA256SUMS.txt), made read-only before the command
 browser: Google Chrome 158.0.8127.88 
 environment of the shell (all of it): PATH=<python>/bin:/usr/bin:/bin HOME=<trial>/home TMPDIR=<trial>/tmp ANALYSIS=<trial>/analysis OUT=<trial>/out
@@ -11,7 +11,7 @@ the command, as written in REPRODUCE.md ("## The command"), run with bash -e:
   cmp "$OUT/cards/card-1.png" "$ANALYSIS/posted/usaid_and_platforms_roster_card/usaid_and_platforms_roster_card_01.png"
 exit status 0
 its output:
-  cards 1; elements 74; claims 79
+  cards 1; elements 91; claims 97
   captured with google-chrome 158.0.8127.88: card-1.png 3000x3000
   cards/card-1.html: OK
   cards/elements.tsv: OK
@@ -48,25 +48,26 @@ its output:
   D: ok
   N: ok
   KW: ok
-  CHECK PASS 74 elements
+  CHECK PASS 91 elements
   reported by Q1: a changed word in a quotation, drawn and claimed alike (c1.quote08: not the whole roster line R2 on State2_Part_04_pp_01342-01788.pdf p. 215)
-  reported by Q1: the long quotation of April 24 cut short (c1.quote56: not the whole roster line R7 on State3_Part_15_pp_06175-06614.pdf p. 280)
+  reported by Q1: the long quotation of April 24 cut short (c1.quote68: not the whole roster line R7 on State3_Part_15_pp_06175-06614.pdf p. 280)
   reported by CEN: the centre cut short (the centre is not drawn whole, once)
-  reported by Q2: a wrong page for the centre (c1.quote33: not on State3_Part_08_pp_03088-03528.pdf p. 333)
+  reported by Q2: a wrong page for the centre (c1.quote45: not on State3_Part_08_pp_03088-03528.pdf p. 333)
   reported by CEN: the centre in small type (the centre is not the largest line of type)
   reported by CEN: a second red row (the centre is not the one red row of Feb. 1, 2022 in large type)
-  reported by K: the centre given to the GEC (c1.quote33: whose_words 'gec', the roster's 'report')
-  reported by CNT: the number 11 (with the two matters that left the cut) (the number drawn ['11'] is not the number of rows, 9)
+  reported by K: the centre given to the GEC (c1.quote45: whose_words 'gec', the roster's 'report')
+  reported by CNT: the number 13 (a thirteenth matter the table does not hold) (the number drawn ['13'] is not the number of rows, 12)
+  reported by CNT: the number 9, the count before the picture pages were searched (the number drawn ['9'] is not the number of rows, 12)
   reported by CNT: "USAID contacted platforms" in the headline (the headline is not the sentence the number counts)
   reported by X: "USAID contacted platforms 9 times" (c1.headline03: 'USAID contacted' in the card's own words)
-  reported by ROWS: a row left out (the rows are not the nine matters in order)
-  reported by CNT: a row left out and the number kept (the number drawn ['9'] is not the number of rows, 8)
-  reported by X: "asked Twitter" (c1.cardwords30: 'asked Twitter' in the card's own words)
-  reported by X: "remove" (c1.cardwords30: 'removed' in the card's own words)
-  reported by X: "take down" (c1.cardwords53: 'take it down' in the card's own words)
-  reported by X: "USAID sent" (c1.cardwords28: 'USAID sent' in the card's own words)
-  reported by X: "USAID flagged" (c1.cardwords53: 'USAID flagged' in the card's own words)
-  reported by X: one thing said to follow from another (c1.cardwords14: 'in response' in the card's own words)
+  reported by ROWS: a row left out (the rows are not the twelve matters in order)
+  reported by CNT: a row left out and the number kept (the number drawn ['12'] is not the number of rows, 11)
+  reported by X: "asked Twitter" (c1.cardwords42: 'asked Twitter' in the card's own words)
+  reported by X: "remove" (c1.cardwords42: 'removed' in the card's own words)
+  reported by X: "take down" (c1.cardwords65: 'take it down' in the card's own words)
+  reported by X: "USAID sent" (c1.cardwords40: 'USAID sent' in the card's own words)
+  reported by X: "USAID flagged" (c1.cardwords65: 'USAID flagged' in the card's own words)
+  reported by X: one thing said to follow from another (c1.cardwords21: 'in response' in the card's own words)
   reported by ROW: Feb. 5, 2021: USAID said to work with Twitter (Feb. 5, 2021: 'USAID works with Twitter' in the row's own words)
   reported by ROW: Feb. 5, 2021: a sum (Feb. 5, 2021: 'paid' in the row's own words)
   reported by ROW: Feb. 5, 2021: the partner the text layer misprints (Feb. 5, 2021: 'Informs' in the row's own words)
@@ -79,37 +80,50 @@ its output:
   reported by ROW: April 10, 2023: the letters spelled out (April 10, 2023: 'Global Internet Forum' in the row's own words)
   reported by ROW: Aug. 17, 2023: who made the review (Aug. 17, 2023: 'made for USAID' in the row's own words)
   reported by ROW: May 2024: an exchange with YouTube (May 2024: 'with YouTube' in the row's own words)
-  reported by STR: the struck handling line drawn (c1.cardwords61: the struck handling line is drawn)
+  reported by STR: the struck handling line drawn (c1.cardwords78: the struck handling line is drawn)
   reported by STR: the struck handling line quoted in REPRODUCE.md (REPRODUCE.md quotes the struck handling line)
-  reported by P: a platform its page does not print (c1.platform48: 'Telegram' is no mark of row R8)
-  reported by P: a platform mark set on a page that does not print it (c1.platform73: the page does not print the words behind 'YouTube')
+  reported by P: a platform its page does not print (c1.platform60: 'Telegram' is no mark of row R8)
+  reported by P: a platform mark set on a page that does not print it (c1.platform90: the page does not print the words behind 'YouTube')
   reported by TOT: a total of platforms (c1.column05: a number in the card's own words: 'Twitter 6, Meta 3')
   reported by TOT: a total of companies in words (c1.kicker04: a number in the card's own words: "five companies, from   on the State Department's Global Enga")
   reported by CAU: a box beside the rows (c1.box99: an element of kind box: nothing stands beside the rows)
   reported by CAU: a key (c1.key99: an element of kind key: nothing stands beside the rows)
-  reported by CAU: a caution in the foot (c1.foot74: 'No page': a caution on the card)
+  reported by CAU: a caution in the foot (c1.foot91: 'No page': a caution on the card)
   reported by LIM: Limits without the sentence on USAID writers (Limits does not say: 'In none of the rows does a USAID writer write to a company.')
   reported by LIM: a changed word in a quotation in Limits (not in Limits, or not on State3_Part_08 p. 333: 'the autonomy of the monitoring team is protected')
   reported by LIM: Limits without the call (Limits does not say: 'No page given shows that a call took place.')
+  reported by LIM: Limits without what the number is not (Limits does not say: 'What the number is not.')
+  reported by LIM: Limits without the words searched for being limited (Limits does not say: 'A page that speaks of USAID in other words was not found.')
+  reported by LIM: Limits without the suggested list as the weakest row (Limits does not say: 'Aug. 30, 2021 is the weakest row: a suggested list.')
   reported by LIM: Limits without the hold of December 2021 (not in Limits, or not on State2_Part_15 p. 319: "Yes, let's hold off for now.")
-  reported by NAME: the name of the Twitter addressee (c1.cardwords28: 'Hughes': a name drawn)
+  reported by NAME: the name of the Twitter addressee (c1.cardwords40: 'Hughes': a name drawn)
   reported by NAME: the foot without the line on names (the foot does not say once how names stand)
-  reported by SRC: the source called the USAID Files (c1.foot74: names the USAID Files)
-  reported by ORG: an organization named (c1.cardwords30: 'Internews' is no word of the lexicon (an organization or person named?))
-  reported by PR: a pronoun for a writer (c1.cardwords30: a pronoun outside quotation marks)
+  reported by SRC: the source called the USAID Files (c1.foot91: names the USAID Files)
+  reported by ORG: an organization named (c1.cardwords42: 'Internews' is no word of the lexicon (an organization or person named?))
+  reported by PR: a pronoun for a writer (c1.cardwords42: a pronoun outside quotation marks)
   reported by U: a row id drawn (c1.cardwords07: a row id or folder name drawn)
-  reported by T: a wrong number printed on a page (c1.source34: State3_Part_08_pp_03088-03528.pdf p. 357 does not print STATE-2025-00004-0007203 in data/pages.ts)
-  reported by T: a wrong page on a source line (c1.source41: State3_Part_11_pp_04411-04851.pdf p. 109 does not print STATE-2025-00004-0008276 in data/pages.ts)
+  reported by T: a wrong number printed on a page (c1.source46: State3_Part_08_pp_03088-03528.pdf p. 357 does not print STATE-2025-00004-0007203 in data/pages.ts)
+  reported by T: a wrong page on a source line (c1.source53: State3_Part_11_pp_04411-04851.pdf p. 109 does not print STATE-2025-00004-0008276 in data/pages.ts)
   reported by S: a source line without a page its row stands on (c1.source09: does not name State2_Part_04_pp_01342-01788.pdf p. 212 (D:R2))
-  reported by D: a wrong date (c1.date27: draws 'Feb. 2, 2022', the claim 'Feb. 1, 2022')
-  reported by D: a wrong date, drawn and claimed alike (c1.date36: draws 'March 8, 2023', the pages print [(2023, 3, 7)])
-  reported by D: a span of days cut to its first day (c1.date18: draws 'Dec. 15, 2021', the claim 'Dec. 15 to 22, 2021')
-  reported by D: two rows out of order (c1.date43: out of order)
-  reported by N: a title not as its page prints it (c1.role29: title 'Foreign Affairs Adviser' not as printed on State3_Part_08_pp_03088-03528.pdf p. 331)
+  reported by D: a wrong date (c1.date39: draws 'Feb. 2, 2022', the claim 'Feb. 1, 2022')
+  reported by D: a wrong date, drawn and claimed alike (c1.date48: draws 'March 8, 2023', the pages print [(2023, 3, 7)])
+  reported by D: a span of days cut to its first day (c1.date30: draws 'Dec. 15, 2021', the claim 'Dec. 15 to 22, 2021')
+  reported by D: two rows out of order (c1.date39: out of order)
+  reported by N: a title not as its page prints it (c1.role41: title 'Foreign Affairs Adviser' not as printed on State3_Part_08_pp_03088-03528.pdf p. 331)
   reported by KW: a changed word in a line of the card (K:R10: the line as drawn "A conflict assessment for USAID/Côte d'Ivoire monitored YouT" is not its line in dat)
-  reported by Q4: a quoted run in the card's own words (c1.cardwords61: a quoted run in the card's own words)
+  reported by Q4: a quoted run in the card's own words (c1.cardwords78: a quoted run in the card's own words)
+  reported by ROW: Nov. 17, 2021: USAID attended (Nov. 17, 2021: 'attend' in the row's own words)
+  reported by ROW: Nov. 17, 2021: the discussion took place (Nov. 17, 2021: 'took place' in the row's own words)
+  reported by ROW: Nov. 17, 2021: a name before the label (Nov. 17, 2021: 'Shannon Raj, an addressee' in the row's own words)
+  reported by ROW: Nov. 17, 2021: who sent it (Nov. 17, 2021: 'from the GEC' in the row's own words)
+  reported by ROW: April 28, 2023: the addressees came (April 28, 2023: 'came' in the row's own words)
+  reported by ROW: April 28, 2023: the meeting took place (April 28, 2023: 'took place' in the row's own words)
+  reported by ROW: April 28, 2023: a name before the labels (April 28, 2023: 'Jane Doe, addressees' in the row's own words)
+  reported by ROW: Aug. 30, 2021: someone was invited (Aug. 30, 2021: 'invited' in the row's own words)
+  reported by ROW: Aug. 30, 2021: someone came (Aug. 30, 2021: 'came' in the row's own words)
+  reported by S: a row on an office label without the page of its basis (c1.source28: a row on an office label names the page of its basis, and only such a row)
   reported by V: an element citing a claim that does not exist (c1.mast01: cites K:nowhere, not in claims.tsv)
-  CONTROL PASS: 60 of 60 changes reported
+  CONTROL PASS: 74 of 74 changes reported
 
 pictures of the pack written at the top of OUT, byte for byte: 1 of 1; lines of the table of expected outputs that hold: 4 of 4
 files written or changed in the analysis copy: 0

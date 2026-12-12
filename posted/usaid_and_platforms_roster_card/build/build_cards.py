@@ -1,5 +1,5 @@
 """build_cards.py: draws the roster card on USAID and the platforms in the State Department's records on the Global Engagement Center (GEC),
-released on Senator Rand Paul's Senate page: nine matters, 2021 to 2024, one dated row each, in the order of the days their pages print; each
+released on Senator Rand Paul's Senate page: twelve matters, 2021 to 2024, one dated row each, in the order of the days their pages print; each
 row says who writes to whom, quotes one line in the page's own words (the row of Feb. 1, 2022 two), names the platforms on its pages and gives
 the file, the pages and the numbers printed on them. From ../data/ alone: data/pages.tsv holds the page text.
 
@@ -142,10 +142,10 @@ class Build:
 
     def source(self, srcs):
         parts, cls = [], []
-        for d, ps in srcs:
+        for d, ps, *label in srcs:          # a page named with a label (the basis of an office label) stands after the row's own pages
             f = self.file(d)
             nums = [self.pg[(f, x)]['number_printed_on_the_page'] for x in ps]
-            parts.append(f"{f}, {'pp.' if len(ps) > 1 else 'p.'} {', '.join(ps)} ({', '.join(nums)})")
+            parts.append((label[0] + ': ' if label else '') + f"{f}, {'pp.' if len(ps) > 1 else 'p.'} {', '.join(ps)} ({', '.join(nums)})")
             cls += [self.ct(f, x) for x in ps]
         return self.el('source', ' · '.join(parts), cls, 'div', 'qs')
 

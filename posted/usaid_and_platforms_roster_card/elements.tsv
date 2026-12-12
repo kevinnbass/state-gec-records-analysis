@@ -1,6 +1,6 @@
 element	card	kind	text	claims	waiting	whose_words
 c1.mast01	1	mast	State Department records · USAID and the platforms	K:mast		
-c1.number02	1	number	9	K:num		
+c1.number02	1	number	12	K:num		
 c1.headline03	1	headline	matters in the State Department's records put USAID on a page with a named platform	K:head		
 c1.kicker04	1	kicker	2021 to 2024, from 23,908 released pages on the State Department's Global Engagement Center (GEC)	K:kick		
 c1.column05	1	column	Named platform	K:col		
@@ -9,67 +9,84 @@ c1.cardwords07	1	cardwords	The GEC's weekly report, on its U.S.-Africa Tech Chal
 c1.quote08	1	quote	"""USAID's Democracy, Human Rights, and Governance Group (DRG) has agreed to help sponsor the GEC's U.S.-Africa Tech Challenge and to participate in the event's review panel."""	Q:R2		gec
 c1.source09	1	source	State2_Part_04_pp_01342-01788.pdf, pp. 212, 215 (STATE-2025-00009-0000273, STATE-2025-00009-0000276)	T:State2_Part_04_pp_01342-01788.pdf:212 T:State2_Part_04_pp_01342-01788.pdf:215		
 c1.platform10	1	platform	Twitter	C:R2-Twitter		
-c1.date11	1	date	Nov. 15, 2021	D:R3		
-c1.cardwords12	1	cardwords	The GEC's 	K:R3		
-c1.role13	1	role	Lead for Africa and the Middle East	R:R3		
-c1.cardwords14	1	cardwords	 to State's AF and USAID colleagues. The subject line:	K:R3		
-c1.quote15	1	quote	"""Flagging for AF and USAID: Facebook's Inaction on Ethiopia Hate Speech"""	Q:R3		gec
-c1.source16	1	source	State3_Part_01_pp_00001-00441.pdf, p. 429 (STATE-2025-00004-0004187)	T:State3_Part_01_pp_00001-00441.pdf:429		
-c1.platform17	1	platform	Facebook	C:R3-Facebook		
-c1.date18	1	date	Dec. 15 to 22, 2021	D:R4a D:R4b		
-c1.cardwords19	1	cardwords	A USAID writer, 	K:R4		
-c1.role20	1	role	Senior Digital Technology Advisor for Field Programs Division	R:R4		
-c1.cardwords21	1	cardwords	, to the GEC:	K:R4		
-c1.quote22	1	quote	"""questions about how we elevate content moderation issues related to mis/dis/mal-information (MDM) to global technology platforms like Facebook, Twitter and YouTube."""	Q:R4		usaid
-c1.source23	1	source	State2_Part_15_pp_06250-06695.pdf, pp. 317, 318, 322 (STATE-2025-00004-0003629, STATE-2025-00004-0003630, STATE-2025-00004-0003634)	T:State2_Part_15_pp_06250-06695.pdf:317 T:State2_Part_15_pp_06250-06695.pdf:318 T:State2_Part_15_pp_06250-06695.pdf:322		
-c1.platform24	1	platform	Facebook	C:R4-Facebook		
-c1.platform25	1	platform	Twitter	C:R4-Twitter		
-c1.platform26	1	platform	YouTube	C:R4-YouTube		
-c1.date27	1	date	Feb. 1, 2022	D:R5		
-c1.cardwords28	1	cardwords	The GEC to a Twitter address. A 	K:R5		
-c1.role29	1	role	Foreign Affairs Officer	R:R5		
-c1.cardwords30	1	cardwords	 sends a social media monitoring report on Ethiopia:	K:R5		
-c1.quote31	1	quote	"""As you know, CARD, a local Ethiopian civil society organization, runs a social media monitoring project as part of its media literacy program and develops periodic reports."""	Q:R5b		gec
-c1.cardwords32	1	cardwords	The report's acknowledgement:	K:R5a		
-c1.quote33	1	quote	"""The Project is supported by technical assistance and a sub-grant from the USAID."""	Q:R5		report
-c1.source34	1	source	State3_Part_08_pp_03088-03528.pdf, pp. 330, 331, 357 (STATE-2025-00004-0007175, STATE-2025-00004-0007176, STATE-2025-00004-0007202)	T:State3_Part_08_pp_03088-03528.pdf:330 T:State3_Part_08_pp_03088-03528.pdf:331 T:State3_Part_08_pp_03088-03528.pdf:357		
-c1.platform35	1	platform	Twitter	C:R5-Twitter		
-c1.date36	1	date	March 7, 2023	D:R6		
-c1.cardwords37	1	cardwords	U.S. Embassy Khartoum to Meta staff, USAID looped in. Its 	K:R6		
-c1.role38	1	role	Public Diplomacy Officer for Strategic Communications	R:R6		
-c1.cardwords39	1	cardwords	:	K:R6		
-c1.quote40	1	quote	"""Vida, Olga, thanks for your willingness to chat about fact checking and your work in Sudan."""	Q:R6		state
-c1.source41	1	source	State3_Part_11_pp_04411-04851.pdf, p. 108 (STATE-2025-00004-0008276)	T:State3_Part_11_pp_04411-04851.pdf:108		
-c1.platform42	1	platform	Meta	C:R6-Meta		
-c1.date43	1	date	April 10, 2023	D:R8		
-c1.cardwords44	1	cardwords	An invitation from a gifct.org address. The To line: a USAID address beside company addresses. The subject line:	K:R8		
-c1.quote45	1	quote	"""Updated invitation: Blue Team Working Group Meeting #6 @ Wed Apr 12, 2023"""	Q:R8		invitation
-c1.source46	1	source	State3_Part_07_pp_02647-03087.pdf, p. 236 (STATE-2025-00004-0006640)	T:State3_Part_07_pp_02647-03087.pdf:236		
-c1.platform47	1	platform	Meta	C:R8-Meta		
-c1.platform48	1	platform	TikTok	C:R8-TikTok		
-c1.platform49	1	platform	Twitter	C:R8-Twitter		
-c1.platform50	1	platform	Microsoft	C:R8-Microsoft		
-c1.platform51	1	platform	Discord	C:R8-Discord		
-c1.date52	1	date	April 24 and 25, 2023	D:R7a D:R7b		
-c1.cardwords53	1	cardwords	State to Twitter staff, USAID addresses in the Cc line of the reply. The 	K:R7		
-c1.role54	1	role	Policy Advisor - Digital Freedom	R:R7		
-c1.cardwords55	1	cardwords	:	K:R7		
-c1.quote56	1	quote	"""As we understand, there are reports of incitement to violence along ethnic/tribal lines in Sudan relating to the current conflict there that are taking place on Twitter (as well as Meta platforms)."""	Q:R7		state
-c1.source57	1	source	State3_Part_15_pp_06175-06614.pdf, pp. 280, 281 (STATE-2025-00004-0010212, STATE-2025-00004-0010213)	T:State3_Part_15_pp_06175-06614.pdf:280 T:State3_Part_15_pp_06175-06614.pdf:281		
-c1.platform58	1	platform	Twitter	C:R7-Twitter		
-c1.platform59	1	platform	Meta	C:R7-Meta		
-c1.date60	1	date	Aug. 17, 2023	D:R9		
-c1.cardwords61	1	cardwords	A State writer to the GEC's teams, on a paper that speaks of what platforms do:	K:R9		
-c1.quote62	1	quote	"""I have attached a report from USAID entitled ""INTERVENTIONS TO COUNTER MISINFORMATION: LESSONS FROM THE GLOBAL NORTH AND APPLICATIONS TO THE GLOBAL SOUTH""."""	Q:R9		state
-c1.source63	1	source	State1_Part_12_pp_05061-05520.pdf, pp. 84, 130 (STATE-2025-00008-0006184, STATE-2025-00008-0006230)	T:State1_Part_12_pp_05061-05520.pdf:84 T:State1_Part_12_pp_05061-05520.pdf:130		
-c1.platform64	1	platform	Facebook	C:R9-Facebook		
-c1.platform65	1	platform	Instagram	C:R9-Instagram		
-c1.platform66	1	platform	Twitter	C:R9-Twitter		
-c1.platform67	1	platform	YouTube	C:R9-YouTube		
-c1.platform68	1	platform	WhatsApp	C:R9-WhatsApp		
-c1.date69	1	date	May 2024	D:R10		
-c1.cardwords70	1	cardwords	A conflict assessment for USAID/Côte d'Ivoire monitored YouTube. Its authors:	K:R10		
-c1.quote71	1	quote	"""To mitigate this challenge, the assessment team conducted limited social media monitoring on YouTube to better understand the types of manipulated content being shared"""	Q:R10		authors
-c1.source72	1	source	State2_Part_08_pp_03128-03573.pdf, pp. 69, 84 (STATE-2025-00010-0000895, STATE-2025-00010-0000910)	T:State2_Part_08_pp_03128-03573.pdf:69 T:State2_Part_08_pp_03128-03573.pdf:84		
-c1.platform73	1	platform	YouTube	C:R10-YouTube		
-c1.foot74	1	foot	Source: State Department records on the Global Engagement Center, released on Senator Rand Paul's Senate page, quoted word for word; each line names its file, its pages and the number printed on each page. The writers' names are blacked out or not drawn: a writer is named by a title only where a signature prints one.	F:Source_State_Department_records_on_the_G		
+c1.date11	1	date	Aug. 30, 2021	D:R14		
+c1.cardwords12	1	cardwords	A list for the U.S. Paris Tech Challenge: Yoel Roth, Twitter, 	K:R14		
+c1.role13	1	role	Head of Site Integrity	R:R14		
+c1.cardwords14	1	cardwords	, on a page with four USAID entries. The e-mail:	K:R14		
+c1.quote15	1	quote	"""Attached please find our suggested list of invitees."""	Q:R14		list
+c1.source16	1	source	State3_Part_10_pp_03970-04410.pdf, pp. 416, 422 (STATE-2025-00004-0008143, STATE-2025-00004-0008149)	T:State3_Part_10_pp_03970-04410.pdf:416 T:State3_Part_10_pp_03970-04410.pdf:422		
+c1.platform17	1	platform	Twitter	C:R14-Twitter		
+c1.date18	1	date	Nov. 15, 2021	D:R3		
+c1.cardwords19	1	cardwords	The GEC's 	K:R3		
+c1.role20	1	role	Lead for Africa and the Middle East	R:R3		
+c1.cardwords21	1	cardwords	 to State's AF and USAID colleagues. The subject line:	K:R3		
+c1.quote22	1	quote	"""Flagging for AF and USAID: Facebook's Inaction on Ethiopia Hate Speech"""	Q:R3		gec
+c1.source23	1	source	State3_Part_01_pp_00001-00441.pdf, p. 429 (STATE-2025-00004-0004187)	T:State3_Part_01_pp_00001-00441.pdf:429		
+c1.platform24	1	platform	Facebook	C:R3-Facebook		
+c1.date25	1	date	Nov. 17, 2021	D:R12		
+c1.cardwords26	1	cardwords	An invitation to an addressee with a USAID office label, among others. The subject line:	K:R12		
+c1.quote27	1	quote	"""USG/Twitter discussion"""	Q:R12		invitation
+c1.source28	1	source	State3_Part_03_pp_00883-01323.pdf, p. 170 (STATE-2025-00004-0004810) · USAID label: State2_Part_15_pp_06250-06695.pdf, p. 321 (STATE-2025-00004-0003633)	T:State3_Part_03_pp_00883-01323.pdf:170 T:State2_Part_15_pp_06250-06695.pdf:321		
+c1.platform29	1	platform	Twitter	C:R12-Twitter		
+c1.date30	1	date	Dec. 15 to 22, 2021	D:R4a D:R4b		
+c1.cardwords31	1	cardwords	A USAID writer, 	K:R4		
+c1.role32	1	role	Senior Digital Technology Advisor for Field Programs Division	R:R4		
+c1.cardwords33	1	cardwords	, to the GEC:	K:R4		
+c1.quote34	1	quote	"""questions about how we elevate content moderation issues related to mis/dis/mal-information (MDM) to global technology platforms like Facebook, Twitter and YouTube."""	Q:R4		usaid
+c1.source35	1	source	State2_Part_15_pp_06250-06695.pdf, pp. 317, 318, 322 (STATE-2025-00004-0003629, STATE-2025-00004-0003630, STATE-2025-00004-0003634)	T:State2_Part_15_pp_06250-06695.pdf:317 T:State2_Part_15_pp_06250-06695.pdf:318 T:State2_Part_15_pp_06250-06695.pdf:322		
+c1.platform36	1	platform	Facebook	C:R4-Facebook		
+c1.platform37	1	platform	Twitter	C:R4-Twitter		
+c1.platform38	1	platform	YouTube	C:R4-YouTube		
+c1.date39	1	date	Feb. 1, 2022	D:R5		
+c1.cardwords40	1	cardwords	The GEC to a Twitter address. A 	K:R5		
+c1.role41	1	role	Foreign Affairs Officer	R:R5		
+c1.cardwords42	1	cardwords	 sends a social media monitoring report on Ethiopia:	K:R5		
+c1.quote43	1	quote	"""As you know, CARD, a local Ethiopian civil society organization, runs a social media monitoring project as part of its media literacy program and develops periodic reports."""	Q:R5b		gec
+c1.cardwords44	1	cardwords	The report's acknowledgement:	K:R5a		
+c1.quote45	1	quote	"""The Project is supported by technical assistance and a sub-grant from the USAID."""	Q:R5		report
+c1.source46	1	source	State3_Part_08_pp_03088-03528.pdf, pp. 330, 331, 357 (STATE-2025-00004-0007175, STATE-2025-00004-0007176, STATE-2025-00004-0007202)	T:State3_Part_08_pp_03088-03528.pdf:330 T:State3_Part_08_pp_03088-03528.pdf:331 T:State3_Part_08_pp_03088-03528.pdf:357		
+c1.platform47	1	platform	Twitter	C:R5-Twitter		
+c1.date48	1	date	March 7, 2023	D:R6		
+c1.cardwords49	1	cardwords	U.S. Embassy Khartoum to Meta staff, USAID looped in. Its 	K:R6		
+c1.role50	1	role	Public Diplomacy Officer for Strategic Communications	R:R6		
+c1.cardwords51	1	cardwords	:	K:R6		
+c1.quote52	1	quote	"""Vida, Olga, thanks for your willingness to chat about fact checking and your work in Sudan."""	Q:R6		state
+c1.source53	1	source	State3_Part_11_pp_04411-04851.pdf, p. 108 (STATE-2025-00004-0008276)	T:State3_Part_11_pp_04411-04851.pdf:108		
+c1.platform54	1	platform	Meta	C:R6-Meta		
+c1.date55	1	date	April 10, 2023	D:R8		
+c1.cardwords56	1	cardwords	An invitation from a gifct.org address. The To line: a USAID address beside company addresses. The subject line:	K:R8		
+c1.quote57	1	quote	"""Updated invitation: Blue Team Working Group Meeting #6 @ Wed Apr 12, 2023"""	Q:R8		invitation
+c1.source58	1	source	State3_Part_07_pp_02647-03087.pdf, p. 236 (STATE-2025-00004-0006640)	T:State3_Part_07_pp_02647-03087.pdf:236		
+c1.platform59	1	platform	Meta	C:R8-Meta		
+c1.platform60	1	platform	TikTok	C:R8-TikTok		
+c1.platform61	1	platform	Twitter	C:R8-Twitter		
+c1.platform62	1	platform	Microsoft	C:R8-Microsoft		
+c1.platform63	1	platform	Discord	C:R8-Discord		
+c1.date64	1	date	April 24 and 25, 2023	D:R7a D:R7b		
+c1.cardwords65	1	cardwords	State to Twitter staff, USAID addresses in the Cc line of the reply. The 	K:R7		
+c1.role66	1	role	Policy Advisor - Digital Freedom	R:R7		
+c1.cardwords67	1	cardwords	:	K:R7		
+c1.quote68	1	quote	"""As we understand, there are reports of incitement to violence along ethnic/tribal lines in Sudan relating to the current conflict there that are taking place on Twitter (as well as Meta platforms)."""	Q:R7		state
+c1.source69	1	source	State3_Part_15_pp_06175-06614.pdf, pp. 280, 281 (STATE-2025-00004-0010212, STATE-2025-00004-0010213)	T:State3_Part_15_pp_06175-06614.pdf:280 T:State3_Part_15_pp_06175-06614.pdf:281		
+c1.platform70	1	platform	Twitter	C:R7-Twitter		
+c1.platform71	1	platform	Meta	C:R7-Meta		
+c1.date72	1	date	April 28, 2023	D:R13		
+c1.cardwords73	1	cardwords	A meta.com appointment, forwarded to addressees with USAID office labels, among others:	K:R13		
+c1.quote74	1	quote	"""All, FYI on meeting next week with Meta on Bangladesh and South Asia. Further meeting details to come, thanks!"""	Q:R13		forward
+c1.source75	1	source	State3_Part_11_pp_04411-04851.pdf, p. 185 (STATE-2025-00004-0008353) · USAID labels: State3_Part_15_pp_06175-06614.pdf, p. 280 (STATE-2025-00004-0010212)	T:State3_Part_11_pp_04411-04851.pdf:185 T:State3_Part_15_pp_06175-06614.pdf:280		
+c1.platform76	1	platform	Meta	C:R13-Meta		
+c1.date77	1	date	Aug. 17, 2023	D:R9		
+c1.cardwords78	1	cardwords	A State writer to the GEC's teams, on a paper that speaks of what platforms do:	K:R9		
+c1.quote79	1	quote	"""I have attached a report from USAID entitled ""INTERVENTIONS TO COUNTER MISINFORMATION: LESSONS FROM THE GLOBAL NORTH AND APPLICATIONS TO THE GLOBAL SOUTH""."""	Q:R9		state
+c1.source80	1	source	State1_Part_12_pp_05061-05520.pdf, pp. 84, 130 (STATE-2025-00008-0006184, STATE-2025-00008-0006230)	T:State1_Part_12_pp_05061-05520.pdf:84 T:State1_Part_12_pp_05061-05520.pdf:130		
+c1.platform81	1	platform	Facebook	C:R9-Facebook		
+c1.platform82	1	platform	Instagram	C:R9-Instagram		
+c1.platform83	1	platform	Twitter	C:R9-Twitter		
+c1.platform84	1	platform	YouTube	C:R9-YouTube		
+c1.platform85	1	platform	WhatsApp	C:R9-WhatsApp		
+c1.date86	1	date	May 2024	D:R10		
+c1.cardwords87	1	cardwords	A conflict assessment for USAID/Côte d'Ivoire monitored YouTube. Its authors:	K:R10		
+c1.quote88	1	quote	"""To mitigate this challenge, the assessment team conducted limited social media monitoring on YouTube to better understand the types of manipulated content being shared"""	Q:R10		authors
+c1.source89	1	source	State2_Part_08_pp_03128-03573.pdf, pp. 69, 84 (STATE-2025-00010-0000895, STATE-2025-00010-0000910)	T:State2_Part_08_pp_03128-03573.pdf:69 T:State2_Part_08_pp_03128-03573.pdf:84		
+c1.platform90	1	platform	YouTube	C:R10-YouTube		
+c1.foot91	1	foot	Source: State Department records on the Global Engagement Center, released on Senator Rand Paul's Senate page, quoted word for word; each line names its file, its pages and the number printed on each page. The writers' names are blacked out or not drawn: a writer is named by a title only where a signature prints one.	F:Source_State_Department_records_on_the_G		

@@ -13,7 +13,7 @@ One line per rule; the run ends "CHECK PASS <n> elements" or "CHECK FAIL". The r
   CEN  the centre: "The Project is supported by technical assistance and a sub-grant from the USAID.", whole, in the largest type, in the row of
        Feb. 1, 2022, beside the e-mail's sentence to the Twitter address; it is the one red row
   CNT  the number drawn large is the number of dated rows, drawn once; the headline is the sentence the number counts, word for word
-  ROWS the rows are the nine matters, each with one date, one source line, at least one platform mark and its own quotation
+  ROWS the rows are the twelve matters, each with one date, one source line, at least one platform mark and its own quotation
   X    the card's own words never say that anything was removed or taken down, that a company was asked, told or contacted by USAID, that USAID
        sent, flagged or pressed anything, or that one thing followed from another
   ROW  what a single row must not say, row by row (the table ROWX below): for example that USAID attended, that a call took place, that USAID
@@ -48,7 +48,7 @@ HERE = Path(__file__).resolve().parent
 RULES = 'V Q1 Q2 Q4 K CEN CNT ROWS X ROW STR P TOT CAU LIM NAME SRC ORG PR U T S D N KW'.split()
 CENTRE = 'The Project is supported by technical assistance and a sub-grant from the USAID.'
 HEAD = "matters in the State Department's records put USAID on a page with a named platform"
-ORDER = ['R2', 'R3', 'R4', 'R5', 'R6', 'R8', 'R7', 'R9', 'R10']
+ORDER = ['R2', 'R14', 'R3', 'R12', 'R4', 'R5', 'R6', 'R8', 'R7', 'R13', 'R9', 'R10']
 MONTHS = 'january february march april may june july august september october november december'.split()
 PRON = re.compile(r'\b(he|she|him|her|his|hers|himself|herself|they|them|their)\b', re.I)
 COMP = r'(Facebook|Meta|Twitter|YouTube|Google|TikTok|Instagram|WhatsApp|Microsoft|Discord|the platforms?|platforms|a platform|the compan(y|ies)|companies|a company)'
@@ -56,6 +56,7 @@ X_PAT = re.compile(r"\bremov(e|es|ed|al|ing)\b|\b(take|takes|took|taken|taking) 
                    r"\b(ask|asks|asked|tell|tells|told|urge[ds]?|press(es|ed)?|contact(s|ed)?|order(s|ed)?) " + COMP + r"|"
                    r"USAID (\w+ ){0,3}(sends?|sent|flag(s|ged)?|contact(s|ed)?|press(es|ed)?|wrote|writes|told|tells|emailed|e-mails)\b|"
                    r"\bflag(s|ged|ging)?\b|\bcontact(s|ed)\b|because|led to|in response|as a result|prompted|therefore|so that", re.I)
+NAMELABEL = r"\b[A-Z][a-z]+ [A-Z][a-z]+,? (an |the )?addressees?\b|\b[A-Z][a-z]+ [A-Z][a-z]+ (\(|with )(a |the )?(USAID|CPS|DDI|E&E)"          # a name set before an office label
 ROWX = {'R2': r"USAID (\w+ ){0,3}with Twitter|\bpa(id|ys|yment)\b|\bfund(s|ed|ing)?\b|\$|Inform[sa]\b",
         'R3': r"to Facebook\b|\bUSAID'?s? (e-mail|message|call)\b|USAID call|a Facebook address",
         'R4': r"\b(raised|meeting|met|took place|was held)\b|to (Facebook|Twitter|YouTube)\b",
@@ -64,22 +65,29 @@ ROWX = {'R2': r"USAID (\w+ ){0,3}with Twitter|\bpa(id|ys|yment)\b|\bfund(s|ed|in
         'R7': r"USAID to\b|USAID writer|USAID reports",
         'R8': r"attend|took place|joined|took part|was held|GIFCT|Global Internet Forum|counter[- ]terror|\bmeets\b|\bUSAID (staff|official)",
         'R9': r"NORC|University|\bauthors?\b|made (for|by) USAID|commissioned|\bUSAID (asks|asked)|recommend",
-        'R10': r"with YouTube|to YouTube|YouTube (address|staff|gave)|USAID (monitors|monitored)"}
+        'R10': r"with YouTube|to YouTube|YouTube (address|staff|gave)|USAID (monitors|monitored)",
+        'R12': r"attend|took place|was held|\bmet\b|\bsent by\b|\bfrom (the )?(State|GEC)\b|\babout\b|\bon (Ethiopia|Sudan)\b|\bon \w+day\b|\bUSAID (staff|official|writer)|Hughes|\bRaj\b|" + NAMELABEL,
+        'R13': r"\bcame\b|attend|took place|was held|\bmet\b|forwarded by|\bfrom (the )?(State|GEC)\b|\bUSAID (staff|official|writer)|\bEng\b|Catherine|" + NAMELABEL,
+        'R14': r"\binvited\b|\binvitation\b|\bcame\b|attend|took place|was held|\bguests?\b|\bUSAID (staff|official)s? (were|was|came)|Henquinet|Atlantic Council"}
 STRUCK = re.compile(r'SENSITIVE\s+BUT\s+UNCLASSIFIED', re.I)
 NAMES = re.compile(r"Hughes|Pickles|Belogolova|Kirkham|Milaninia|Stewart|Samaruddin|Diana\b|Yamron|Parry|Kutner", re.I)
 CAUT = re.compile(r"\bno page\b|does not show|do not show|on the same pages|cuts? against|\bnot that\b|\bonly that\b|caution|\blimits?\b", re.I)
 LEXICON = set('''State Department State's Department's USAID GEC GEC's Global Engagement Center Center's AF Facebook Twitter YouTube Meta U.S U.S.-Africa Africa Tech Challenge
-The A An Its Named To Cc Embassy Khartoum Ethiopia Côte Ivoire USAID/Côte Source Senator Rand Paul's Senate'''.split())
+The A An Its Named To Cc Embassy Khartoum Ethiopia Côte Ivoire USAID/Côte Source Senator Rand Paul's Senate Paris Yoel Roth'''.split())
 OWN = ('cardwords', 'kicker', 'headline', 'number', 'column', 'foot', 'mast')
 # what Limits must hold: (words in Limits, the quotation there, file, page)
 SAID = ['In none of the rows does a USAID writer write to a company.', 'no USAID address stands on the e-mail', 'no line asks for anything to be taken down',
         'No page given shows that a call took place.', 'It is an invitation: nothing on the page says who attended.', 'is monitoring of a platform, not an exchange with a company',
-        'An exchange with a company that never prints USAID is outside the roster.']
+        'An exchange with a company that never prints USAID or one of the nine labels is outside the roster.',
+        'What the number is not.', 'A page that speaks of USAID in other words was not found.', 'Aug. 30, 2021 is the weakest row: a suggested list.',
+        'No page read shows that anyone on the list was invited or came.', 'rest on office labels']
 HELD = [('This is a public report that can be shared broadly.', 'State3_Part_08', '331'), ('the autonomy of the monitoring team is protected', 'State3_Part_08', '333'),
         ("Yes, let's hold off for now.", 'State2_Part_15', '319'), ('Are both of you available for a call sometime next week?', 'State3_Part_11', '107'),
         ('wanted to flag this for you, see if you and your teams had seen/been made aware of anything along those lines yourselves', 'State3_Part_15', '281'),
         ('faced important limitations to accessing WhatsApp and Facebook data', 'State2_Part_08', '84'),
-        ('We caution that there is insufficient evidence to definitely evaluate the effectiveness of platform alterations as a group', 'State1_Part_12', '130')]
+        ('We caution that there is insufficient evidence to definitely evaluate the effectiveness of platform alterations as a group', 'State1_Part_12', '130'),
+        ('Attached please find our suggested list of invitees.', 'State3_Part_10', '416'),
+        ("We've included nearly 300 names to build out the list, but we are happy to trim it down however your team prefers.", 'State3_Part_10', '416')]
 
 
 def tsv(p, raw=False):
@@ -198,7 +206,7 @@ def check(s):
     if len(hd) != 1 or hd[0]['text'] != HEAD:
         bad['CNT'].append('the headline is not the sentence the number counts')
     if [r['row'] for r in spec] != ORDER:
-        bad['ROWS'].append('the rows are not the nine matters in order')
+        bad['ROWS'].append('the rows are not the twelve matters in order')
     for r, sp in zip(R, spec):
         kinds = [e['kind'] for e in r]
         if kinds.count('date') != 1 or kinds.count('source') != 1 or 'platform' not in kinds or 'quote' not in kinds:
@@ -284,17 +292,24 @@ def check(s):
         src = next((e for e in r if e['kind'] == 'source'), None)
         if src is None:
             bad['S'].append(f"{r[0]['element']}: a row without a source line"); continue
-        mm = re.fullmatch(r'(\S+\.pdf), pp?\. ([\d, ]+) \((.+)\)', src['text'])
-        ps = mm[2].split(', ') if mm else []
-        nums = mm[3].split(', ') if mm else []
-        if not mm or len(ps) != len(nums):
-            bad['T'].append(f"{src['element']}: not a file, its pages and their numbers")
-        for p_, n_ in zip(ps, nums):
-            if s.pg.get((mm[1], p_), {}).get('number_printed_on_the_page') != n_:
-                bad['T'].append(f"{src['element']}: {mm[1]} p. {p_} does not print {n_} in data/pages.tsv")
+        named = set()          # the row's own pages first; a page named after a label ("USAID label: ...") is the basis of an office label
+        parts = src['text'].split(' · ')
+        for i_, part in enumerate(parts):
+            mm = re.fullmatch(r"(?:(USAID labels?): )?(\S+\.pdf), pp?\. ([\d, ]+) \((.+)\)", part)
+            ps = mm[3].split(', ') if mm else []
+            nums = mm[4].split(', ') if mm else []
+            if not mm or len(ps) != len(nums) or (i_ == 0) != (mm[1] is None):
+                bad['T'].append(f"{src['element']}: not a file, its pages and their numbers ({part[:40]!r})"); continue
+            for p_, n_ in zip(ps, nums):
+                if s.pg.get((mm[2], p_), {}).get('number_printed_on_the_page') != n_:
+                    bad['T'].append(f"{src['element']}: {mm[2]} p. {p_} does not print {n_} in data/pages.tsv")
+            named |= {(mm[2], p_) for p_ in ps}
+        label = any(e['kind'] == 'cardwords' and 'USAID office label' in e['text'] for e in r)
+        if label != (len(parts) > 1):
+            bad['S'].append(f"{src['element']}: a row on an office label names the page of its basis, and only such a row")
         for e in r:
             for c in ids(e):
-                if c['kind'] in ('quote', 'role', 'date', 'platform') and not (mm and c['document'] == mm[1] and str(c['page']) in ps):
+                if c['kind'] in ('quote', 'role', 'date', 'platform') and (c['document'], str(c['page'])) not in named:
                     bad['S'].append(f"{src['element']}: does not name {c['document']} p. {c['page']} ({c['id']})")
         e = r[0]; got = []
         for c in ids(e):
@@ -375,7 +390,8 @@ def plants():
         s.spec['rows'][2]['red'] = 'R4'
     P += [('CEN', 'a second red row', p_red)]
     P += [('K', 'the centre given to the GEC', lambda s: el(s, 'quote', 'The Project is').__setitem__('whose_words', 'gec')),
-          ('CNT', 'the number 11 (with the two matters that left the cut)', sub('number', '', '9', '11')),
+          ('CNT', 'the number 13 (a thirteenth matter the table does not hold)', sub('number', '', '12', '13')),
+          ('CNT', 'the number 9, the count before the picture pages were searched', sub('number', '', '12', '9')),
           ('CNT', '"USAID contacted platforms" in the headline', sub('headline', '', HEAD, 'times USAID contacted platforms')),
           ('X', '"USAID contacted platforms 9 times"', sub('headline', '', HEAD, 'times USAID contacted platforms'))]
 
@@ -397,8 +413,8 @@ def plants():
           ('ROW', 'Feb. 1, 2022: a USAID address on the e-mail', sub(cw, 'The GEC to a Twitter', 'address.', 'address, a USAID address in copy.')),
           ('ROW', 'March 7, 2023: "the call took place"', sub(cw, 'Embassy Khartoum', 'looped in.', 'looped in; the call took place.')),
           ('ROW', 'April 24, 2023: USAID as the writer', sub(cw, 'State to Twitter staff', 'State to Twitter staff', 'A USAID writer to Twitter staff')),
-          ('ROW', 'April 10, 2023: USAID attended', sub(cw, 'An invitation', 'a USAID address beside', 'USAID attended beside')),
-          ('ROW', 'April 10, 2023: the letters spelled out', sub(cw, 'An invitation', 'a gifct.org address', 'the Global Internet Forum')),
+          ('ROW', 'April 10, 2023: USAID attended', sub(cw, 'An invitation from', 'a USAID address beside', 'USAID attended beside')),
+          ('ROW', 'April 10, 2023: the letters spelled out', sub(cw, 'An invitation from', 'a gifct.org address', 'the Global Internet Forum')),
           ('ROW', 'Aug. 17, 2023: who made the review', sub(cw, 'A State writer', 'a paper', 'a paper made for USAID by NORC')),
           ('ROW', 'May 2024: an exchange with YouTube', sub(cw, 'conflict assessment', 'monitored YouTube', 'worked with YouTube')),
           ('STR', 'the struck handling line drawn', sub(cw, 'A State writer', 'on a paper', 'marked sensitive but unclassified, on a paper')),
@@ -416,6 +432,9 @@ def plants():
           ('LIM', 'Limits without the sentence on USAID writers', lim('In none of the rows does a USAID writer write to a company.', '')),
           ('LIM', 'a changed word in a quotation in Limits', lim('the autonomy of the monitoring team is protected', 'the autonomy of the monitoring team is assured')),
           ('LIM', 'Limits without the call', lim('No page given shows that a call took place.', '')),
+          ('LIM', 'Limits without what the number is not', lim('What the number is not.', '')),
+          ('LIM', 'Limits without the words searched for being limited', lim('A page that speaks of USAID in other words was not found.', '')),
+          ('LIM', 'Limits without the suggested list as the weakest row', lim('Aug. 30, 2021 is the weakest row: a suggested list.', '')),
           ('LIM', 'Limits without the hold of December 2021', lim("\"Yes, let's hold off for now.\"", 'a reply')),
           ('NAME', 'the name of the Twitter addressee', sub(cw, 'The GEC to a Twitter', 'a Twitter address', 'John Hughes of Twitter')),
           ('NAME', 'the foot without the line on names', sub('foot', '', "The writers' names are blacked out or not drawn: ", '')),
@@ -437,6 +456,16 @@ def plants():
           ('N', 'a title not as its page prints it', sub('role', 'Foreign Affairs', 'Officer', 'Adviser')),
           ('KW', 'a changed word in a line of the card', sub(cw, 'conflict assessment', 'Its authors:', 'The authors:')),
           ('Q4', 'a quoted run in the card\'s own words', sub(cw, 'A State writer', 'a paper', 'a "debunking" paper')),
+          ('ROW', 'Nov. 17, 2021: USAID attended', sub(cw, 'An invitation to', 'an addressee with a USAID office label', 'an addressee with a USAID office label, who attended')),
+          ('ROW', 'Nov. 17, 2021: the discussion took place', sub(cw, 'An invitation to', 'among others.', 'among others; the discussion took place.')),
+          ('ROW', 'Nov. 17, 2021: a name before the label', sub(cw, 'An invitation to', 'an addressee with', 'Shannon Raj, an addressee with')),
+          ('ROW', 'Nov. 17, 2021: who sent it', sub(cw, 'An invitation to', 'An invitation to', 'An invitation from the GEC to')),
+          ('ROW', 'April 28, 2023: the addressees came', sub(cw, 'A meta.com appointment', 'labels, among others:', 'labels, among others, who came:')),
+          ('ROW', 'April 28, 2023: the meeting took place', sub(cw, 'A meta.com appointment', 'A meta.com appointment,', 'A meeting that took place,')),
+          ('ROW', 'April 28, 2023: a name before the labels', sub(cw, 'A meta.com appointment', 'forwarded to addressees', 'forwarded to Jane Doe, addressees')),
+          ('ROW', 'Aug. 30, 2021: someone was invited', sub(cw, ', on a page with four', 'four USAID entries.', 'four USAID entries, all invited.')),
+          ('ROW', 'Aug. 30, 2021: someone came', sub(cw, ', on a page with four', 'four USAID entries.', 'four USAID entries who came.')),
+          ('S', 'a row on an office label without the page of its basis', sub('source', 'State3_Part_03', ' · USAID label: State2_Part_15_pp_06250-06695.pdf, p. 321 (STATE-2025-00004-0003633)', '')),
           ('V', 'an element citing a claim that does not exist', lambda s: el(s, 'mast').__setitem__('claims', 'K:nowhere'))]
     return P
 

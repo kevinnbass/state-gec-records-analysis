@@ -1,5 +1,7 @@
 cid	row	platform	printed_on_the_page	file	page	where
 R2-Twitter	R2	Twitter	USAID/DRG, Twitter, Park Advisors	State2_Part_04_pp_01342-01788.pdf	215	the list of partners of the U.S.-Africa Tech Challenge
+R14-Twitter	R14	Twitter	Yoel Roth | Twitter | Head of Site Integrity	State3_Part_10_pp_03970-04410.pdf	422	row 226 of the list (read on the page image)
+R12-Twitter	R12	Twitter	USG/Twitter discussion	State3_Part_03_pp_00883-01323.pdf	170	the subject line
 R3-Facebook	R3	Facebook	Facebook's Inaction on Ethiopia Hate Speech	State3_Part_01_pp_00001-00441.pdf	429	the subject line
 R4-Facebook	R4	Facebook	platforms like Facebook, Twitter and YouTube	State2_Part_15_pp_06250-06695.pdf	318	the USAID writer's sentence
 R4-Twitter	R4	Twitter	platforms like Facebook, Twitter and YouTube	State2_Part_15_pp_06250-06695.pdf	318	the USAID writer's sentence
@@ -13,6 +15,7 @@ R8-Microsoft	R8	Microsoft	@microsoft.com	State3_Part_07_pp_02647-03087.pdf	236	t
 R8-Discord	R8	Discord	@discordapp.com	State3_Part_07_pp_02647-03087.pdf	236	the To line
 R7-Twitter	R7	Twitter	taking place on Twitter (as well as Meta platforms)	State3_Part_15_pp_06175-06614.pdf	280	the State writer's sentence; the reply comes from a twitter.com address
 R7-Meta	R7	Meta	taking place on Twitter (as well as Meta platforms)	State3_Part_15_pp_06175-06614.pdf	280	the State writer's sentence
+R13-Meta	R13	Meta	FW: MTG: State Dept/Meta | South Asia	State3_Part_11_pp_04411-04851.pdf	185	the subject line; the forwarded appointment is from a meta.com address
 R9-Facebook	R9	Facebook	platforms such as Facebook, Instagram, Twitter, YouTube, and WhatsApp	State1_Part_12_pp_05061-05520.pdf	130	the attached report's sentence on what it calls platform alterations
 R9-Instagram	R9	Instagram	platforms such as Facebook, Instagram, Twitter, YouTube, and WhatsApp	State1_Part_12_pp_05061-05520.pdf	130	the attached report's sentence on what it calls platform alterations
 R9-Twitter	R9	Twitter	platforms such as Facebook, Instagram, Twitter, YouTube, and WhatsApp	State1_Part_12_pp_05061-05520.pdf	130	the attached report's sentence on what it calls platform alterations

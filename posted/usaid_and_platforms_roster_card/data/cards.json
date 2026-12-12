@@ -5,7 +5,7 @@
  ],
  "number": [
   "num",
-  "9"
+  "12"
  ],
  "headline": [
   "head",
@@ -24,14 +24,14 @@
   "number": 92,
   "headline": 32,
   "kicker": 13.4,
-  "quote": 15.6,
+  "quote": 14.4,
   "big": 33,
-  "who": 13.3,
-  "source": 10.2,
-  "date": 16.2,
+  "who": 12.4,
+  "source": 9.6,
+  "date": 15.2,
   "platform": 12.2
  },
- "css": ".pf.few{font-size:14.2px;line-height:1.2}",
+ "css": ".pf.few{font-size:14.2px;line-height:1.2}.rl{margin-top:2px;gap:2px}.eb{padding:1px 0 2px 0}.ed{padding:2px 4px 2px 9px}.wh{line-height:1.13}.qt{line-height:1.12;margin-top:0}.qt.big{line-height:1.1;margin-top:0;margin-bottom:4px}.er.red .wh+.qt+.wh{margin-top:2px}.qs{margin-top:1.5px;line-height:1.12}.pf{padding:1px 6px 1px 0}.foot{margin-top:2px;padding-top:3px;line-height:1.25}.top{margin-top:2px}.mast{padding-bottom:4px}.er{grid-template-columns:80px 1fr 84px;gap:0 9px}.sub{grid-template-columns:1fr 84px}.pf{line-height:1.0}",
  "rows": [
   {
    "row": "R2",
@@ -65,6 +65,49 @@
     [
      "q",
      "R2"
+    ]
+   ]
+  },
+  {
+   "row": "R14",
+   "did": [
+    "R14"
+   ],
+   "red": null,
+   "src": [
+    [
+     "State3_Part_10",
+     [
+      "416",
+      "422"
+     ]
+    ]
+   ],
+   "platforms": [
+    "R14-Twitter"
+   ],
+   "lines": [
+    [
+     "w",
+     "R14",
+     [
+      [
+       "k",
+       "A list for the U.S. Paris Tech Challenge: Yoel Roth, Twitter, "
+      ],
+      [
+       "r",
+       "R14"
+      ],
+      [
+       "k",
+       ", on a page with four USAID entries. The e-mail:"
+      ]
+     ]
+    ],
+    [
+     "q",
+     "R14"
     ]
    ]
   },
@@ -107,6 +150,47 @@
     [
      "q",
      "R3"
+    ]
+   ]
+  },
+  {
+   "row": "R12",
+   "did": [
+    "R12"
+   ],
+   "red": null,
+   "src": [
+    [
+     "State3_Part_03",
+     [
+      "170"
+     ]
+    ],
+    [
+     "State2_Part_15",
+     [
+      "321"
+     ],
+     "USAID label"
+    ]
+   ],
+   "platforms": [
+    "R12-Twitter"
+   ],
+   "lines": [
+    [
+     "w",
+     "R12",
+     [
+      [
+       "k",
+       "An invitation to an addressee with a USAID office label, among others. The subject line:"
+      ]
+     ]
+    ],
+    [
+     "q",
+     "R12"
     ]
    ]
   },
@@ -337,6 +421,47 @@
     [
      "q",
      "R7"
+    ]
+   ]
+  },
+  {
+   "row": "R13",
+   "did": [
+    "R13"
+   ],
+   "red": null,
+   "src": [
+    [
+     "State3_Part_11",
+     [
+      "185"
+     ]
+    ],
+    [
+     "State3_Part_15",
+     [
+      "280"
+     ],
+     "USAID labels"
+    ]
+   ],
+   "platforms": [
+    "R13-Meta"
+   ],
+   "lines": [
+    [
+     "w",
+     "R13",
+     [
+      [
+       "k",
+       "A meta.com appointment, forwarded to addressees with USAID office labels, among others:"
+      ]
+     ]
+    ],
+    [
+     "q",
+     "R13"
     ]
    ]
   },
