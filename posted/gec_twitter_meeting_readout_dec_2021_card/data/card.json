@@ -1,0 +1,139 @@
+{
+ "size": 3000,
+ "margin": 70,
+ "quote_size": 64,
+ "who_size": 40,
+ "page_size": 34,
+ "accent": "#4a4f5a",
+ "bold_ink": "#b3261e",
+ "headline": {
+  "size": 86,
+  "text": "The GEC's readout of its call with Twitter, Dec. 9, 2021: \"GEC thanks for holding this last recurring call of 2021.\"",
+  "red": [
+   "last recurring call of 2021."
+  ],
+  "item": "2"
+ },
+ "subhead": {
+  "size": 42,
+  "text": "A paper in State Department records: the Global Engagement Center's (GEC) notes of its call with Twitter. The rows are items of the paper in its order (not all of them), in whole sentences spelled as printed. Every word is the GEC writer's, Twitter's remarks included."
+ },
+ "doc": {
+  "title": "GEC & Twitter December 2021 Meeting Readout",
+  "date_line": "Thu Dec 9, 2021 4pm – 4:30pm Eastern Time - New York",
+  "title_size": 60,
+  "date_size": 56,
+  "pad": 26,
+  "rests_on": "items T and D of data/items.tsv, State2_Part_15_pp_06250-06695.pdf p. 157 (STATE-2025-00004-0003469)"
+ },
+ "rows": [
+  {
+   "id": "R1",
+   "item": "4",
+   "who": "The GEC's readout:",
+   "page": "p. 157",
+   "quotes": [
+    {
+     "text": "GEC [blacked out] shares for Twitter's situational awareness that Mandiant Threat Intelligence has identified what they assess with moderate confidence to be a network of Russian-language Twitter accounts engaged in coordinated and inauthentic activity.",
+     "red": [
+      "shares for Twitter's situational awareness"
+     ]
+    }
+   ],
+   "rests_on": "item 4 of data/items.tsv, State2_Part_15_pp_06250-06695.pdf p. 157 (STATE-2025-00004-0003469)"
+  },
+  {
+   "id": "R2",
+   "item": "5",
+   "who": "The GEC's readout:",
+   "page": "p. 158",
+   "quotes": [
+    {
+     "text": "Twitter Neema Guliani is not herself aware of this report, but notes that if someone is familiar with it, it may be on another team.",
+     "red": [
+      "is not herself aware of this report"
+     ]
+    }
+   ],
+   "rests_on": "item 5 of data/items.tsv, State2_Part_15_pp_06250-06695.pdf p. 158 (STATE-2025-00004-0003470)"
+  },
+  {
+   "id": "R3",
+   "item": "6",
+   "who": "The GEC's readout:",
+   "page": "p. 158",
+   "quotes": [
+    {
+     "text": "GEC [blacked out] shares for Twitter's situational awareness that Lebanese Hizballah's propaganda and disinformation activities as reported internally (background: Embassy Beirut's latest cable) on the subject, including:",
+     "red": [
+      "shares for Twitter's situational awareness"
+     ]
+    }
+   ],
+   "rests_on": "item 6 of data/items.tsv, State2_Part_15_pp_06250-06695.pdf p. 158 (STATE-2025-00004-0003470)"
+  },
+  {
+   "id": "R4",
+   "item": "7",
+   "who": "The GEC's readout:",
+   "page": "p. 158",
+   "quotes": [
+    {
+     "text": "Twitter Neema Guliani notes that it seems from the briefing that there may be some examples of voilations that are independent of Hizballah but may seems to aim towards spam policies or other policies, and if so, they welcome additional information as possible.",
+     "red": [
+      "they welcome additional information as possible"
+     ]
+    }
+   ],
+   "rests_on": "item 7 of data/items.tsv, State2_Part_15_pp_06250-06695.pdf p. 158 (STATE-2025-00004-0003470)"
+  },
+  {
+   "id": "R5",
+   "item": "10",
+   "who": "The GEC's readout:",
+   "page": "p. 159",
+   "quotes": [
+    {
+     "text": "GEC [blacked out] raised for the GEC China team the request to receive a briefing on Birdwatch, as it will be concluding its inaugural year and we are tracking developments, including the recent availability of aliases.",
+     "red": [
+      "the request to receive a briefing on Birdwatch"
+     ]
+    },
+    {
+     "text": "Twitter Todd O'Boyle notes there is nothing to speak to today, but he expects to have an update on Birdwatch early in 2022 as it continues to evolve with a \"steady drumbeat of progress\" and hopes to share more on next meeting.",
+     "red": [
+      "there is nothing to speak to today",
+      "an update on Birdwatch early in 2022"
+     ],
+     "item": "12",
+     "who": "The GEC's readout:",
+     "rests_on": "item 12 of data/items.tsv, State2_Part_15_pp_06250-06695.pdf p. 159 (STATE-2025-00004-0003471)"
+    }
+   ],
+   "rests_on": "item 10 of data/items.tsv, State2_Part_15_pp_06250-06695.pdf p. 159 (STATE-2025-00004-0003471)"
+  },
+  {
+   "id": "R6",
+   "item": "13",
+   "who": "The GEC's readout:",
+   "page": "p. 159",
+   "quotes": [
+    {
+     "text": "Twitter Neema Guliani also notes that she knows Twitter John Hughes has been in contact with GEC [blacked out] related to Ethiopia and welcomes updates on that as available.",
+     "red": [
+      "has been in contact with GEC [blacked out] related to Ethiopia"
+     ]
+    }
+   ],
+   "rests_on": "item 13 of data/items.tsv, State2_Part_15_pp_06250-06695.pdf p. 159 (STATE-2025-00004-0003471)"
+  }
+ ],
+ "foot": {
+  "size": 31,
+  "pitch": 42,
+  "lines": [
+   "Source: State Department records released on Senator Rand Paul's Senate page: State2_Part_15_pp_06250-06695.pdf, pp. 157 to 159 (STATE-2025-00004-0003469 to 0003471), the paper \"GEC & Twitter December 2021 Meeting Readout\".",
+   "The pages are text pages; every line read on the page image. Spelled as printed. A black bar stands where the page is blacked out. Red type: this card's emphasis. Twitter here is the company of 2021."
+  ]
+ }
+}

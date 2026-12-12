@@ -1,0 +1,42 @@
+id	kind	text	font	size_px	x0	y0	x1	y1	rests_on
+H1.1	headline	"The GEC's readout of its call with Twitter, Dec. 9, 2021: ""GEC thanks"	bold	86	70	70	2848	156	
+H1.2	headline	"for holding this last recurring call of 2021."""	bold	86	70	171	1821	257	
+H2.1	subhead	A paper in State Department records: the Global Engagement Center's (GEC) notes of its call with Twitter. The rows are items of the paper in its order (not	regular	42	70	282	2929	324	
+H2.2	subhead	all of them), in whole sentences spelled as printed. Every word is the GEC writer's, Twitter's remarks included.	regular	42	70	334	2109	376	
+P.title	doc_title	GEC & Twitter December 2021 Meeting Readout	bold	60	106	438	1462	498	items T and D of data/items.tsv, State2_Part_15_pp_06250-06695.pdf p. 157 (STATE-2025-00004-0003469)
+P.date	doc_date	Thu Dec 9, 2021 4pm – 4:30pm Eastern Time - New York	regular	56	106	524	1525	580	items T and D of data/items.tsv, State2_Part_15_pp_06250-06695.pdf p. 157 (STATE-2025-00004-0003469)
+R1.who	who	The GEC's readout:	bold	40	110	647	481	687	item 4 of data/items.tsv, State2_Part_15_pp_06250-06695.pdf p. 157 (STATE-2025-00004-0003469)
+R1.page	page	p. 157	regular	34	2835	653	2930	687	item 4 of data/items.tsv, State2_Part_15_pp_06250-06695.pdf p. 157 (STATE-2025-00004-0003469)
+R1.q1.1	quote	"""GEC [blacked out] shares for Twitter's situational awareness that Mandiant Threat Intelligence has"	regular	64	110	705	2835	769	item 4 of data/items.tsv, State2_Part_15_pp_06250-06695.pdf p. 157 (STATE-2025-00004-0003469)
+R1.q1.2	quote	identified what they assess with moderate confidence to be a network of Russian-language Twitter	regular	64	110	783	2888	847	item 4 of data/items.tsv, State2_Part_15_pp_06250-06695.pdf p. 157 (STATE-2025-00004-0003469)
+R1.q1.3	quote	"accounts engaged in coordinated and inauthentic activity."""	regular	64	110	861	1753	925	item 4 of data/items.tsv, State2_Part_15_pp_06250-06695.pdf p. 157 (STATE-2025-00004-0003469)
+R2.who	who	The GEC's readout:	bold	40	110	975	481	1015	item 5 of data/items.tsv, State2_Part_15_pp_06250-06695.pdf p. 158 (STATE-2025-00004-0003470)
+R2.page	page	p. 158	regular	34	2835	981	2930	1015	item 5 of data/items.tsv, State2_Part_15_pp_06250-06695.pdf p. 158 (STATE-2025-00004-0003470)
+R2.q1.1	quote	"""Twitter Neema Guliani is not herself aware of this report, but notes that if someone is familiar"	regular	64	110	1033	2832	1097	item 5 of data/items.tsv, State2_Part_15_pp_06250-06695.pdf p. 158 (STATE-2025-00004-0003470)
+R2.q1.2	quote	"with it, it may be on another team."""	regular	64	110	1111	1093	1175	item 5 of data/items.tsv, State2_Part_15_pp_06250-06695.pdf p. 158 (STATE-2025-00004-0003470)
+R3.who	who	The GEC's readout:	bold	40	110	1225	481	1265	item 6 of data/items.tsv, State2_Part_15_pp_06250-06695.pdf p. 158 (STATE-2025-00004-0003470)
+R3.page	page	p. 158	regular	34	2835	1231	2930	1265	item 6 of data/items.tsv, State2_Part_15_pp_06250-06695.pdf p. 158 (STATE-2025-00004-0003470)
+R3.q1.1	quote	"""GEC [blacked out] shares for Twitter's situational awareness that Lebanese Hizballah's propaganda"	regular	64	110	1283	2873	1347	item 6 of data/items.tsv, State2_Part_15_pp_06250-06695.pdf p. 158 (STATE-2025-00004-0003470)
+R3.q1.2	quote	and disinformation activities as reported internally (background: Embassy Beirut's latest cable) on	regular	64	110	1361	2864	1425	item 6 of data/items.tsv, State2_Part_15_pp_06250-06695.pdf p. 158 (STATE-2025-00004-0003470)
+R3.q1.3	quote	"the subject, including:"""	regular	64	110	1439	748	1503	item 6 of data/items.tsv, State2_Part_15_pp_06250-06695.pdf p. 158 (STATE-2025-00004-0003470)
+R4.who	who	The GEC's readout:	bold	40	110	1553	481	1593	item 7 of data/items.tsv, State2_Part_15_pp_06250-06695.pdf p. 158 (STATE-2025-00004-0003470)
+R4.page	page	p. 158	regular	34	2835	1559	2930	1593	item 7 of data/items.tsv, State2_Part_15_pp_06250-06695.pdf p. 158 (STATE-2025-00004-0003470)
+R4.q1.1	quote	"""Twitter Neema Guliani notes that it seems from the briefing that there may be some examples of"	regular	64	110	1611	2850	1675	item 7 of data/items.tsv, State2_Part_15_pp_06250-06695.pdf p. 158 (STATE-2025-00004-0003470)
+R4.q1.2	quote	voilations that are independent of Hizballah but may seems to aim towards spam policies or other	regular	64	110	1689	2863	1753	item 7 of data/items.tsv, State2_Part_15_pp_06250-06695.pdf p. 158 (STATE-2025-00004-0003470)
+R4.q1.3	quote	"policies, and if so, they welcome additional information as possible."""	regular	64	110	1767	2160	1831	item 7 of data/items.tsv, State2_Part_15_pp_06250-06695.pdf p. 158 (STATE-2025-00004-0003470)
+R5.who	who	The GEC's readout:	bold	40	110	1881	481	1921	item 10 of data/items.tsv, State2_Part_15_pp_06250-06695.pdf p. 159 (STATE-2025-00004-0003471)
+R5.page	page	p. 159	regular	34	2835	1887	2930	1921	item 10 of data/items.tsv, State2_Part_15_pp_06250-06695.pdf p. 159 (STATE-2025-00004-0003471)
+R5.q1.1	quote	"""GEC [blacked out] raised for the GEC China team the request to receive a briefing on Birdwatch, as"	regular	64	110	1939	2885	2003	item 10 of data/items.tsv, State2_Part_15_pp_06250-06695.pdf p. 159 (STATE-2025-00004-0003471)
+R5.q1.2	quote	it will be concluding its inaugural year and we are tracking developments, including the recent	regular	64	110	2017	2749	2081	item 10 of data/items.tsv, State2_Part_15_pp_06250-06695.pdf p. 159 (STATE-2025-00004-0003471)
+R5.q1.3	quote	"availability of aliases."""	regular	64	110	2095	733	2159	item 10 of data/items.tsv, State2_Part_15_pp_06250-06695.pdf p. 159 (STATE-2025-00004-0003471)
+R5.who2	who	The GEC's readout:	bold	40	110	2197	481	2237	item 12 of data/items.tsv, State2_Part_15_pp_06250-06695.pdf p. 159 (STATE-2025-00004-0003471)
+R5.q2.1	quote	"""Twitter Todd O'Boyle notes there is nothing to speak to today, but he expects to have an update"	regular	64	110	2255	2928	2319	item 12 of data/items.tsv, State2_Part_15_pp_06250-06695.pdf p. 159 (STATE-2025-00004-0003471)
+R5.q2.2	quote	"on Birdwatch early in 2022 as it continues to evolve with a ""steady drumbeat of progress"" and"	regular	64	110	2333	2805	2397	item 12 of data/items.tsv, State2_Part_15_pp_06250-06695.pdf p. 159 (STATE-2025-00004-0003471)
+R5.q2.3	quote	"hopes to share more on next meeting."""	regular	64	110	2411	1210	2475	item 12 of data/items.tsv, State2_Part_15_pp_06250-06695.pdf p. 159 (STATE-2025-00004-0003471)
+R6.who	who	The GEC's readout:	bold	40	110	2525	481	2565	item 13 of data/items.tsv, State2_Part_15_pp_06250-06695.pdf p. 159 (STATE-2025-00004-0003471)
+R6.page	page	p. 159	regular	34	2835	2531	2930	2565	item 13 of data/items.tsv, State2_Part_15_pp_06250-06695.pdf p. 159 (STATE-2025-00004-0003471)
+R6.q1.1	quote	"""Twitter Neema Guliani also notes that she knows Twitter John Hughes has been in contact with"	regular	64	110	2583	2878	2647	item 13 of data/items.tsv, State2_Part_15_pp_06250-06695.pdf p. 159 (STATE-2025-00004-0003471)
+R6.q1.2	quote	"GEC [blacked out] related to Ethiopia and welcomes updates on that as available."""	regular	64	110	2661	2316	2725	item 13 of data/items.tsv, State2_Part_15_pp_06250-06695.pdf p. 159 (STATE-2025-00004-0003471)
+F.1	foot	"Source: State Department records released on Senator Rand Paul's Senate page: State2_Part_15_pp_06250-06695.pdf, pp. 157 to 159 (STATE-2025-00004-0003469 to 0003471), the paper ""GEC & Twitter"	regular	31	70	2804	2897	2835	
+F.2	foot	"December 2021 Meeting Readout""."	regular	31	70	2846	554	2877	
+F.3	foot	The pages are text pages; every line read on the page image. Spelled as printed. A black bar stands where the page is blacked out. Red type: this card's emphasis. Twitter here is the company of 2021.	regular	31	70	2888	2816	2919	
