@@ -1,0 +1,63 @@
+file	what	bytes	sha256
+CHECKS.md	what check_card.py checks	2369	6209b4054015d8b7b607029b190a8f54a5a0fba4fb14214280313e7303a4b18c
+LIMITS.md	what the pages do not show; limits of the cards	6854	8bee19dd501de92c627eb7f0a1c842f0e49b7cffcb3b06be8e2bd492d28cb6e8
+REPRODUCE.md	how to rebuild the pictures from the released files	6202	98c1cd52c504b1f0e7ccdff8442256a9250ecdab49a67a0c8025c1ae2361854f
+afd_all_17_documents_1.png	a picture of the set	704502	095af9b249801b1b39a5aba040e3f626dfe84411b0e161a776e9b04221f41b1b
+afd_all_17_documents_2.png	a picture of the set	747910	88690512b07c36aaf22fedf543e22d44977356521bc7283f1cc08aced37ddc8b
+afd_all_17_documents_3.png	a picture of the set	810244	390cb3989e536c542ccfcaf07a6e0009e2b0a59d5decffcdf045a72b1b1f2f43
+afd_all_17_documents_4.png	a picture of the set	760570	f572f3282a26a9cfd68d706d7b78164ccfd35c813faab3e06285a747d118de67
+afd_all_17_documents_5.png	a picture of the set	622916	0d6148548192a8ba10acd49c2d7c82239f590d6b98f7633296e7822bce603614
+afd_card_1_the_count.png	a picture of the set	1013099	71e7b9bbeaaa1aea8d8bdf21ce81fab3585a5a63a50122a84229cee7f3f2aed8
+afd_card_2_the_centers_own_words.png	a picture of the set	1405990	f5ac6796eed2ca1b1e91f8c29a4886f110e8587dec61a8e03e4e61efd0c33cba
+afd_card_3_a_contractors_draft_and_germanys_case.png	a picture of the set	1298609	cd4ef20a3f3ebae1f503410e36ab8f0140e11d183a2a90a28edaa4a13d3fc21d
+afd_card_4_studies_the_center_passed_on_or_cosponsored.png	a picture of the set	1436050	7ebe427493e82558f487c903fdd81505ded61f30e305a332710627efcca7e633
+afd_extra_the_summary_one_page_earlier.png	a picture of the set	606990	0e201d119a54ef0e438cdc551b19cb5341e1255f731359e6d58517f7acb29dd2
+build/EXPECTED.sha256	the sha256 of what the build writes	1012	8d75b6143cee5b91add26a6d159baac13d8e9025c9f74380a9768cf60ef9be9c
+build/afd_cards.py	the drawing of this set	28320	b9a2a8c0fe8a232a7d368537254d3813d18b5dedccc2b27364ef4ada147e7231
+build/build_cards.py	the one command that draws the ten pictures	1911	8da8837214607aad7de401beebab4a9acfd25dbd226c4c6e821a36a578195a37
+build/card.py	the drawing table: colours, fonts, fixed labels	34225	47368e6a2a26afbbf70feada704623fb2b147f34b93a2b6739f2b8222776d5ce
+build/fonts/inter-license.txt	font or font licence	4377	5b9321a4298cfeb6b34354164a1c3afc3db114569984c502b9b35d988fd58c57
+build/fonts/inter.woff2	font or font licence	350544	98b7ea567461651c00ba2b7f69a4e5d81f1dc64256b26e87cd2d8900eded670e
+build/fonts/newsreader-i.woff2	font or font licence	239112	46acd015921824264b88f720adfa5b9a9492405fd5f25d44b4bae9c5f7d9e997
+build/fonts/newsreader-license.txt	font or font licence	4394	fdfad38143ec470553cae82a1e45320bdd1b9ec70415d37bd0171051d8a4ded8
+build/fonts/newsreader.woff2	font or font licence	214760	6e99f8355a8f455c267fef573ffa999f7179ec95f37a7ec0e0d640a025aa0078
+cards.tsv	the pictures, their size and the rows of the list pictures	666	478cb5512ff8d5fa6b9d41883476c26d38a198a242abfc7f3ae57ab15c596c3d
+check_card.py	the checks	12735	efb00a009aece88bb69021ba3b09b019975890890d02293a6bfd0740a8e52390
+claims.tsv	every quotation, count, record cell and cut piece, with what it rests on (quotations with file and page)	65611	806a0576ce39c83d8f3712b0c0dc8e755705e3f1c073f78ac439f78af4dc66c5
+counts.tsv	the counts drawn	345	7a6e7de732f4864d6ad0fcca0848e518e3f02b0fac089b83832b3356b7635bd1
+data/CUTS.tsv	the cuts: file, page, box, sha256	3065	73a68c9a054e15af8060abad2843d8126481d8fbee6c469c83e8ca8a99d76168
+data/DOCUMENTS.tsv	the record of the documents that name the party	15075	146ee5faa43dea51b7fd16066f9d2f8821f1c0f806f0256715dc9e51a65f2e44
+data/cuts/D01_outside_report_effect_p90.png	a cut of a page image	776309	279627dceeaddd8df5f67af1ff96140fb61f1851975f259dfa76a6a4d28be693
+data/cuts/D01_outside_report_opening_p71.png	a cut of a page image	632960	192e87ec591eeb3da750271479421cb086fc2671a6de8db28160435137c7facf
+data/cuts/D02_interagency_summary_head_p235_b.png	a cut of a page image	886421	5397c4a79156c7bcf451e1683002decccf155835eb9ba685338d46b1dacb482c
+data/cuts/D02_interagency_summary_p236.png	a cut of a page image	330832	5142bd5861607c7e6ad862b6053e9af0487e8126fe4fa43bee37af33cc878d2a
+data/cuts/D03_baerbock_sentence_p205_b.png	a cut of a page image	203637	b49b2eb39191b66430547782498b9678661341865102453b62b0008f805a9a52
+data/cuts/D03_footnote17_p205_b.png	a cut of a page image	90807	7950c53d680cf8ee68aff03716c1ec30eadc300f868cc40e92d7796a432d1d92
+data/cuts/D03_ganserer_case_head_p189.png	a cut of a page image	517291	bc70ccf79641f1105f2d119b921708384112f8974e8d46fb5ac284c4bff63e3a
+data/cuts/D03_ganserer_perpetrator_p189.png	a cut of a page image	93865	acca0d74ccd5b780955b2db1b7a7b2f2e09772154256dda1e36c5d918ca2aa0b
+data/cuts/D04_gec_rus_email_p60.png	a cut of a page image	834510	7dd6ea97ff622bb45117c80dc0f8129ee2e9ae82e4f8518b2921bcbe6f451300
+data/cuts/D05_contractor_draft_p65.png	a cut of a page image	246015	8654d0ca594154483fbc2f69c31e64d8038c3a704fb1dfdbb2708681e55b4aca
+data/cuts/D06_resolve_finding_p349.png	a cut of a page image	861255	1ed18442f55248032656fb8894b2327d5f7720d17840c7e16f655c84712d035e
+data/input/blocks.tsv	a table the cards are drawn from	2699	ae76fcdab4d88b8ed0a9f53e9535a58d5072d8cae432726e8946e1ef886828bd
+data/input/card.tsv	a table the cards are drawn from	2108	71f01b456bc0264f1e45400dd7f89f2382ab1df35601a47446c48fd4ba577252
+data/input/documents.tsv	a table the cards are drawn from	14356	c192a178b31f7e28b17ccfbec03a63611d8910b8fd45c788763d2c4f8be9257a
+data/input/groups.tsv	a table the cards are drawn from	471	4ada72566a45fc9fc2ff312fbbc2681b4bb6ebe95ea7be8fd72da65698fd694a
+data/input/lead_words.tsv	a table the cards are drawn from	307	afe82159d4c0ea0121dfc8d88b7dc63b485aa6cf31cf0eeea688117402146949
+data/input/passages.tsv	a table the cards are drawn from	265723	d22dc7a78595f8a6a1fb9bdce14360ef26e782705cc9c6805fe560c8181700af
+data/input/pieces.tsv	a table the cards are drawn from	3505	f51614848ec5d60ce1a28df01fc039edd8c9b83d68637e8a2a38ed54b58f430c
+data/input/real_input_mapping.tsv	a table the cards are drawn from	590	a7ade60db13ed44806768af8ef56d41d80062d0f58af504428000082ae077f20
+data/pages.tsv	the pages in pages/: number printed, file address and sha256, image sha256, the file's text	58199	b3c20d5638fb91f4dfa77803518b65bf389bc7316f03151d1c7ff5a6ac0bb49d
+data/quotes.tsv	the quotations and where they stand on the cards	4698	9e7e0b49b16d514356f81519f769dfcf5f05c9c9685785a5398233250da6c558
+elements.tsv	every drawn string with its place, font, size, source and the claims it cites	55966	e1cac41f6eed615066908574c92bd653b154471725b65f5b366e1314386f1e1b
+layout.tsv	every mark: every piece of a cut with its box in the cut and scale; washes, underlines, bars	20780	153e469f2681c5469039f6ca6eb2bfc0878f2ce7ec985fcf798fa578ce864d81
+pages/State1_Part_05_p-071.png	page at 300 dpi	2245320	b44f0a34c3b5997121aa6283b37233d59e2d7000d7aa6ee584940a63101c9656
+pages/State1_Part_05_p-090.png	page at 300 dpi	1807707	4a5295eecf0a70e737635640e453d4378066e7ed92dd51ca0c7a3e04ef111a81
+pages/State1_Part_06_p-065.png	page at 300 dpi	1087851	d2fb2e82c966e42b69b51cd6f4251bc4da652a8c59ed83ff2be670c5f9106a86
+pages/State1_Part_13_p-348.png	page at 300 dpi	2280663	cd324add002c935af85bbb82474dd8f72991197f18086eefa6120ae6aaf2bd7b
+pages/State1_Part_13_p-349.png	page at 300 dpi	1718742	ba8f0161af6af5cd07ffb1e6c35eb297ec017c67ac49344f409af75c44073b9c
+pages/State1_Part_14_p-205.png	page at 300 dpi	2005817	800ed88490e96bc1bc36a27ccfa1f366d32e40b91e882280f9e7353c49308d65
+pages/State1_Part_16_p-189.png	page at 300 dpi	2160075	35b7004c381875371bd90d2c8606c04ffa53eba58219b35100ac8f546ff7e8af
+pages/State1_Part_17_p-060.png	page at 300 dpi	1148101	4bdc04ffa8c7efaef8e3d07a0be3893dc9e320de357d00d4973e9246f46e3ffe
+pages/State1_Part_19_p-234.png	page at 300 dpi	1081584	94b9db2020234606bbaa6da54e2e6c338eee6ef54fc4c6edb2143f6ae86951fc
+pages/State1_Part_19_p-235.png	page at 300 dpi	2751895	eb2574099ee8317bc8faaf38c0bbef0c38ea9367ab74340c3a38892cf6f7bff0
+pages/State1_Part_19_p-236.png	page at 300 dpi	2265855	99b52231d0bd89fee2c5c66169fde7d54cdd8fbec0d3e91c33f7d5923fb93020

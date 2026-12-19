@@ -1,0 +1,221 @@
+card	kind	x0	y0	x1	y1	color	detail
+1	rule	135	230	2865	234	#e1dcd0	
+1	track	326	1307	446	1311	#e1dcd0	year:2019
+1	bar	326	1277	446	1307	#141413	year:2019 value=1 scale=30.0000
+1	track	707	1307	827	1311	#e1dcd0	year:2020
+1	bar	707	1247	827	1307	#141413	year:2020 value=2 scale=30.0000
+1	track	1089	1307	1209	1311	#e1dcd0	year:2021
+1	bar	1089	1187	1209	1307	#141413	year:2021 value=4 scale=30.0000
+1	track	1470	1307	1590	1311	#e1dcd0	year:2022
+1	bar	1470	1187	1590	1307	#141413	year:2022 value=4 scale=30.0000
+1	track	1851	1307	1971	1311	#e1dcd0	year:2023
+1	bar	1851	1217	1971	1307	#141413	year:2023 value=3 scale=30.0000
+1	track	2233	1307	2353	1311	#e1dcd0	year:2024
+1	bar	2233	1277	2353	1307	#141413	year:2024 value=1 scale=30.0000
+1	track	2614	1307	2734	1311	#e1dcd0	year:no date printed
+1	bar	2614	1247	2734	1307	#77736a	year:no date printed value=2 scale=30.0000
+1	bar	135	754	155	1956	#c96442	the accent bar of the number
+1	rule	135	1996	2865	2000	#e1dcd0	
+1	panel	135	2310	2865	2996	#eeebe2	
+1	crop	179	2354	931	2436		D02_interagency_summary_p236.png box_in_cut=56,15,486,62 scale=1.7500 block=B1 piece=1
+1	crop	179	2458	1983	2540		D02_interagency_summary_p236.png box_in_cut=120,65,1151,112 scale=1.7500 block=B1 piece=2
+1	underline	312	2545	1983	2554	#c96442	D02_interagency_summary_p236.png key_x=196-1151 under the strip line_px_on_card=70 (the median printed line of its cut) this_piece_ink_px=72
+1	crop	179	2562	1901	2644		D02_interagency_summary_p236.png box_in_cut=1152,65,2136,112 scale=1.7500 block=B1 piece=3
+1	underline	179	2649	1901	2658	#c96442	D02_interagency_summary_p236.png key_x=1152-2136 under the strip line_px_on_card=70 (the median printed line of its cut) this_piece_ink_px=65
+1	crop	179	2666	1471	2746		D02_interagency_summary_p236.png box_in_cut=196,114,934,160 scale=1.7500 block=B1 piece=4
+1	underline	179	2751	1471	2760	#c96442	D02_interagency_summary_p236.png key_x=196-934 under the strip line_px_on_card=70 (the median printed line of its cut) this_piece_ink_px=72
+1	crop	179	2768	1471	2848		D02_interagency_summary_p236.png box_in_cut=935,114,1673,160 scale=1.7500 block=B1 piece=5
+1	underline	179	2853	1471	2862	#c96442	D02_interagency_summary_p236.png key_x=935-1673 under the strip line_px_on_card=70 (the median printed line of its cut) this_piece_ink_px=70
+1	crop	179	2870	917	2952		D02_interagency_summary_p236.png box_in_cut=270,162,692,209 scale=1.7500 block=B1 piece=6
+1	rule	135	3342	2865	3346	#e1dcd0	
+2	rule	135	230	2865	234	#e1dcd0	
+2	panel	135	790	2865	1691	#eeebe2	
+2	sheet	159	814	2312	1667	#ffffff	the page white under the pieces
+2	crop	179	834	1216	901		D04_gec_rus_email_p60.png box_in_cut=64,86,760,131 scale=1.4894 block=B2 piece=1
+2	crop	179	923	2029	1027		D04_gec_rus_email_p60.png box_in_cut=64,540,1306,610 scale=1.4894 block=B2 piece=2
+2	wash	395	1049	1099	1135	#f3dccf	D04_gec_rus_email_p60.png key_x=1452-1925 darken-blend (no letter covered)
+2	crop	179	1049	1099	1135		D04_gec_rus_email_p60.png box_in_cut=1307,551,1925,609 scale=1.4894 block=B2 piece=3
+2	underline	395	1140	1099	1149	#c96442	D04_gec_rus_email_p60.png key_x=1452-1925 under the strip line_px_on_card=70 (the median printed line of its cut) this_piece_ink_px=70
+2	wash	179	1157	1720	1239	#f3dccf	D04_gec_rus_email_p60.png key_x=64-1099 darken-blend (no letter covered)
+2	crop	179	1157	1720	1239		D04_gec_rus_email_p60.png box_in_cut=64,611,1099,666 scale=1.4894 block=B2 piece=4
+2	underline	179	1244	1720	1253	#c96442	D04_gec_rus_email_p60.png key_x=64-1099 under the strip line_px_on_card=70 (the median printed line of its cut) this_piece_ink_px=70
+2	wash	179	1261	1542	1343	#f3dccf	D04_gec_rus_email_p60.png key_x=1100-2015 darken-blend (no letter covered)
+2	crop	179	1261	1542	1343		D04_gec_rus_email_p60.png box_in_cut=1100,611,2015,666 scale=1.4894 block=B2 piece=5
+2	underline	179	1348	1542	1357	#c96442	D04_gec_rus_email_p60.png key_x=1100-2015 under the strip line_px_on_card=70 (the median printed line of its cut) this_piece_ink_px=70
+2	wash	179	1365	1656	1435	#f3dccf	D04_gec_rus_email_p60.png key_x=63-1055 darken-blend (no letter covered)
+2	crop	179	1365	1656	1435		D04_gec_rus_email_p60.png box_in_cut=63,669,1055,716 scale=1.4894 block=B2 piece=6
+2	underline	179	1440	1656	1449	#c96442	D04_gec_rus_email_p60.png key_x=63-1055 under the strip line_px_on_card=70 (the median printed line of its cut) this_piece_ink_px=54
+2	wash	179	1457	1446	1540	#f3dccf	D04_gec_rus_email_p60.png key_x=1056-1907 darken-blend (no letter covered)
+2	crop	179	1457	1446	1540		D04_gec_rus_email_p60.png box_in_cut=1056,669,1907,725 scale=1.4894 block=B2 piece=7
+2	underline	179	1545	1446	1554	#c96442	D04_gec_rus_email_p60.png key_x=1056-1907 under the strip line_px_on_card=70 (the median printed line of its cut) this_piece_ink_px=69
+2	wash	179	1562	2280	1647	#f3dccf	D04_gec_rus_email_p60.png key_x=64-1475 darken-blend (no letter covered)
+2	crop	179	1562	2292	1647		D04_gec_rus_email_p60.png box_in_cut=64,727,1483,784 scale=1.4894 block=B2 piece=8
+2	underline	179	1652	2280	1661	#c96442	D04_gec_rus_email_p60.png key_x=64-1475 under the strip line_px_on_card=70 (the median printed line of its cut) this_piece_ink_px=70
+2	rule	135	1731	2865	1735	#e1dcd0	
+2	panel	135	2135	2865	3034	#eeebe2	
+2	sheet	159	2159	2598	3010	#ffffff	the page white under the pieces
+2	wash	193	2179	2372	2276	#f3dccf	D03_baerbock_sentence_p205_b.png key_x=906-2027 darken-blend (no letter covered)
+2	crop	179	2179	2372	2276		D03_baerbock_sentence_p205_b.png box_in_cut=899,86,2027,136 scale=1.9444 block=B3 piece=2
+2	underline	193	2281	2372	2290	#c96442	D03_baerbock_sentence_p205_b.png key_x=906-2027 under the strip line_px_on_card=76 (the median printed line of its cut) this_piece_ink_px=82
+2	wash	179	2298	2234	2399	#f3dccf	D03_baerbock_sentence_p205_b.png key_x=64-1121 darken-blend (no letter covered)
+2	crop	179	2298	2234	2399		D03_baerbock_sentence_p205_b.png box_in_cut=64,151,1121,203 scale=1.9444 block=B3 piece=3
+2	underline	179	2404	2234	2413	#c96442	D03_baerbock_sentence_p205_b.png key_x=64-1121 under the strip line_px_on_card=76 (the median printed line of its cut) this_piece_ink_px=82
+2	wash	179	2421	1935	2507	#f3dccf	D03_baerbock_sentence_p205_b.png key_x=1122-2025 darken-blend (no letter covered)
+2	crop	179	2421	1935	2507		D03_baerbock_sentence_p205_b.png box_in_cut=1122,151,2025,195 scale=1.9444 block=B3 piece=4
+2	underline	179	2512	1935	2521	#c96442	D03_baerbock_sentence_p205_b.png key_x=1122-2025 under the strip line_px_on_card=76 (the median printed line of its cut) this_piece_ink_px=64
+2	wash	179	2529	521	2620	#f3dccf	D03_baerbock_sentence_p205_b.png key_x=64-240 darken-blend (no letter covered)
+2	crop	179	2529	531	2620		D03_baerbock_sentence_p205_b.png box_in_cut=64,213,245,260 scale=1.9444 block=B3 piece=5
+2	underline	179	2625	521	2634	#c96442	D03_baerbock_sentence_p205_b.png key_x=64-240 under the strip line_px_on_card=76 (the median printed line of its cut) this_piece_ink_px=70
+2	wash	179	2676	2431	2765	#f3dccf	D03_footnote17_p205_b.png key_x=64-997 darken-blend (no letter covered)
+2	crop	179	2676	2431	2765		D03_footnote17_p205_b.png box_in_cut=64,0,997,37 scale=2.4138 block=B3 piece=6
+2	underline	179	2770	2431	2779	#c96442	D03_footnote17_p205_b.png key_x=64-997 under the strip line_px_on_card=70 (the median printed line of its cut) this_piece_ink_px=75
+2	wash	179	2787	2578	2876	#f3dccf	D03_footnote17_p205_b.png key_x=998-1992 darken-blend (no letter covered)
+2	crop	179	2787	2578	2876		D03_footnote17_p205_b.png box_in_cut=998,0,1992,37 scale=2.4138 block=B3 piece=7
+2	underline	179	2881	2578	2890	#c96442	D03_footnote17_p205_b.png key_x=998-1992 under the strip line_px_on_card=70 (the median printed line of its cut) this_piece_ink_px=70
+2	wash	179	2898	1866	2990	#f3dccf	D03_footnote17_p205_b.png key_x=64-763 darken-blend (no letter covered)
+2	crop	179	2898	1866	2990		D03_footnote17_p205_b.png box_in_cut=64,38,763,76 scale=2.4138 block=B3 piece=8
+2	underline	179	2995	1866	3004	#c96442	D03_footnote17_p205_b.png key_x=64-763 under the strip line_px_on_card=70 (the median printed line of its cut) this_piece_ink_px=70
+2	rule	135	3074	2865	3078	#e1dcd0	
+3	rule	135	230	2865	234	#e1dcd0	
+3	panel	135	790	2865	1510	#eeebe2	
+3	sheet	159	814	2709	1486	#ffffff	the page white under the pieces
+3	crop	179	834	2689	921		D05_contractor_draft_p65.png box_in_cut=40,58,1510,109 scale=1.7073 block=B4 piece=1
+3	crop	179	943	2689	1030		D05_contractor_draft_p65.png box_in_cut=40,109,1510,160 scale=1.7073 block=B4 piece=2
+3	crop	179	1052	2689	1139		D05_contractor_draft_p65.png box_in_cut=40,160,1510,211 scale=1.7073 block=B4 piece=3
+3	wash	2057	1161	2549	1248	#f3dccf	D05_contractor_draft_p65.png key_x=1140-1428 darken-blend (no letter covered)
+3	crop	179	1161	2689	1248		D05_contractor_draft_p65.png box_in_cut=40,212,1510,263 scale=1.7073 block=B4 piece=4
+3	underline	2057	1253	2549	1262	#c96442	D05_contractor_draft_p65.png key_x=1140-1428 under the strip line_px_on_card=70 (the median printed line of its cut) this_piece_ink_px=70
+3	wash	182	1270	2677	1355	#f3dccf	D05_contractor_draft_p65.png key_x=42-1503 darken-blend (no letter covered)
+3	crop	179	1270	2689	1355		D05_contractor_draft_p65.png box_in_cut=40,263,1510,313 scale=1.7073 block=B4 piece=5
+3	underline	182	1360	2677	1369	#c96442	D05_contractor_draft_p65.png key_x=42-1503 under the strip line_px_on_card=70 (the median printed line of its cut) this_piece_ink_px=70
+3	wash	182	1377	1909	1466	#f3dccf	D05_contractor_draft_p65.png key_x=42-1053 darken-blend (no letter covered)
+3	crop	179	1377	2689	1466		D05_contractor_draft_p65.png box_in_cut=40,314,1510,366 scale=1.7073 block=B4 piece=6
+3	underline	182	1471	1909	1480	#c96442	D05_contractor_draft_p65.png key_x=42-1053 under the strip line_px_on_card=70 (the median printed line of its cut) this_piece_ink_px=70
+3	rule	135	1550	2865	1554	#e1dcd0	
+3	panel	135	1954	2865	2529	#eeebe2	
+3	sheet	159	1978	2730	2505	#ffffff	the page white under the pieces
+3	crop	179	1998	1930	2101		D03_ganserer_case_head_p189.png box_in_cut=75,27,1048,84 scale=1.8000 block=B5 piece=1
+3	wash	179	2123	2247	2227	#f3dccf	D03_ganserer_case_head_p189.png key_x=75-1224 darken-blend (no letter covered)
+3	crop	179	2123	2247	2227		D03_ganserer_case_head_p189.png box_in_cut=75,92,1224,150 scale=1.8000 block=B5 piece=2
+3	underline	179	2232	2247	2241	#c96442	D03_ganserer_case_head_p189.png key_x=75-1224 under the strip line_px_on_card=84 (the median printed line of its cut) this_piece_ink_px=85
+3	crop	179	2283	985	2373		D03_ganserer_perpetrator_p189.png box_in_cut=75,35,524,85 scale=1.7949 block=B5 piece=3
+3	wash	179	2395	2710	2485	#f3dccf	D03_ganserer_perpetrator_p189.png key_x=75-1485 darken-blend (no letter covered)
+3	crop	179	2395	2710	2485		D03_ganserer_perpetrator_p189.png box_in_cut=75,95,1485,145 scale=1.7949 block=B5 piece=4
+3	underline	179	2490	2710	2499	#c96442	D03_ganserer_perpetrator_p189.png key_x=75-1485 under the strip line_px_on_card=70 (the median printed line of its cut) this_piece_ink_px=70
+3	rule	135	2569	2865	2573	#e1dcd0	
+4	rule	135	230	2865	234	#e1dcd0	
+4	panel	135	874	2865	1705	#eeebe2	
+4	sheet	159	898	2648	1681	#ffffff	the page white under the pieces
+4	wash	282	918	2628	1003	#f3dccf	D01_outside_report_opening_p71.png key_x=214-1923 darken-blend (no letter covered)
+4	crop	179	918	2628	1003		D01_outside_report_opening_p71.png box_in_cut=139,737,1923,799 scale=1.3725 block=B7 piece=2
+4	underline	282	1008	2628	1017	#c96442	D01_outside_report_opening_p71.png key_x=214-1923 under the strip line_px_on_card=70 (the median printed line of its cut) this_piece_ink_px=70
+4	wash	281	1025	2390	1110	#f3dccf	D01_outside_report_opening_p71.png key_x=213-1750 darken-blend (no letter covered)
+4	crop	179	1025	2390	1110		D01_outside_report_opening_p71.png box_in_cut=139,815,1750,877 scale=1.3725 block=B7 piece=3
+4	underline	281	1115	2390	1124	#c96442	D01_outside_report_opening_p71.png key_x=213-1750 under the strip line_px_on_card=70 (the median printed line of its cut) this_piece_ink_px=70
+4	wash	179	1166	1589	1251	#f3dccf	D01_outside_report_effect_p90.png key_x=64-1091 darken-blend (no letter covered)
+4	crop	179	1166	1589	1251		D01_outside_report_effect_p90.png box_in_cut=64,1307,1091,1369 scale=1.3725 block=B7 piece=4
+4	underline	179	1256	1589	1265	#c96442	D01_outside_report_effect_p90.png key_x=64-1091 under the strip line_px_on_card=70 (the median printed line of its cut) this_piece_ink_px=70
+4	wash	179	1273	1458	1358	#f3dccf	D01_outside_report_effect_p90.png key_x=1092-2024 darken-blend (no letter covered)
+4	crop	179	1273	1458	1358		D01_outside_report_effect_p90.png box_in_cut=1092,1307,2024,1369 scale=1.3725 block=B7 piece=5
+4	underline	179	1363	1458	1372	#c96442	D01_outside_report_effect_p90.png key_x=1092-2024 under the strip line_px_on_card=70 (the median printed line of its cut) this_piece_ink_px=70
+4	wash	179	1380	1583	1465	#f3dccf	D01_outside_report_effect_p90.png key_x=63-1086 darken-blend (no letter covered)
+4	crop	179	1380	1583	1465		D01_outside_report_effect_p90.png box_in_cut=63,1384,1086,1446 scale=1.3725 block=B7 piece=6
+4	underline	179	1470	1583	1479	#c96442	D01_outside_report_effect_p90.png key_x=63-1086 under the strip line_px_on_card=70 (the median printed line of its cut) this_piece_ink_px=70
+4	wash	179	1487	1455	1572	#f3dccf	D01_outside_report_effect_p90.png key_x=1087-2017 darken-blend (no letter covered)
+4	crop	179	1487	1455	1572		D01_outside_report_effect_p90.png box_in_cut=1087,1384,2017,1446 scale=1.3725 block=B7 piece=7
+4	underline	179	1577	1455	1586	#c96442	D01_outside_report_effect_p90.png key_x=1087-2017 under the strip line_px_on_card=70 (the median printed line of its cut) this_piece_ink_px=70
+4	wash	179	1594	746	1661	#f3dccf	D01_outside_report_effect_p90.png key_x=64-477 darken-blend (no letter covered)
+4	crop	179	1594	746	1661		D01_outside_report_effect_p90.png box_in_cut=64,1462,477,1511 scale=1.3725 block=B7 piece=8
+4	underline	179	1666	746	1675	#c96442	D01_outside_report_effect_p90.png key_x=64-477 under the strip line_px_on_card=70 (the median printed line of its cut) this_piece_ink_px=52
+4	rule	135	1745	2865	1749	#e1dcd0	
+4	panel	135	2149	2865	3210	#eeebe2	
+4	sheet	159	2173	2121	3186	#ffffff	the page white under the pieces
+4	wash	189	2193	2101	2281	#f3dccf	D06_resolve_finding_p349.png key_x=948-2150 darken-blend (no letter covered)
+4	crop	179	2193	2101	2281		D06_resolve_finding_p349.png box_in_cut=942,168,2150,223 scale=1.5909 block=B10 piece=1
+4	underline	189	2286	2101	2295	#c96442	D06_resolve_finding_p349.png key_x=948-2150 under the strip line_px_on_card=70 (the median printed line of its cut) this_piece_ink_px=70
+4	wash	179	2303	1853	2378	#f3dccf	D06_resolve_finding_p349.png key_x=38-1090 darken-blend (no letter covered)
+4	crop	179	2303	1853	2378		D06_resolve_finding_p349.png box_in_cut=38,235,1090,282 scale=1.5909 block=B10 piece=2
+4	underline	179	2383	1853	2392	#c96442	D06_resolve_finding_p349.png key_x=38-1090 under the strip line_px_on_card=70 (the median printed line of its cut) this_piece_ink_px=57
+4	wash	179	2400	1864	2488	#f3dccf	D06_resolve_finding_p349.png key_x=1091-2150 darken-blend (no letter covered)
+4	crop	179	2400	1864	2488		D06_resolve_finding_p349.png box_in_cut=1091,235,2150,290 scale=1.5909 block=B10 piece=3
+4	underline	179	2493	1864	2502	#c96442	D06_resolve_finding_p349.png key_x=1091-2150 under the strip line_px_on_card=70 (the median printed line of its cut) this_piece_ink_px=70
+4	wash	179	2510	1999	2598	#f3dccf	D06_resolve_finding_p349.png key_x=38-1182 darken-blend (no letter covered)
+4	crop	179	2510	1999	2598		D06_resolve_finding_p349.png box_in_cut=38,302,1182,357 scale=1.5909 block=B10 piece=4
+4	underline	179	2603	1999	2612	#c96442	D06_resolve_finding_p349.png key_x=38-1182 under the strip line_px_on_card=70 (the median printed line of its cut) this_piece_ink_px=70
+4	wash	179	2654	2074	2740	#f3dccf	D06_resolve_finding_p349.png key_x=40-1231 darken-blend (no letter covered)
+4	crop	179	2654	2074	2740		D06_resolve_finding_p349.png box_in_cut=40,719,1231,773 scale=1.5909 block=B10 piece=5
+4	underline	179	2745	2074	2754	#c96442	D06_resolve_finding_p349.png key_x=40-1231 under the strip line_px_on_card=70 (the median printed line of its cut) this_piece_ink_px=68
+4	wash	179	2762	1643	2848	#f3dccf	D06_resolve_finding_p349.png key_x=1232-2152 darken-blend (no letter covered)
+4	crop	179	2762	1643	2848		D06_resolve_finding_p349.png box_in_cut=1232,719,2152,773 scale=1.5909 block=B10 piece=6
+4	underline	179	2853	1643	2862	#c96442	D06_resolve_finding_p349.png key_x=1232-2152 under the strip line_px_on_card=70 (the median printed line of its cut) this_piece_ink_px=68
+4	wash	179	2870	2053	2958	#f3dccf	D06_resolve_finding_p349.png key_x=40-1218 darken-blend (no letter covered)
+4	crop	179	2870	2053	2958		D06_resolve_finding_p349.png box_in_cut=40,785,1218,840 scale=1.5909 block=B10 piece=7
+4	underline	179	2963	2053	2972	#c96442	D06_resolve_finding_p349.png key_x=40-1218 under the strip line_px_on_card=70 (the median printed line of its cut) this_piece_ink_px=70
+4	wash	179	2980	1667	3069	#f3dccf	D06_resolve_finding_p349.png key_x=1219-2154 darken-blend (no letter covered)
+4	crop	179	2980	1667	3069		D06_resolve_finding_p349.png box_in_cut=1219,784,2154,840 scale=1.5909 block=B10 piece=8
+4	underline	179	3074	1667	3083	#c96442	D06_resolve_finding_p349.png key_x=1219-2154 under the strip line_px_on_card=70 (the median printed line of its cut) this_piece_ink_px=72
+4	wash	179	3091	688	3166	#f3dccf	D06_resolve_finding_p349.png key_x=38-358 darken-blend (no letter covered)
+4	crop	179	3091	688	3166		D06_resolve_finding_p349.png box_in_cut=38,851,358,898 scale=1.5909 block=B10 piece=9
+4	underline	179	3171	688	3180	#c96442	D06_resolve_finding_p349.png key_x=38-358 under the strip line_px_on_card=70 (the median printed line of its cut) this_piece_ink_px=57
+4	rule	135	3250	2865	3254	#e1dcd0	
+5	rule	135	230	2865	234	#e1dcd0	
+5	panel	135	790	2865	1328	#eeebe2	
+5	crop	179	834	2052	928		D02_interagency_summary_head_p235_b.png box_in_cut=318,334,1415,389 scale=1.7073 block=B0 piece=1
+5	crop	179	984	1835	1076		D02_interagency_summary_head_p235_b.png box_in_cut=274,676,1244,730 scale=1.7073 block=B0 piece=2
+5	underline	193	1081	1835	1090	#c96442	D02_interagency_summary_head_p235_b.png key_x=282-1244 under the strip line_px_on_card=70 (the median printed line of its cut) this_piece_ink_px=73
+5	crop	179	1098	1926	1183		D02_interagency_summary_head_p235_b.png box_in_cut=1245,676,2268,726 scale=1.7073 block=B0 piece=3
+5	underline	179	1188	1926	1197	#c96442	D02_interagency_summary_head_p235_b.png key_x=1245-2268 under the strip line_px_on_card=70 (the median printed line of its cut) this_piece_ink_px=67
+5	crop	179	1205	1357	1284		D02_interagency_summary_head_p235_b.png box_in_cut=73,732,763,778 scale=1.7073 block=B0 piece=4
+5	underline	193	1289	1357	1298	#c96442	D02_interagency_summary_head_p235_b.png key_x=81-763 under the strip line_px_on_card=70 (the median printed line of its cut) this_piece_ink_px=60
+5	rule	135	1581	2865	1585	#e1dcd0	
+6	rule	135	230	2865	234	#e1dcd0	
+6	rule	135	422	2865	426	#e1dcd0	
+6	bullet	135	480	159	504	#c96442	
+6	rule	135	989	2865	993	#e1dcd0	
+6	bullet	135	1047	159	1071	#c96442	
+6	rule	135	1639	2865	1643	#e1dcd0	
+6	bullet	135	1697	159	1721	#c96442	
+6	rule	135	2290	2865	2294	#e1dcd0	
+6	bullet	135	2348	159	2372	#c96442	
+6	rule	135	2940	2865	2944	#e1dcd0	
+7	rule	135	230	2865	234	#e1dcd0	
+7	rule	135	422	2865	426	#e1dcd0	
+7	bullet	135	480	159	504	#c96442	
+7	rule	135	1154	2865	1158	#e1dcd0	
+7	bullet	135	1212	159	1236	#c96442	
+7	rule	135	1722	2865	1726	#e1dcd0	
+7	bullet	135	1780	159	1804	#c96442	
+7	rule	135	2124	2865	2128	#e1dcd0	
+7	bullet	135	2182	159	2206	#c96442	
+7	rule	135	3022	2865	3026	#e1dcd0	
+8	rule	135	230	2865	234	#e1dcd0	
+8	rule	135	422	2865	426	#e1dcd0	
+8	bullet	135	480	159	504	#c96442	
+8	rule	135	1072	2865	1076	#e1dcd0	
+8	bullet	135	1130	159	1154	#c96442	
+8	rule	135	1722	2865	1726	#e1dcd0	
+8	bullet	135	1780	159	1804	#c96442	
+8	rule	135	2372	2865	2376	#e1dcd0	
+8	bullet	135	2430	159	2454	#c96442	
+8	rule	135	3188	2865	3192	#e1dcd0	
+9	rule	135	230	2865	234	#e1dcd0	
+9	rule	135	422	2865	426	#e1dcd0	
+9	bullet	135	480	159	504	#c96442	
+9	rule	135	1072	2865	1076	#e1dcd0	
+9	bullet	135	1130	159	1154	#c96442	
+9	rule	135	1639	2865	1643	#e1dcd0	
+9	bullet	135	1697	159	1721	#c96442	
+9	rule	135	2207	2865	2211	#e1dcd0	
+9	bullet	135	2265	159	2289	#c96442	
+9	rule	135	2527	2865	2531	#e1dcd0	
+9	bullet	135	2585	159	2609	#c96442	
+9	rule	135	3177	2865	3181	#e1dcd0	
+10	rule	135	230	2865	234	#e1dcd0	
+10	rule	135	422	2865	426	#e1dcd0	
+10	rule	135	661	2865	665	#e1dcd0	
+10	bullet	135	719	159	743	#c96442	
+10	rule	135	1315	2865	1319	#e1dcd0	
+10	bullet	135	1373	159	1397	#c96442	
+10	rule	135	2052	2865	2056	#e1dcd0	
+10	bullet	135	2110	159	2134	#c96442	
+10	rule	135	2789	2865	2793	#e1dcd0	

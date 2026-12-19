@@ -1,0 +1,27 @@
+id	card	where	file	page	pieces
+Q01	1	headline	State1_Part_19_pp_08277-08735.pdf	236	Promote AfD, the Left, and Closer Relations with Russia
+Q02	1	label B1	State1_Part_19_pp_08277-08735.pdf	234	the final GEC-DHS unclassified report for the NSC
+Q03	1	label B1 (title)	State1_Part_19_pp_08277-08735.pdf	235	Interagency Reporting Summary
+Q04	1	typeset and cut 1	State1_Part_19_pp_08277-08735.pdf	236	(U) GEC: Most Central Twitter Accounts Interacting with German MPs Promote AfD, the Left, and Closer Relations with Russia, While Spreading Xenophobic and Islamophobic|Content.
+Q05	1	typeset and cut 1	State1_Part_19_pp_08277-08735.pdf	236	(U) Media: Twitter
+Q06	1	cut 1	State1_Part_19_pp_08277-08735.pdf	236	(U) Emerging Issues:
+Q07	2	label B2	State1_Part_17_pp_07359-07817.pdf	60	REMVE in Argentian & Brazil
+Q08	2	cut 2	State1_Part_17_pp_07359-07817.pdf	60	Friday, May 20, 2022 12:21 PM|I am the GEC/RUS REMVE
+Q09	2	cut 2 (marked)	State1_Part_17_pp_07359-07817.pdf	60	And more specifically how Russia leverages these transnational actors as a medium for its malign influence in the West to undermine Western Democracies and institutions (e.g., the EU and NATO) via direct political support and/or propaganda (e.,g|AfD in Germany).
+Q10	2	label B3	State1_Part_14_pp_05981-06440.pdf	205	Gendered Disinformation|15 July 2022|GEC2021-EUR-595
+Q11	2	cut 3 (marked)	State1_Part_14_pp_05981-06440.pdf	205	Coordinated activity in support of the Alternative for Germany party included narratives about Baerbock and the German Greens' ties to the United|States.17
+Q12	2	cut 3, footnote 17 (marked)	State1_Part_14_pp_05981-06440.pdf	205	17 GEC Report: GEC2021-EUR-595 "AfD and Other Far-Right Accounts Tweet About COVID-19 and|Green Party Likely Amplified by Accounts|Engaged in Inauthentic and Coordinated Behavior"
+Q13	3	label B4	State1_Part_06_pp_02301-02760.pdf	65	reported
+Q14	3	cut 4 (marked)	State1_Part_06_pp_02301-02760.pdf	65	all of Germany's political parties are affected except the anti-immigrant Alternative for Germany|a party that has been backed by the Kremlin.
+Q15	3	label B5 and cut 5	State1_Part_16_pp_06900-07358.pdf	189	CASE CONTRIBUTION BY: Germany|Federal Foreign|Office
+Q16	3	cut 5 (marked)	State1_Part_16_pp_06900-07358.pdf	189	Perpetrator Information|Individual social|media users,|magazine Emma,|political party AfD,|RT Germany
+Q17	4	label B7	State1_Part_05_pp_01841-02300.pdf	71	Russian Influence|Campaigns in German
+Q18	4	label B7 (OWNER_1 change 5)	State1_Part_05_pp_01841-02300.pdf	71	Russian online disinformation|networks|four key themes
+Q19	4	cut 7 (marked)	State1_Part_05_pp_01841-02300.pdf	71	Promoting pro-Russian politicians with a special emphasis on the right-wing party Alternative|Deutschland (Alternative for Germany or|AfD).
+Q20	4	cut 8 (marked)	State1_Part_05_pp_01841-02300.pdf	90	Although the influence network is clearly and definitively focused on promoting|it is worth noting that the party has not enjoyed substantial benefits in public polling over the last 12 months
+Q21	4	cut 10 (marked)	State1_Part_13_pp_05521-05980.pdf	349	Importantly, research conducted for this report found no discernable evidence within the data collected that pro-far-right AfD and RN Twitter followers outlinked to explicitly violent extremist online spaces or content.
+Q22	4	cut 10 (marked)	State1_Part_13_pp_05521-05980.pdf	349	Having said this, the research turned-up a preponderance of content that, while not necessarily explic- itly violent extremist in nature, was hateful or "othering" in its rhetoric and/or fell into the category of disinformation.
+Q23	5	typeset and cut, extra card	State1_Part_19_pp_08277-08735.pdf	235	Germany emerged as a new topic of interest in advance of its elections, and a North Korean network was identified on Twitter.
+Q24	5	cut, extra card	State1_Part_19_pp_08277-08735.pdf	235	Executive Summary of Unclassified Reporting:
+L01	-	LIMITS.md	State1_Part_13_pp_05521-05980.pdf	349	While numerous qualifications, detailed in our discussion and conclusion, attach to this finding, our results nonetheless underline the importance of avoiding over-conflating the online activity, engagement, and ecosystems of political parties' far-right followers with more fringe violent right-wing extremist individuals, groups, and movements, with con- comitant implications for policy and practice.
+L02	-	LIMITS.md	State1_Part_13_pp_05521-05980.pdf	348	To be clear, this report does not broadly imply that AfD, RN, or their networks of supporters are themselves violent extremists, but instead iden- tifies AfD and RN as subsets of the broader far-right, which includes far-right individuals, parties, groups, and movements, and their more extremist elements.10

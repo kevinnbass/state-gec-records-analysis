@@ -1,0 +1,390 @@
+element	card	picture	kind	text	claims	source	font	size	x0	y0	x1	y1
+c1.e1	1	afd_card_1_the_count.png	label	1 / 4		kicker_count:1/4	b	70	2737	123	2865	184
+c1.e2	1	afd_card_1_the_count.png	label	STATE DEPARTMENT  ·  GLOBAL ENGAGEMENT CENTER  ·  GERMANY'S AfD		cell:card.tsv:1:kicker	b	70	135	125	2585	177
+c1.e3	1	afd_card_1_the_count.png	headline	17 documents in the State Department's records on its	Q01 C.distinct_documents	cell:card.tsv:1:headline	h	98	135	311	2684	410
+c1.e4	1	afd_card_1_the_count.png	headline	Global Engagement Center name Germany's AfD. One	Q01 C.distinct_documents	cell:card.tsv:1:headline	h	98	135	416	2661	515
+c1.e5	1	afd_card_1_the_count.png	headline	"lists a Center report on Twitter accounts that ""Promote"	Q01 C.distinct_documents	cell:card.tsv:1:headline	h	98	134	520	2729	618
+c1.e6	1	afd_card_1_the_count.png	headline	"AfD, the Left, and Closer Relations with Russia""."	Q01 C.distinct_documents	cell:card.tsv:1:headline	h	98	134	624	2384	716
+c1.e7	1	afd_card_1_the_count.png	count	17	C.distinct_documents	count:distinct_documents	N	300	195	747	594	976
+c1.e8	1	afd_card_1_the_count.png	label	documents in the records name the AfD (Alternative for		cell:card.tsv:1:number_label	b	76	654	780	2550	849
+c1.e9	1	afd_card_1_the_count.png	label	Germany) in their own text		cell:card.tsv:1:number_label	b	76	654	870	1560	943
+c1.e10	1	afd_card_1_the_count.png	label	DOCUMENTS, BY THE YEAR THEIR PAGES PRINT		label:afd_by_year	b	70	195	1021	1781	1082
+c1.e11	1	afd_card_1_the_count.png	count	1	C.year:2019	count:year:2019	x	70	372	1204	399	1255
+c1.e12	1	afd_card_1_the_count.png	label	2019		count_key:year:2019	b	70	308	1338	463	1391
+c1.e13	1	afd_card_1_the_count.png	count	2	C.year:2020	count:year:2020	x	70	746	1174	788	1226
+c1.e14	1	afd_card_1_the_count.png	label	2020		count_key:year:2020	b	70	681	1338	852	1391
+c1.e15	1	afd_card_1_the_count.png	count	4	C.year:2021	count:year:2021	x	70	1126	1114	1172	1165
+c1.e16	1	afd_card_1_the_count.png	label	2021		count_key:year:2021	b	70	1072	1338	1225	1391
+c1.e17	1	afd_card_1_the_count.png	count	4	C.year:2022	count:year:2022	x	70	1507	1114	1553	1165
+c1.e18	1	afd_card_1_the_count.png	label	2022		count_key:year:2022	b	70	1446	1338	1614	1391
+c1.e19	1	afd_card_1_the_count.png	count	3	C.year:2023	count:year:2023	x	70	1890	1144	1933	1197
+c1.e20	1	afd_card_1_the_count.png	label	2023		count_key:year:2023	b	70	1827	1338	1997	1391
+c1.e21	1	afd_card_1_the_count.png	count	1	C.year:2024	count:year:2024	x	70	2279	1204	2306	1255
+c1.e22	1	afd_card_1_the_count.png	label	2024		count_key:year:2024	b	70	2208	1338	2379	1391
+c1.e23	1	afd_card_1_the_count.png	count	2	C.year:no date printed	count:year:no date printed	x	70	2653	1174	2695	1226
+c1.e24	1	afd_card_1_the_count.png	record	no date	R.c1.e24	part:documents.tsv:D01:year	b	70	2556	1338	2793	1390
+c1.e25	1	afd_card_1_the_count.png	record	printed	R.c1.e25	part:documents.tsv:D01:year	b	70	2561	1418	2787	1483
+c1.e26	1	afd_card_1_the_count.png	label	Whose documents:		label:afd_whose	b	70	195	1534	808	1586
+c1.e27	1	afd_card_1_the_count.png	label	the Center, alone or with DHS or partners		cell:groups.tsv:1:drawn	r	70	824	1533	2071	1599
+c1.e28	1	afd_card_1_the_count.png	count	4	C.group:the Center	count:group:the Center	x	70	2089	1534	2135	1585
+c1.e29	1	afd_card_1_the_count.png	label	·		label:sep	r	70	2150	1556	2165	1585
+c1.e30	1	afd_card_1_the_count.png	label	a Center contractor		cell:groups.tsv:2:drawn	r	70	2183	1533	2773	1586
+c1.e31	1	afd_card_1_the_count.png	count	2	C.group:a Center contractor	count:group:a Center contractor	x	70	2790	1534	2832	1586
+c1.e32	1	afd_card_1_the_count.png	label	·		label:sep	r	70	2847	1556	2862	1585
+c1.e33	1	afd_card_1_the_count.png	label	outside studies, reports and publications		cell:groups.tsv:3:drawn	r	70	195	1620	1417	1685
+c1.e34	1	afd_card_1_the_count.png	count	7	C.group:outside	count:group:outside	x	70	1434	1620	1472	1671
+c1.e35	1	afd_card_1_the_count.png	label	(one the Center passed on, one it		cell:groups.tsv:3:after	r	70	1488	1617	2495	1685
+c1.e36	1	afd_card_1_the_count.png	label	co-sponsored, one prepared for it)		cell:groups.tsv:3:after	r	70	195	1702	1234	1770
+c1.e37	1	afd_card_1_the_count.png	label	·		label:sep	r	70	1251	1727	1266	1756
+c1.e38	1	afd_card_1_the_count.png	label	other State Department posts and offices		cell:groups.tsv:4:drawn	r	70	1284	1704	2536	1770
+c1.e39	1	afd_card_1_the_count.png	count	2	C.group:another State Department	count:group:another State Department	x	70	2553	1705	2595	1757
+c1.e40	1	afd_card_1_the_count.png	label	·		label:sep	r	70	2610	1727	2625	1756
+c1.e41	1	afd_card_1_the_count.png	label	a		cell:groups.tsv:5:drawn	r	70	2643	1719	2679	1757
+c1.e42	1	afd_card_1_the_count.png	label	grantee of another State Department post		cell:groups.tsv:5:drawn	r	70	195	1790	1465	1856
+c1.e43	1	afd_card_1_the_count.png	count	1	C.group:grantee of another State Department post	count:group:grantee of another State Department post	x	70	1483	1791	1510	1842
+c1.e44	1	afd_card_1_the_count.png	label	·		label:sep	r	70	1525	1813	1540	1842
+c1.e45	1	afd_card_1_the_count.png	label	a USAID report by a contractor		cell:groups.tsv:7:drawn	r	70	1558	1790	2489	1856
+c1.e46	1	afd_card_1_the_count.png	count	1	C.group:USAID report by a contractor	count:group:USAID report by a contractor	x	70	2506	1791	2533	1842
+c1.e47	1	afd_card_1_the_count.png	label	Copies of a document are counted once.		label:afd_copies	r	70	195	1885	1431	1951
+c1.e48	1	afd_card_1_the_count.png	label	INTERAGENCY REPORTING SUMMARY,	Q02 Q03	cell:blocks.tsv:B1:label_head	x	70	139	2055	1429	2117
+c1.e49	1	afd_card_1_the_count.png	label	reporting period 1 May 2021 to 1 July 2021,	Q02 Q03	cell:blocks.tsv:B1:label	b	70	1444	2055	2774	2120
+c1.e50	1	afd_card_1_the_count.png	label	"which the e-mail that carries it calls ""the final GEC-DHS unclassified report for the"	Q02 Q03	cell:blocks.tsv:B1:label	b	70	139	2139	2724	2204
+c1.e51	1	afd_card_1_the_count.png	label	"NSC"". State1_Part_19_pp_08277-08735.pdf, p. 236 (STATE-2025-00008-015770)."	Q02 Q03	cell:blocks.tsv:B1:label	b	70	139	2216	2724	2288
+c1.e52	1	afd_card_1_the_count.png	label	The same words, typeset:		label:afd_typeset	b	72	135	3046	971	3113
+c1.e53	1	afd_card_1_the_count.png	quote	(U) GEC: Most Central Twitter Accounts Interacting with	Q04.1 Q04.2 Q05	part:passages.tsv:S1P19-p236-1:excerpt	x	72	987	3040	2838	3113
+c1.e54	1	afd_card_1_the_count.png	quote	German MPs Promote AfD, the Left, and Closer Relations with Russia, While	Q04.1 Q04.2 Q05	part:passages.tsv:S1P19-p236-1:excerpt	x	72	135	3136	2621	3199
+c1.e55	1	afd_card_1_the_count.png	quote	Spreading Xenophobic and Islamophobic Content.	Q04.1 Q04.2 Q05	part:passages.tsv:S1P19-p236-1:excerpt	x	72	135	3225	1801	3292
+c1.e56	1	afd_card_1_the_count.png	label	·		label:sep	r	72	1816	3247	1832	3277
+c1.e57	1	afd_card_1_the_count.png	quote	(U) Media: Twitter	Q04.1 Q04.2 Q05	part:passages.tsv:S1P19-p236-1:excerpt	r	72	1850	3218	2398	3284
+c1.e58	1	afd_card_1_the_count.png	foot	Source: State Department records released on Senator Rand Paul's Senate page:		cell:card.tsv:1:foot	r	70	135	3394	2585	3460
+c1.e59	1	afd_card_1_the_count.png	foot	State1_Part_19_pp_08277-08735.pdf, p. 236 (STATE-2025-00008-015770).		cell:card.tsv:1:foot	r	70	135	3472	2426	3544
+c1.e60	1	afd_card_1_the_count.png	label	Cut from the		label:afd_cut_foot	r	70	2443	3478	2827	3531
+c1.e61	1	afd_card_1_the_count.png	label	page images; lines re-broken to fit, no word changed.		label:afd_cut_foot	r	70	135	3563	1743	3628
+c2.e1	2	afd_card_2_the_centers_own_words.png	label	2 / 4		kicker_count:2/4	b	70	2723	123	2865	184
+c2.e2	2	afd_card_2_the_centers_own_words.png	label	STATE DEPARTMENT  ·  GLOBAL ENGAGEMENT CENTER  ·  GERMANY'S AfD		cell:card.tsv:2:kicker	b	70	135	125	2585	177
+c2.e3	2	afd_card_2_the_centers_own_words.png	headline	The Center's own words.		cell:card.tsv:2:headline	h	92	135	311	1215	384
+c2.e4	2	afd_card_2_the_centers_own_words.png	label	A CENTER RUSSIA-TEAM OFFICER'S E-MAIL,	Q07	cell:blocks.tsv:B2:label_head	x	70	139	451	1619	513
+c2.e5	2	afd_card_2_the_centers_own_words.png	label	"May 20, 2022, subject ""REMVE in"	Q07	cell:blocks.tsv:B2:label	b	70	1634	451	2691	516
+c2.e6	2	afd_card_2_the_centers_own_words.png	label	"Argentian & Brazil"" (as printed); names blanked in the release."	Q07	cell:blocks.tsv:B2:label	b	70	139	532	2076	600
+c2.e7	2	afd_card_2_the_centers_own_words.png	label	State1_Part_17_pp_07359-07817.pdf, p. 60 (STATE-2025-00008-014676). Left out: the	Q07	cell:blocks.tsv:B2:label	b	70	139	612	2842	684
+c2.e8	2	afd_card_2_the_centers_own_words.png	label	other header lines, the greeting, the last lines.	Q07	cell:blocks.tsv:B2:label	b	70	139	703	1566	768
+c2.e9	2	afd_card_2_the_centers_own_words.png	label	A JOINT REPORT OF THE CENTER WITH PARTNERS,	Q10.1 Q10.2 Q10.3	cell:blocks.tsv:B3:label_head	x	70	139	1797	1840	1859
+c2.e10	2	afd_card_2_the_centers_own_words.png	label	"""Gendered Disinformation"", 15"	Q10.1 Q10.2 Q10.3	cell:blocks.tsv:B3:label	b	70	1855	1797	2803	1858
+c2.e11	2	afd_card_2_the_centers_own_words.png	label	July 2022, printed page 12, with its footnote 17. The report GEC2021-EUR-595 is not in	Q10.1 Q10.2 Q10.3	cell:blocks.tsv:B3:label	b	70	139	1881	2850	1946
+c2.e12	2	afd_card_2_the_centers_own_words.png	label	the released set: only its number and title. State1_Part_14_pp_05981-06440.pdf, p.	Q10.1 Q10.2 Q10.3	cell:blocks.tsv:B3:label	b	70	139	1965	2723	2030
+c2.e13	2	afd_card_2_the_centers_own_words.png	label	205 (STATE-2025-00008-0007225).	Q10.1 Q10.2 Q10.3	cell:blocks.tsv:B3:label	b	70	139	2042	1325	2110
+c2.e14	2	afd_card_2_the_centers_own_words.png	foot	Source: State Department records released on Senator Rand Paul's Senate page:		cell:card.tsv:2:foot	r	70	135	3126	2585	3192
+c2.e15	2	afd_card_2_the_centers_own_words.png	foot	State1_Part_17_pp_07359-07817.pdf, p. 60 (STATE-2025-00008-014676);		cell:card.tsv:2:foot	r	70	135	3204	2354	3276
+c2.e16	2	afd_card_2_the_centers_own_words.png	foot	State1_Part_14_pp_05981-06440.pdf, p. 205 (STATE-2025-00008-0007225).		cell:card.tsv:2:foot	r	70	135	3288	2496	3360
+c2.e17	2	afd_card_2_the_centers_own_words.png	label	Cut from		label:afd_cut_foot	r	70	2514	3294	2783	3347
+c2.e18	2	afd_card_2_the_centers_own_words.png	label	the page images; lines re-broken to fit, no word changed.		label:afd_cut_foot	r	70	135	3379	1858	3444
+c3.e1	3	afd_card_3_a_contractors_draft_and_germanys_case.png	label	3 / 4		kicker_count:3/4	b	70	2721	123	2865	184
+c3.e2	3	afd_card_3_a_contractors_draft_and_germanys_case.png	label	STATE DEPARTMENT  ·  GLOBAL ENGAGEMENT CENTER  ·  GERMANY'S AfD		cell:card.tsv:3:kicker	b	70	135	125	2585	177
+c3.e3	3	afd_card_3_a_contractors_draft_and_germanys_case.png	headline	A contractor's draft, and Germany's own case.		cell:card.tsv:3:headline	h	92	134	312	2145	402
+c3.e4	3	afd_card_3_a_contractors_draft_and_germanys_case.png	label	A DRAFT CARRIED BY A CENTER CONTRACTOR'S E-MAIL,	Q13	cell:blocks.tsv:B4:label_head	x	70	139	451	2050	513
+c3.e5	3	afd_card_3_a_contractors_draft_and_germanys_case.png	label	no author or date on its	Q13	cell:blocks.tsv:B4:label	b	70	2065	451	2794	503
+c3.e6	3	afd_card_3_a_contractors_draft_and_germanys_case.png	label	pages; the e-mail that carries it, of March 6, 2019, is signed by an independent	Q13	cell:blocks.tsv:B4:label	b	70	139	535	2587	600
+c3.e7	3	afd_card_3_a_contractors_draft_and_germanys_case.png	label	"contractor of the Center. A draft with its changes marked (""reported"" is an insertion)."	Q13	cell:blocks.tsv:B4:label	b	70	139	616	2799	684
+c3.e8	3	afd_card_3_a_contractors_draft_and_germanys_case.png	label	State1_Part_06_pp_02301-02760.pdf, p. 65 (STATE-2025-00008-0002365).	Q13	cell:blocks.tsv:B4:label	b	70	139	696	2567	768
+c3.e9	3	afd_card_3_a_contractors_draft_and_germanys_case.png	label	GERMANY'S CONTRIBUTION TO THE JOINT REPORT,	Q15.1 Q15.2 Q15.3	cell:blocks.tsv:B5:label_head	x	70	139	1615	1876	1677
+c3.e10	3	afd_card_3_a_contractors_draft_and_germanys_case.png	label	not the Center's own	Q15.1 Q15.2 Q15.3	cell:blocks.tsv:B5:label	b	70	1891	1615	2550	1667
+c3.e11	3	afd_card_3_a_contractors_draft_and_germanys_case.png	label	"judgment: the case is headed ""CASE CONTRIBUTION BY: Germany | Federal Foreign"	Q15.1 Q15.2 Q15.3	cell:blocks.tsv:B5:label	b	70	136	1682	2803	1766
+c3.e12	3	afd_card_3_a_contractors_draft_and_germanys_case.png	label	"Office"". State1_Part_16_pp_06900-07358.pdf, p. 189 (STATE-2025-00008-0014346)."	Q15.1 Q15.2 Q15.3	cell:blocks.tsv:B5:label	b	70	139	1776	2823	1848
+c3.e13	3	afd_card_3_a_contractors_draft_and_germanys_case.png	label	Left out: the case details between the head and the field.	Q15.1 Q15.2 Q15.3	cell:blocks.tsv:B5:label	b	70	139	1867	1922	1919
+c3.e14	3	afd_card_3_a_contractors_draft_and_germanys_case.png	foot	Source: State Department records released on Senator Rand Paul's Senate page:		cell:card.tsv:3:foot	r	70	135	2622	2585	2688
+c3.e15	3	afd_card_3_a_contractors_draft_and_germanys_case.png	foot	State1_Part_06_pp_02301-02760.pdf, p. 65 (STATE-2025-00008-0002365);		cell:card.tsv:3:foot	r	70	135	2700	2470	2772
+c3.e16	3	afd_card_3_a_contractors_draft_and_germanys_case.png	foot	State1_Part_16_pp_06900-07358.pdf, p. 189 (STATE-2025-00008-0014346).		cell:card.tsv:3:foot	r	70	135	2784	2480	2856
+c3.e17	3	afd_card_3_a_contractors_draft_and_germanys_case.png	label	Cut from		label:afd_cut_foot	r	70	2498	2790	2767	2843
+c3.e18	3	afd_card_3_a_contractors_draft_and_germanys_case.png	label	the page images; lines re-broken to fit, no word changed.		label:afd_cut_foot	r	70	135	2875	1858	2940
+c4.e1	4	afd_card_4_studies_the_center_passed_on_or_cosponsored.png	label	4 / 4		kicker_count:4/4	b	70	2719	123	2865	184
+c4.e2	4	afd_card_4_studies_the_center_passed_on_or_cosponsored.png	label	STATE DEPARTMENT  ·  GLOBAL ENGAGEMENT CENTER  ·  GERMANY'S AfD		cell:card.tsv:4:kicker	b	70	135	125	2585	177
+c4.e3	4	afd_card_4_studies_the_center_passed_on_or_cosponsored.png	headline	Studies the Center passed on or co-sponsored.		cell:card.tsv:4:headline	h	92	135	312	2147	402
+c4.e4	4	afd_card_4_studies_the_center_passed_on_or_cosponsored.png	label	AN OUTSIDE REPORT THE CENTER PASSED ON,	Q17.1 Q17.2 Q18.1 Q18.2 Q18.3	cell:blocks.tsv:B7:label_head	x	70	139	451	1708	513
+c4.e5	4	afd_card_4_studies_the_center_passed_on_or_cosponsored.png	label	"""Russian Influence Campaigns in"	Q17.1 Q17.2 Q18.1 Q18.2 Q18.3	cell:blocks.tsv:B7:label	b	70	1723	451	2764	516
+c4.e6	4	afd_card_4_studies_the_center_passed_on_or_cosponsored.png	label	"German"" (as printed): no author or date on its pages; a Center sender forwarded it in"	Q17.1 Q17.2 Q18.1 Q18.2 Q18.3	cell:blocks.tsv:B7:label	b	70	139	532	2780	600
+c4.e7	4	afd_card_4_studies_the_center_passed_on_or_cosponsored.png	label	April 2017 as having come from the International Centre for Counter-Terrorism in The	Q17.1 Q17.2 Q18.1 Q18.2 Q18.3	cell:blocks.tsv:B7:label	b	70	139	619	2808	684
+c4.e8	4	afd_card_4_studies_the_center_passed_on_or_cosponsored.png	label	"Hague. Pp. 71 and 90. P. 71: one of ""four key themes"" of what it calls ""Russian online"	Q17.1 Q17.2 Q18.1 Q18.2 Q18.3	cell:blocks.tsv:B7:label	b	70	139	703	2755	768
+c4.e9	4	afd_card_4_studies_the_center_passed_on_or_cosponsored.png	label	"disinformation networks""; left out: the rest of p. 71, the chart."	Q17.1 Q17.2 Q18.1 Q18.2 Q18.3	cell:blocks.tsv:B7:label	b	70	139	787	2034	852
+c4.e10	4	afd_card_4_studies_the_center_passed_on_or_cosponsored.png	label	A STUDY THE CENTER CO-SPONSORED,		cell:blocks.tsv:B10:label_head	x	70	139	1811	1471	1873
+c4.e11	4	afd_card_4_studies_the_center_passed_on_or_cosponsored.png	label	RESOLVE Network, May 2022: a study of		cell:blocks.tsv:B10:label	b	70	1486	1811	2778	1876
+c4.e12	4	afd_card_4_studies_the_center_passed_on_or_cosponsored.png	label	1,084 far-right followers of the party's account, not of the party. Both findings shown.		cell:blocks.tsv:B10:label	b	70	139	1895	2814	1960
+c4.e13	4	afd_card_4_studies_the_center_passed_on_or_cosponsored.png	label	State1_Part_13_pp_05521-05980.pdf, p. 349 (STATE-2025-00008-0006909). Left		cell:blocks.tsv:B10:label	b	70	139	1972	2738	2044
+c4.e14	4	afd_card_4_studies_the_center_passed_on_or_cosponsored.png	label	out: the lines around them.		cell:blocks.tsv:B10:label	b	70	139	2063	977	2115
+c4.e15	4	afd_card_4_studies_the_center_passed_on_or_cosponsored.png	foot	Source: State Department records released on Senator Rand Paul's Senate page:		cell:card.tsv:4:foot	r	70	135	3302	2585	3368
+c4.e16	4	afd_card_4_studies_the_center_passed_on_or_cosponsored.png	foot	State1_Part_05_pp_01841-02300.pdf, pp. 71 and 90 (STATE-2025-00008-0001911 and		cell:card.tsv:4:foot	r	70	135	3380	2767	3452
+c4.e17	4	afd_card_4_studies_the_center_passed_on_or_cosponsored.png	foot	0001930); State1_Part_13_pp_05521-05980.pdf, p. 349 (STATE-2025-00008-0006909).		cell:card.tsv:4:foot	r	70	135	3464	2837	3536
+c4.e18	4	afd_card_4_studies_the_center_passed_on_or_cosponsored.png	label	Cut from the page images; lines re-broken to fit, no word changed.		label:afd_cut_foot	r	70	135	3554	2144	3620
+c5.e1	5	afd_extra_the_summary_one_page_earlier.png	label	STATE DEPARTMENT  ·  GLOBAL ENGAGEMENT CENTER  ·  GERMANY'S AfD		cell:card.tsv:5:kicker	b	70	135	125	2585	177
+c5.e2	5	afd_extra_the_summary_one_page_earlier.png	headline	The same summary, one page earlier.		cell:card.tsv:5:headline	h	92	135	311	1750	403
+c5.e3	5	afd_extra_the_summary_one_page_earlier.png	label	INTERAGENCY REPORTING SUMMARY,		cell:blocks.tsv:B0:label_head	x	70	139	451	1429	513
+c5.e4	5	afd_extra_the_summary_one_page_earlier.png	label	its executive summary, on the page before		cell:blocks.tsv:B0:label	b	70	1444	451	2777	516
+c5.e5	5	afd_extra_the_summary_one_page_earlier.png	label	the item of card 1. State1_Part_19_pp_08277-08735.pdf, p. 235		cell:blocks.tsv:B0:label	b	70	139	535	2094	600
+c5.e6	5	afd_extra_the_summary_one_page_earlier.png	label	(STATE-2025-00008-015769). Left out: the lines between its heading and this		cell:blocks.tsv:B0:label	b	70	139	612	2603	684
+c5.e7	5	afd_extra_the_summary_one_page_earlier.png	label	sentence.		cell:blocks.tsv:B0:label	b	70	139	708	449	755
+c5.e8	5	afd_extra_the_summary_one_page_earlier.png	label	The same words, typeset:		label:afd_typeset	b	72	135	1378	971	1445
+c5.e9	5	afd_extra_the_summary_one_page_earlier.png	quote	Germany emerged as a new topic of interest in advance	Q23	part:lead_words.tsv:D02_interagency_summary_head_p235_b.png:words	x	72	987	1378	2825	1445
+c5.e10	5	afd_extra_the_summary_one_page_earlier.png	quote	of its elections, and a North Korean network was identified on Twitter.	Q23	part:lead_words.tsv:D02_interagency_summary_head_p235_b.png:words	x	72	135	1468	2427	1531
+c5.e11	5	afd_extra_the_summary_one_page_earlier.png	foot	Source: State Department records released on Senator Rand Paul's Senate page:		cell:card.tsv:5:foot	r	70	135	1633	2585	1699
+c5.e12	5	afd_extra_the_summary_one_page_earlier.png	foot	State1_Part_19_pp_08277-08735.pdf, p. 235 (STATE-2025-00008-015769).		cell:card.tsv:5:foot	r	70	135	1711	2427	1783
+c5.e13	5	afd_extra_the_summary_one_page_earlier.png	label	Cut from the		label:afd_cut_foot	r	70	2444	1717	2828	1770
+c5.e14	5	afd_extra_the_summary_one_page_earlier.png	label	page images; lines re-broken to fit, no word changed.		label:afd_cut_foot	r	70	135	1802	1743	1867
+c6.e1	6	afd_all_17_documents_1.png	label	1 / 5		list_count:1/5	b	70	2741	123	2865	184
+c6.e2	6	afd_all_17_documents_1.png	label	STATE DEPARTMENT  ·  GLOBAL ENGAGEMENT CENTER  ·  GERMANY'S AfD		cell:card.tsv:6:kicker	b	70	135	125	2585	177
+c6.e3	6	afd_all_17_documents_1.png	label	ALL		label:afd_all_a	h	92	134	314	330	384
+c6.e4	6	afd_all_17_documents_1.png	count	17	C.distinct_documents	count:distinct_documents	h	92	350	311	470	381
+c6.e5	6	afd_all_17_documents_1.png	label	DOCUMENTS		label:afd_all_b	h	92	490	311	1146	384
+c6.e6	6	afd_all_17_documents_1.png	record	July 8, 2019	R.c6.e6	cell:documents.tsv:D11:date_as_printed	x	70	195	471	577	536
+c6.e7	6	afd_all_17_documents_1.png	label	·		label:sep	r	70	592	493	607	522
+c6.e8	6	afd_all_17_documents_1.png	record	outside study	R.c6.e8	cell:documents.tsv:D11:whose	b	70	624	471	1055	536
+c6.e9	6	afd_all_17_documents_1.png	record	"""Trends in Online Foreign Influence Efforts"" (Martin and Shapiro, Princeton"	R.c6.e9	cell:documents.tsv:D11:title	b	70	195	551	2536	623
+c6.e10	6	afd_all_17_documents_1.png	record	University), Version 1.2	R.c6.e10	cell:documents.tsv:D11:title	b	70	195	637	909	705
+c6.e11	6	afd_all_17_documents_1.png	label	·		label:sep	r	70	925	662	940	691
+c6.e12	6	afd_all_17_documents_1.png	record	State1, Part 06 pp. 164-227	R.c6.e12	cell:documents.tsv:D11:places	r	70	957	639	1779	705
+c6.e13	6	afd_all_17_documents_1.png	record	A database of foreign influence efforts. Its entry for Russia and Germany gives the	R.c6.e13	part:documents.tsv:D11:pertains	r	70	195	726	2665	792
+c6.e14	6	afd_all_17_documents_1.png	record	"political goal ""Support Alternative for Germany (AfD)"" in the 2017 federal election and"	R.c6.e14	part:documents.tsv:D11:pertains	r	70	195	802	2763	874
+c6.e15	6	afd_all_17_documents_1.png	record	names RT Deutsch, Sputnik Deutsch and NewsFront.	R.c6.e15	part:documents.tsv:D11:pertains	r	70	195	891	1802	957
+c6.e16	6	afd_all_17_documents_1.png	record	August 2020	R.c6.e16	cell:documents.tsv:D10:date_as_printed	x	70	195	1039	622	1104
+c6.e17	6	afd_all_17_documents_1.png	label	·		label:sep	r	70	637	1061	652	1090
+c6.e18	6	afd_all_17_documents_1.png	record	the Center	R.c6.e18	cell:documents.tsv:D10:whose	b	70	669	1039	1005	1091
+c6.e19	6	afd_all_17_documents_1.png	record	"GEC Special Report ""Pillars of Russia's Disinformation and Propaganda Ecosystem"""	R.c6.e19	cell:documents.tsv:D10:title	b	70	195	1125	2823	1190
+c6.e20	6	afd_all_17_documents_1.png	label	·		label:sep	r	70	2838	1147	2853	1176
+c6.e21	6	afd_all_17_documents_1.png	record	State1, Part 02 pp. 115-191; State1, Part 11 pp. 89-165; State1, Part 13 pp. 413-460; State1,	R.c6.e21	cell:documents.tsv:D10:places	r	70	195	1207	2848	1273
+c6.e22	6	afd_all_17_documents_1.png	record	Part 14 pp. 1-29	R.c6.e22	cell:documents.tsv:D10:places	r	70	195	1289	667	1355
+c6.e23	6	afd_all_17_documents_1.png	record	One passing mention, in its profile of the Russian site Katehon: a leaked memorandum	R.c6.e23	part:documents.tsv:D10:pertains	r	70	195	1376	2792	1442
+c6.e24	6	afd_all_17_documents_1.png	record	"""allegedly penned by Dugin"" named the Alternative for Germany among ""New Right"""	R.c6.e24	part:documents.tsv:D10:pertains	r	70	195	1459	2751	1525
+c6.e25	6	afd_all_17_documents_1.png	record	"parties that would be ""the most suitable partner for Russia""."	R.c6.e25	part:documents.tsv:D10:pertains	r	70	195	1542	1988	1607
+c6.e26	6	afd_all_17_documents_1.png	record	Wednesday, December 2, 2020 (the memo inside the report); no date line on the	R.c6.e26	cell:documents.tsv:D13:date_as_printed	x	70	195	1686	2751	1754
+c6.e27	6	afd_all_17_documents_1.png	record	report	R.c6.e27	cell:documents.tsv:D13:date_as_printed	x	70	195	1776	396	1836
+c6.e28	6	afd_all_17_documents_1.png	label	·		label:sep	r	70	411	1793	426	1822
+c6.e29	6	afd_all_17_documents_1.png	record	grantee of another State Department post	R.c6.e29	cell:documents.tsv:D13:whose	b	70	444	1771	1772	1836
+c6.e30	6	afd_all_17_documents_1.png	record	"""Expert Responses to the Question 'What does the influence landscape about"	R.c6.e30	cell:documents.tsv:D13:title	b	70	195	1858	2648	1923
+c6.e31	6	afd_all_17_documents_1.png	record	"Ukraine look like? ...'"" (in the narrative report of the FDR Foundation's grant ""Foreign"	R.c6.e31	cell:documents.tsv:D13:title	b	70	195	1938	2825	2006
+c6.e32	6	afd_all_17_documents_1.png	record	"Expert Opinion on Ukraine"")"	R.c6.e32	cell:documents.tsv:D13:title	b	70	195	2020	1073	2088
+c6.e33	6	afd_all_17_documents_1.png	label	·		label:sep	r	70	1089	2045	1104	2074
+c6.e34	6	afd_all_17_documents_1.png	record	State1, Part 16 pp. 196-226	R.c6.e34	cell:documents.tsv:D13:places	r	70	1121	2022	1928	2088
+c6.e35	6	afd_all_17_documents_1.png	record	A summary of foreign experts' answers on who shapes narratives about Ukraine abroad	R.c6.e35	part:documents.tsv:D13:pertains	r	70	195	2110	2839	2175
+c6.e36	6	afd_all_17_documents_1.png	record	"says, under Germany, that the AfD and the far left ""continue to echo Kremlin language""."	R.c6.e36	part:documents.tsv:D13:pertains	r	70	195	2191	2815	2257
+c6.e37	6	afd_all_17_documents_1.png	record	Reporting Period: 1 MAY 2021 - 1 JULY 2021	R.c6.e37	cell:documents.tsv:D02:date_as_printed	x	70	195	2339	1578	2404
+c6.e38	6	afd_all_17_documents_1.png	label	·		label:sep	r	70	1593	2361	1608	2390
+c6.e39	6	afd_all_17_documents_1.png	record	the Center (with DHS)	R.c6.e39	cell:documents.tsv:D02:whose	b	70	1625	2332	2319	2400
+c6.e40	6	afd_all_17_documents_1.png	record	"""Interagency Reporting Summary"", reporting period 1 May 2021 to 1 July 2021"	R.c6.e40	cell:documents.tsv:D02:title	b	70	195	2426	2624	2491
+c6.e41	6	afd_all_17_documents_1.png	label	·		label:sep	r	70	2640	2448	2655	2477
+c6.e42	6	afd_all_17_documents_1.png	record	State1, Part 19 pp. 235-236	R.c6.e42	cell:documents.tsv:D02:places	r	70	195	2507	1019	2573
+c6.e43	6	afd_all_17_documents_1.png	record	"Under ""Emerging Issues"" it lists a Center report by its title: the most central Twitter"	R.c6.e43	part:documents.tsv:D02:pertains	r	70	195	2594	2674	2660
+c6.e44	6	afd_all_17_documents_1.png	record	"accounts interacting with German members of parliament ""Promote AfD, the Left, and"	R.c6.e44	part:documents.tsv:D02:pertains	r	70	195	2676	2782	2742
+c6.e45	6	afd_all_17_documents_1.png	record	"Closer Relations with Russia"". The line under it reads ""Media: Twitter"", as other items"	R.c6.e45	part:documents.tsv:D02:pertains	r	70	195	2759	2730	2821
+c6.e46	6	afd_all_17_documents_1.png	record	name the media they are about; the page shows nothing sent to Twitter.	R.c6.e46	part:documents.tsv:D02:pertains	r	70	195	2843	2357	2908
+c6.e47	6	afd_all_17_documents_1.png	foot	Source: State Department records released on Senator Rand Paul's Senate page: each		cell:card.tsv:6:foot	r	70	135	2992	2752	3058
+c6.e48	6	afd_all_17_documents_1.png	foot	row names its places in the released set (file part and pages). The rows are the record's		cell:card.tsv:6:foot	r	70	135	3074	2767	3142
+c6.e49	6	afd_all_17_documents_1.png	foot	words, cut only at a sentence end.		cell:card.tsv:6:foot	r	70	135	3161	1169	3226
+c7.e1	7	afd_all_17_documents_2.png	label	2 / 5		list_count:2/5	b	70	2726	123	2865	184
+c7.e2	7	afd_all_17_documents_2.png	label	STATE DEPARTMENT  ·  GLOBAL ENGAGEMENT CENTER  ·  GERMANY'S AfD		cell:card.tsv:6:kicker	b	70	135	125	2585	177
+c7.e3	7	afd_all_17_documents_2.png	label	ALL		label:afd_all_a	h	92	134	314	330	384
+c7.e4	7	afd_all_17_documents_2.png	count	17	C.distinct_documents	count:distinct_documents	h	92	350	311	470	381
+c7.e5	7	afd_all_17_documents_2.png	label	DOCUMENTS		label:afd_all_b	h	92	490	311	1146	384
+c7.e6	7	afd_all_17_documents_2.png	record	Apr 12, 2021	R.c7.e6	cell:documents.tsv:D08:date_as_printed	x	70	195	471	584	536
+c7.e7	7	afd_all_17_documents_2.png	label	·		label:sep	r	70	599	493	614	522
+c7.e8	7	afd_all_17_documents_2.png	record	another State Department post	R.c7.e8	cell:documents.tsv:D08:whose	b	70	632	471	1619	536
+c7.e9	7	afd_all_17_documents_2.png	record	"Cable 21 BERLIN 580, ""GERMANY'S RACIALLY OR ETHNICALLY MOTIVATED"	R.c7.e9	cell:documents.tsv:D08:title	b	70	195	558	2621	619
+c7.e10	7	afd_all_17_documents_2.png	record	"VIOLENT EXTREMIST ACTORS ..."""	R.c7.e10	cell:documents.tsv:D08:title	b	70	195	640	1277	692
+c7.e11	7	afd_all_17_documents_2.png	label	·		label:sep	r	70	1293	662	1308	691
+c7.e12	7	afd_all_17_documents_2.png	record	State1, Part 17 pp. 71-82	R.c7.e12	cell:documents.tsv:D08:places	r	70	1326	639	2045	705
+c7.e13	7	afd_all_17_documents_2.png	record	Embassy Berlin reports on German extremist actors: that many former supporters of the	R.c7.e13	part:documents.tsv:D08:pertains	r	70	195	726	2845	792
+c7.e14	7	afd_all_17_documents_2.png	record	"NPD (""an extremist political party typically described as a neo-Nazi group"") have joined"	R.c7.e14	part:documents.tsv:D08:pertains	r	70	195	806	2829	874
+c7.e15	7	afd_all_17_documents_2.png	record	the AfD, and that the domestic intelligence service monitors the party's youth	R.c7.e15	part:documents.tsv:D08:pertains	r	70	195	892	2529	957
+c7.e16	7	afd_all_17_documents_2.png	record	"organisation and its ""Flügel"", with court proceedings over monitoring the party as a"	R.c7.e16	part:documents.tsv:D08:pertains	r	70	195	975	2691	1040
+c7.e17	7	afd_all_17_documents_2.png	record	whole.	R.c7.e17	part:documents.tsv:D08:pertains	r	70	195	1057	392	1109
+c7.e18	7	afd_all_17_documents_2.png	record	First edition published in 2021	R.c7.e18	cell:documents.tsv:D15:date_as_printed	x	70	195	1204	1158	1269
+c7.e19	7	afd_all_17_documents_2.png	label	·		label:sep	r	70	1173	1226	1188	1255
+c7.e20	7	afd_all_17_documents_2.png	record	outside publication	R.c7.e20	cell:documents.tsv:D15:whose	b	70	1206	1204	1809	1269
+c7.e21	7	afd_all_17_documents_2.png	record	"""Understanding Holocaust Distortion: Contexts, Influences and Examples"" (IHRA)"	R.c7.e21	cell:documents.tsv:D15:title	b	70	195	1283	2757	1355
+c7.e22	7	afd_all_17_documents_2.png	label	·		label:sep	r	70	2772	1312	2787	1341
+c7.e23	7	afd_all_17_documents_2.png	record	State1, Part 10 pp. 360-412	R.c7.e23	cell:documents.tsv:D15:places	r	70	195	1372	1011	1438
+c7.e24	7	afd_all_17_documents_2.png	record	It names the AfD as a newer far-right party that embraces forms of Holocaust	R.c7.e24	part:documents.tsv:D15:pertains	r	70	195	1460	2533	1525
+c7.e25	7	afd_all_17_documents_2.png	record	"trivialization, citing Gauland's ""bird shit"" remark, and a 2019 survey in which 72 percent"	R.c7.e25	part:documents.tsv:D15:pertains	r	70	195	1541	2812	1607
+c7.e26	7	afd_all_17_documents_2.png	record	of the party's supporters wanted less time spent on the Nazi period.	R.c7.e26	part:documents.tsv:D15:pertains	r	70	195	1625	2242	1690
+c7.e27	7	afd_all_17_documents_2.png	record	First edition published in 2021	R.c7.e27	cell:documents.tsv:D16:date_as_printed	x	70	195	1771	1158	1836
+c7.e28	7	afd_all_17_documents_2.png	label	·		label:sep	r	70	1173	1793	1188	1822
+c7.e29	7	afd_all_17_documents_2.png	record	outside publication	R.c7.e29	cell:documents.tsv:D16:whose	b	70	1206	1771	1809	1836
+c7.e30	7	afd_all_17_documents_2.png	record	"""Recognizing and Countering Holocaust Distortion: Recommendations for Policy and"	R.c7.e30	cell:documents.tsv:D16:title	b	70	195	1858	2862	1923
+c7.e31	7	afd_all_17_documents_2.png	record	"Decision Makers"" (IHRA)"	R.c7.e31	cell:documents.tsv:D16:title	b	70	195	1934	970	1998
+c7.e32	7	afd_all_17_documents_2.png	label	·		label:sep	r	70	986	1963	1001	1992
+c7.e33	7	afd_all_17_documents_2.png	record	State1, Part 10 pp. 413-460; State1, Part 11 pp. 1-15	R.c7.e33	cell:documents.tsv:D16:places	r	70	1019	1940	2530	2006
+c7.e34	7	afd_all_17_documents_2.png	record	It repeats the infographic with the 2019 survey figure for the party's supporters.	R.c7.e34	part:documents.tsv:D16:pertains	r	70	195	2026	2584	2092
+c7.e35	7	afd_all_17_documents_2.png	record	15 July 2022	R.c7.e35	cell:documents.tsv:D03:date_as_printed	x	70	195	2174	602	2239
+c7.e36	7	afd_all_17_documents_2.png	label	·		label:sep	r	70	617	2196	632	2225
+c7.e37	7	afd_all_17_documents_2.png	record	the Center with partner governments	R.c7.e37	cell:documents.tsv:D03:whose	b	70	650	2174	1824	2239
+c7.e38	7	afd_all_17_documents_2.png	record	"""Gendered Disinformation: Tactics, Themes, and Trends by State- and Non-State"	R.c7.e38	cell:documents.tsv:D03:title	b	70	195	2260	2746	2325
+c7.e39	7	afd_all_17_documents_2.png	record	"Actors"" (IPCSD/CDMD Joint Report)"	R.c7.e39	cell:documents.tsv:D03:title	b	70	195	2336	1337	2408
+c7.e40	7	afd_all_17_documents_2.png	label	·		label:sep	r	70	1353	2365	1368	2394
+c7.e41	7	afd_all_17_documents_2.png	record	State1, Part 03 pp. 220-263; State1, Part 03 pp.	R.c7.e41	cell:documents.tsv:D03:places	r	70	1386	2342	2815	2408
+c7.e42	7	afd_all_17_documents_2.png	record	265-308; State1, Part 03 pp. 310-353; State1, Part 03 pp. 357-400; State1, Part 13 pp.	R.c7.e42	cell:documents.tsv:D03:places	r	70	195	2425	2789	2491
+c7.e43	7	afd_all_17_documents_2.png	record	120-163; State1, Part 14 pp. 194-237; State1, Part 16 pp. 147-190; State1, Part 17 pp.	R.c7.e43	cell:documents.tsv:D03:places	r	70	195	2507	2671	2573
+c7.e44	7	afd_all_17_documents_2.png	record	191-234	R.c7.e44	cell:documents.tsv:D03:places	r	70	195	2590	439	2643
+c7.e45	7	afd_all_17_documents_2.png	record	Two matters. (1) Attacks on Annalena Baerbock as candidate for chancellor:	R.c7.e45	part:documents.tsv:D03:pertains	r	70	195	2670	2465	2734
+c7.e46	7	afd_all_17_documents_2.png	record	"""Coordinated activity in support of the Alternative for Germany party included narratives"	R.c7.e46	part:documents.tsv:D03:pertains	r	70	195	2759	2855	2825
+c7.e47	7	afd_all_17_documents_2.png	record	"about Baerbock and the German Greens' ties to the United States"", with a footnote that"	R.c7.e47	part:documents.tsv:D03:pertains	r	70	195	2842	2827	2904
+c7.e48	7	afd_all_17_documents_2.png	record	cites the Center's report GEC2021-EUR-595 by number and title.	R.c7.e48	part:documents.tsv:D03:pertains	r	70	195	2924	2169	2990
+c7.e49	7	afd_all_17_documents_2.png	foot	Source: State Department records released on Senator Rand Paul's Senate page: each		cell:card.tsv:6:foot	r	70	135	3075	2752	3141
+c7.e50	7	afd_all_17_documents_2.png	foot	row names its places in the released set (file part and pages). The rows are the record's		cell:card.tsv:6:foot	r	70	135	3157	2767	3225
+c7.e51	7	afd_all_17_documents_2.png	foot	words, cut only at a sentence end.		cell:card.tsv:6:foot	r	70	135	3244	1169	3309
+c8.e1	8	afd_all_17_documents_3.png	label	3 / 5		list_count:3/5	b	70	2724	123	2865	184
+c8.e2	8	afd_all_17_documents_3.png	label	STATE DEPARTMENT  ·  GLOBAL ENGAGEMENT CENTER  ·  GERMANY'S AfD		cell:card.tsv:6:kicker	b	70	135	125	2585	177
+c8.e3	8	afd_all_17_documents_3.png	label	ALL		label:afd_all_a	h	92	134	314	330	384
+c8.e4	8	afd_all_17_documents_3.png	count	17	C.distinct_documents	count:distinct_documents	h	92	350	311	470	381
+c8.e5	8	afd_all_17_documents_3.png	label	DOCUMENTS		label:afd_all_b	h	92	490	311	1146	384
+c8.e6	8	afd_all_17_documents_3.png	record	Friday, May 20, 2022 (the message that names the party); reply Mon, 23 May 2022	R.c8.e6	cell:documents.tsv:D04:date_as_printed	x	70	195	468	2837	536
+c8.e7	8	afd_all_17_documents_3.png	label	·		label:sep	r	70	195	576	210	605
+c8.e8	8	afd_all_17_documents_3.png	record	the Center	R.c8.e8	cell:documents.tsv:D04:whose	b	70	228	554	564	606
+c8.e9	8	afd_all_17_documents_3.png	record	"E-mail, subject ""REMVE in Argentian & Brazil"""	R.c8.e9	cell:documents.tsv:D04:title	b	70	195	640	1632	705
+c8.e10	8	afd_all_17_documents_3.png	label	·		label:sep	r	70	1648	662	1663	691
+c8.e11	8	afd_all_17_documents_3.png	record	State1, Part 17 pp. 59-60	R.c8.e11	cell:documents.tsv:D04:places	r	70	1681	639	2424	705
+c8.e12	8	afd_all_17_documents_3.png	record	A Center Russia-team officer describes the team's subject: how Russia uses	R.c8.e12	part:documents.tsv:D04:pertains	r	70	195	726	2495	792
+c8.e13	8	afd_all_17_documents_3.png	record	"transnational extremist actors ""to undermine Western Democracies and institutions (e.g.,"	R.c8.e13	part:documents.tsv:D04:pertains	r	70	195	806	2865	874
+c8.e14	8	afd_all_17_documents_3.png	record	"the EU and NATO) via direct political support and/or propaganda"", and gives the AfD in"	R.c8.e14	part:documents.tsv:D04:pertains	r	70	195	889	2804	957
+c8.e15	8	afd_all_17_documents_3.png	record	Germany as the example.	R.c8.e15	part:documents.tsv:D04:pertains	r	70	195	974	965	1040
+c8.e16	8	afd_all_17_documents_3.png	record	Research Report | May 2022	R.c8.e16	cell:documents.tsv:D06:date_as_printed	x	70	195	1104	1112	1188
+c8.e17	8	afd_all_17_documents_3.png	label	·		label:sep	r	70	1127	1143	1142	1172
+c8.e18	8	afd_all_17_documents_3.png	record	outside study the Center co-sponsored	R.c8.e18	cell:documents.tsv:D06:whose	b	70	1159	1121	2403	1186
+c8.e19	8	afd_all_17_documents_3.png	record	"""The European Far-right Online: An Exploratory Twitter Outlink Analysis of German &"	R.c8.e19	cell:documents.tsv:D06:title	b	70	195	1208	2858	1273
+c8.e20	8	afd_all_17_documents_3.png	record	"French Far-Right Online Ecosystems"" (RESOLVE Network)"	R.c8.e20	cell:documents.tsv:D06:title	b	70	195	1283	2037	1355
+c8.e21	8	afd_all_17_documents_3.png	label	·		label:sep	r	70	2053	1312	2068	1341
+c8.e22	8	afd_all_17_documents_3.png	record	State1, Part 15 pp.	R.c8.e22	cell:documents.tsv:D06:places	r	70	2085	1289	2620	1355
+c8.e23	8	afd_all_17_documents_3.png	record	125-172; State1, Part 13 pp. 344-391	R.c8.e23	cell:documents.tsv:D06:places	r	70	195	1372	1283	1438
+c8.e24	8	afd_all_17_documents_3.png	record	A study of the links tweeted in January and February 2021 by 1,084 Twitter followers of	R.c8.e24	part:documents.tsv:D06:pertains	r	70	195	1459	2818	1525
+c8.e25	8	afd_all_17_documents_3.png	record	the party's account whom the authors vetted as explicitly far-right (and the same for	R.c8.e25	part:documents.tsv:D06:pertains	r	70	195	1539	2734	1607
+c8.e26	8	afd_all_17_documents_3.png	record	"France's RN). ""AfD"" in its tables is that follower sample, not the party's own posts."	R.c8.e26	part:documents.tsv:D06:pertains	r	70	195	1618	2647	1690
+c8.e27	8	afd_all_17_documents_3.png	record	© 2022 RAND Corporation	R.c8.e27	cell:documents.tsv:D14:date_as_printed	x	70	195	1770	1058	1836
+c8.e28	8	afd_all_17_documents_3.png	label	·		label:sep	r	70	1073	1793	1088	1822
+c8.e29	8	afd_all_17_documents_3.png	record	outside study sponsored by the State Department	R.c8.e29	cell:documents.tsv:D14:whose	b	70	1106	1771	2685	1836
+c8.e30	8	afd_all_17_documents_3.png	record	"""Mapping White Identity Terrorism and Racially or Ethnically Motivated Violent"	R.c8.e30	cell:documents.tsv:D14:title	b	70	195	1858	2664	1923
+c8.e31	8	afd_all_17_documents_3.png	record	"Extremism: A Social Network Analysis of Online Activity"" (RAND)"	R.c8.e31	cell:documents.tsv:D14:title	b	70	195	1934	2242	2006
+c8.e32	8	afd_all_17_documents_3.png	label	·		label:sep	r	70	2258	1963	2273	1992
+c8.e33	8	afd_all_17_documents_3.png	record	State1, Part 20 pp.	R.c8.e33	cell:documents.tsv:D14:places	r	70	2291	1940	2842	2006
+c8.e34	8	afd_all_17_documents_3.png	record	203-386	R.c8.e34	cell:documents.tsv:D14:places	r	70	195	2022	472	2075
+c8.e35	8	afd_all_17_documents_3.png	record	Its Germany case study names AfD party members among the groups at the 2020	R.c8.e35	part:documents.tsv:D14:pertains	r	70	195	2109	2692	2175
+c8.e36	8	afd_all_17_documents_3.png	record	"demonstrations against lockdown measures, and lists ""Alternative for Germany Flügel"""	R.c8.e36	part:documents.tsv:D14:pertains	r	70	195	2191	2798	2257
+c8.e37	8	afd_all_17_documents_3.png	record	among far-right groups it says Germany banned.	R.c8.e37	part:documents.tsv:D14:pertains	r	70	195	2274	1662	2340
+c8.e38	8	afd_all_17_documents_3.png	record	"DRAFT 10-08-2023 (three copies, cover also ""September 2023""); printed edition"	R.c8.e38	cell:documents.tsv:D07:date_as_printed	x	70	195	2419	2789	2487
+c8.e39	8	afd_all_17_documents_3.png	record	"""©Copyright April, 2024"""	R.c8.e39	cell:documents.tsv:D07:date_as_printed	x	70	195	2503	1018	2569
+c8.e40	8	afd_all_17_documents_3.png	label	·		label:sep	r	70	1033	2526	1048	2555
+c8.e41	8	afd_all_17_documents_3.png	record	outside report prepared for the Center	R.c8.e41	cell:documents.tsv:D07:whose	b	70	1066	2504	2272	2569
+c8.e42	8	afd_all_17_documents_3.png	record	"""The Rise of the Far-Right in Europe"" (ITSS Verona)"	R.c8.e42	cell:documents.tsv:D07:title	b	70	195	2584	1807	2656
+c8.e43	8	afd_all_17_documents_3.png	label	·		label:sep	r	70	1823	2613	1838	2642
+c8.e44	8	afd_all_17_documents_3.png	record	State1, Part 16 pp. 19-141; State1,	R.c8.e44	cell:documents.tsv:D07:places	r	70	1856	2590	2828	2656
+c8.e45	8	afd_all_17_documents_3.png	record	Part 20 pp. 417-460; State1, Part 21 pp. 1-58; State1, Part 21 pp. 66-166; State2, Part 01	R.c8.e45	cell:documents.tsv:D07:places	r	70	195	2672	2804	2738
+c8.e46	8	afd_all_17_documents_3.png	record	pp. 136-236	R.c8.e46	cell:documents.tsv:D07:places	r	70	195	2755	565	2821
+c8.e47	8	afd_all_17_documents_3.png	record	Its country section on Germany places the party in the ENF group of the European	R.c8.e47	part:documents.tsv:D07:pertains	r	70	195	2842	2679	2908
+c8.e48	8	afd_all_17_documents_3.png	record	Parliament, says neo-Nazi groups have moved their activity into parties such as the NPD	R.c8.e48	part:documents.tsv:D07:pertains	r	70	195	2925	2863	2990
+c8.e49	8	afd_all_17_documents_3.png	record	and the AfD, notes AfD politicians at Identitarian events, and gives an expert's scenario	R.c8.e49	part:documents.tsv:D07:pertains	r	70	195	3008	2809	3073
+c8.e50	8	afd_all_17_documents_3.png	record	in which fringe parties with the AfD form an anti-establishment block.	R.c8.e50	part:documents.tsv:D07:pertains	r	70	195	3090	2287	3155
+c8.e51	8	afd_all_17_documents_3.png	foot	Source: State Department records released on Senator Rand Paul's Senate page: each		cell:card.tsv:6:foot	r	70	135	3240	2752	3306
+c8.e52	8	afd_all_17_documents_3.png	foot	row names its places in the released set (file part and pages). The rows are the record's		cell:card.tsv:6:foot	r	70	135	3322	2767	3390
+c8.e53	8	afd_all_17_documents_3.png	foot	words, cut only at a sentence end.		cell:card.tsv:6:foot	r	70	135	3409	1169	3474
+c9.e1	9	afd_all_17_documents_4.png	label	4 / 5		list_count:4/5	b	70	2722	123	2865	184
+c9.e2	9	afd_all_17_documents_4.png	label	STATE DEPARTMENT  ·  GLOBAL ENGAGEMENT CENTER  ·  GERMANY'S AfD		cell:card.tsv:6:kicker	b	70	135	125	2585	177
+c9.e3	9	afd_all_17_documents_4.png	label	ALL		label:afd_all_a	h	92	134	314	330	384
+c9.e4	9	afd_all_17_documents_4.png	count	17	C.distinct_documents	count:distinct_documents	h	92	350	311	470	381
+c9.e5	9	afd_all_17_documents_4.png	label	DOCUMENTS		label:afd_all_b	h	92	490	311	1146	384
+c9.e6	9	afd_all_17_documents_4.png	record	JULY 2023	R.c9.e6	cell:documents.tsv:D12:date_as_printed	x	70	195	471	549	524
+c9.e7	9	afd_all_17_documents_4.png	label	·		label:sep	r	70	564	493	579	522
+c9.e8	9	afd_all_17_documents_4.png	record	USAID report by a contractor	R.c9.e8	cell:documents.tsv:D12:whose	b	70	597	471	1510	536
+c9.e9	9	afd_all_17_documents_4.png	record	"""Interventions to Counter Misinformation: Lessons from the Global North and"	R.c9.e9	cell:documents.tsv:D12:title	b	70	195	558	2623	610
+c9.e10	9	afd_all_17_documents_4.png	record	"Applications to the Global South"" (USAID)"	R.c9.e10	cell:documents.tsv:D12:title	b	70	195	633	1511	705
+c9.e11	9	afd_all_17_documents_4.png	label	·		label:sep	r	70	1527	662	1542	691
+c9.e12	9	afd_all_17_documents_4.png	record	State1, Part 12 pp. 86-159	R.c9.e12	cell:documents.tsv:D12:places	r	70	1560	639	2329	705
+c9.e13	9	afd_all_17_documents_4.png	record	It summarises an experiment by Diermeier (2023) that sent every German member of	R.c9.e13	part:documents.tsv:D12:pertains	r	70	195	720	2773	792
+c9.e14	9	afd_all_17_documents_4.png	record	parliament a constituent letter containing a piece of misinformation: the AfD had the	R.c9.e14	part:documents.tsv:D12:pertains	r	70	195	809	2723	874
+c9.e15	9	afd_all_17_documents_4.png	record	lowest response rate, and 29 percent of its members failed to contest the	R.c9.e15	part:documents.tsv:D12:pertains	r	70	195	891	2404	957
+c9.e16	9	afd_all_17_documents_4.png	record	misinformation against 5 percent in other parties.	R.c9.e16	part:documents.tsv:D12:pertains	r	70	195	975	1676	1040
+c9.e17	9	afd_all_17_documents_4.png	record	Fri, 1 Dec 2023	R.c9.e17	cell:documents.tsv:D18:date_as_printed	x	70	195	1121	666	1183
+c9.e18	9	afd_all_17_documents_4.png	label	·		label:sep	r	70	681	1143	696	1172
+c9.e19	9	afd_all_17_documents_4.png	record	another State Department office, forwarding an outside newsletter	R.c9.e19	cell:documents.tsv:D18:whose	b	70	714	1121	2809	1186
+c9.e20	9	afd_all_17_documents_4.png	record	"E-mail thread, subject ""RE: Project 2025 - staff briefing?"", with a forwarded"	R.c9.e20	cell:documents.tsv:D18:title	b	70	195	1208	2559	1273
+c9.e21	9	afd_all_17_documents_4.png	record	newsletter of the Global Project Against Hate and Extremism	R.c9.e21	cell:documents.tsv:D18:title	b	70	195	1290	2104	1355
+c9.e22	9	afd_all_17_documents_4.png	label	·		label:sep	r	70	2120	1312	2135	1341
+c9.e23	9	afd_all_17_documents_4.png	record	State2, Part 02 pp.	R.c9.e23	cell:documents.tsv:D18:places	r	70	2153	1289	2720	1355
+c9.e24	9	afd_all_17_documents_4.png	record	98-101	R.c9.e24	cell:documents.tsv:D18:places	r	70	195	1372	400	1425
+c9.e25	9	afd_all_17_documents_4.png	record	"The newsletter says Portugal's Chega party ""has gained support from the likes of"" Geert"	R.c9.e25	part:documents.tsv:D18:pertains	r	70	195	1459	2861	1525
+c9.e26	9	afd_all_17_documents_4.png	record	"Wilders, Marine Le Pen ""and Alternative for Germany's Tino Chrupalla""."	R.c9.e26	part:documents.tsv:D18:pertains	r	70	195	1541	2332	1607
+c9.e27	9	afd_all_17_documents_4.png	record	Tue, 10 Dec 2024	R.c9.e27	cell:documents.tsv:D09:date_as_printed	x	70	195	1689	747	1751
+c9.e28	9	afd_all_17_documents_4.png	label	·		label:sep	r	70	762	1711	777	1740
+c9.e29	9	afd_all_17_documents_4.png	record	a Center contractor	R.c9.e29	cell:documents.tsv:D09:whose	b	70	795	1689	1413	1741
+c9.e30	9	afd_all_17_documents_4.png	record	"E-mail, subject ""REMVE Propaganda and Messaging Update"""	R.c9.e30	cell:documents.tsv:D09:title	b	70	195	1775	2125	1840
+c9.e31	9	afd_all_17_documents_4.png	label	·		label:sep	r	70	2141	1797	2156	1826
+c9.e32	9	afd_all_17_documents_4.png	record	State1, Part 21 pp.	R.c9.e32	cell:documents.tsv:D09:places	r	70	2174	1774	2707	1840
+c9.e33	9	afd_all_17_documents_4.png	record	452-454	R.c9.e33	cell:documents.tsv:D09:places	r	70	195	1857	475	1910
+c9.e34	9	afd_all_17_documents_4.png	record	An update on extremists' reactions to the fall of Assad in Syria quotes an unnamed AfD	R.c9.e34	part:documents.tsv:D09:pertains	r	70	195	1944	2820	2010
+c9.e35	9	afd_all_17_documents_4.png	record	"member of parliament calling for Syrians in Germany to return (""time for remigration!""),"	R.c9.e35	part:documents.tsv:D09:pertains	r	70	195	2024	2796	2092
+c9.e36	9	afd_all_17_documents_4.png	record	beside posts from neo-Nazi and white-supremacist channels.	R.c9.e36	part:documents.tsv:D09:pertains	r	70	195	2110	2056	2175
+c9.e37	9	afd_all_17_documents_4.png	record	no date printed	R.c9.e37	cell:documents.tsv:D01:date_as_printed	x	70	195	2256	685	2321
+c9.e38	9	afd_all_17_documents_4.png	label	·		label:sep	r	70	700	2278	715	2307
+c9.e39	9	afd_all_17_documents_4.png	record	outside study the Center passed on	R.c9.e39	cell:documents.tsv:D01:whose	b	70	733	2256	1858	2321
+c9.e40	9	afd_all_17_documents_4.png	record	"""Russian Influence Campaigns in German"""	R.c9.e40	cell:documents.tsv:D01:title	b	70	195	2343	1535	2408
+c9.e41	9	afd_all_17_documents_4.png	label	·		label:sep	r	70	1550	2365	1565	2394
+c9.e42	9	afd_all_17_documents_4.png	record	State1, Part 05 pp. 71-91	R.c9.e42	cell:documents.tsv:D01:places	r	70	1583	2342	2310	2408
+c9.e43	9	afd_all_17_documents_4.png	record	The only document in the set whose subject is the party.	R.c9.e43	part:documents.tsv:D01:pertains	r	70	195	2430	1905	2495
+c9.e44	9	afd_all_17_documents_4.png	record	no date printed	R.c9.e44	cell:documents.tsv:D05:date_as_printed	x	70	195	2576	685	2641
+c9.e45	9	afd_all_17_documents_4.png	label	·		label:sep	r	70	700	2598	715	2627
+c9.e46	9	afd_all_17_documents_4.png	record	a Center contractor's draft	R.c9.e46	cell:documents.tsv:D05:whose	b	70	733	2576	1568	2628
+c9.e47	9	afd_all_17_documents_4.png	record	"""RUSSIAN ACTIVE MEASURES AND DISINFORMATION: AN OVERVIEW"" (draft"	R.c9.e47	cell:documents.tsv:D05:title	b	70	195	2660	2672	2724
+c9.e48	9	afd_all_17_documents_4.png	record	Special Report, with tracked changes)	R.c9.e48	cell:documents.tsv:D05:title	b	70	195	2742	1392	2810
+c9.e49	9	afd_all_17_documents_4.png	label	·		label:sep	r	70	1408	2767	1423	2796
+c9.e50	9	afd_all_17_documents_4.png	record	State1, Part 06 pp. 52-71	R.c9.e50	cell:documents.tsv:D05:places	r	70	1440	2744	2180	2810
+c9.e51	9	afd_all_17_documents_4.png	record	In a section on hacking and leaking it quotes The Wall Street Journal of January 4, 2019,	R.c9.e51	part:documents.tsv:D05:pertains	r	70	195	2831	2856	2897
+c9.e52	9	afd_all_17_documents_4.png	record	"that a leak of German politicians' data affected every party ""except the anti-immigrant"	R.c9.e52	part:documents.tsv:D05:pertains	r	70	195	2914	2787	2980
+c9.e53	9	afd_all_17_documents_4.png	record	"Alternative for Germany"", and adds in its own words: ""a party that has been backed by"	R.c9.e53	part:documents.tsv:D05:pertains	r	70	195	2996	2794	3062
+c9.e54	9	afd_all_17_documents_4.png	record	"the Kremlin."""	R.c9.e54	part:documents.tsv:D05:pertains	r	70	195	3080	578	3132
+c9.e55	9	afd_all_17_documents_4.png	foot	Source: State Department records released on Senator Rand Paul's Senate page: each		cell:card.tsv:6:foot	r	70	135	3229	2752	3295
+c9.e56	9	afd_all_17_documents_4.png	foot	row names its places in the released set (file part and pages). The rows are the record's		cell:card.tsv:6:foot	r	70	135	3311	2767	3379
+c9.e57	9	afd_all_17_documents_4.png	foot	words, cut only at a sentence end.		cell:card.tsv:6:foot	r	70	135	3398	1169	3463
+c10.e1	10	afd_all_17_documents_5.png	label	5 / 5		list_count:5/5	b	70	2726	123	2865	184
+c10.e2	10	afd_all_17_documents_5.png	label	STATE DEPARTMENT  ·  GLOBAL ENGAGEMENT CENTER  ·  GERMANY'S AfD		cell:card.tsv:6:kicker	b	70	135	125	2585	177
+c10.e3	10	afd_all_17_documents_5.png	label	ALL		label:afd_all_a	h	92	134	314	330	384
+c10.e4	10	afd_all_17_documents_5.png	count	17	C.distinct_documents	count:distinct_documents	h	92	350	311	470	381
+c10.e5	10	afd_all_17_documents_5.png	label	DOCUMENTS		label:afd_all_b	h	92	490	311	1146	384
+c10.e6	10	afd_all_17_documents_5.png	label	NOT COUNTED:		label:afd_apart_a	x	70	135	471	651	523
+c10.e7	10	afd_all_17_documents_5.png	count	3	C.not_counted	count:not_counted	x	70	666	471	709	524
+c10.e8	10	afd_all_17_documents_5.png	label	MORE DOCUMENTS THAT DO NOT NAME THE PARTY IN THEIR		label:afd_apart_b	x	70	725	471	2777	523
+c10.e9	10	afd_all_17_documents_5.png	label	OWN TEXT		label:afd_apart_b	x	70	135	554	501	606
+c10.e10	10	afd_all_17_documents_5.png	record	6/2/17	R.c10.e10	cell:documents.tsv:D19:date_as_printed	x	70	195	708	397	769
+c10.e11	10	afd_all_17_documents_5.png	label	·		label:sep	r	70	412	732	427	761
+c10.e12	10	afd_all_17_documents_5.png	record	not shown	R.c10.e12	cell:documents.tsv:D19:whose	b	70	445	710	775	762
+c10.e13	10	afd_all_17_documents_5.png	record	"""Katehon Authors, in English, 6/2/17"" (a list of the Russian site Katehon's authors"	R.c10.e13	cell:documents.tsv:D19:title	b	70	195	794	2728	862
+c10.e14	10	afd_all_17_documents_5.png	record	and article titles)	R.c10.e14	cell:documents.tsv:D19:title	b	70	195	876	722	940
+c10.e15	10	afd_all_17_documents_5.png	label	·		label:sep	r	70	738	901	753	930
+c10.e16	10	afd_all_17_documents_5.png	record	State1, Part 07 pp. 382-460; State1, Part 08 pp. 1-4	R.c10.e16	cell:documents.tsv:D19:places	r	70	771	878	2316	944
+c10.e17	10	afd_all_17_documents_5.png	record	"The words stand only in an article title, ""The Realistic Alternative for Germany"", listed"	R.c10.e17	part:documents.tsv:D19:pertains	r	70	195	965	2744	1031
+c10.e18	10	afd_all_17_documents_5.png	record	under the author Markus Frohnmaier. The page does not say the title means the party.	R.c10.e18	part:documents.tsv:D19:pertains	r	70	195	1049	2793	1114
+c10.e19	10	afd_all_17_documents_5.png	label	Not counted:		label:afd_why	x	70	195	1135	612	1187
+c10.e20	10	afd_all_17_documents_5.png	record	the words stand only in the title of a listed article; the page does not	R.c10.e20	part:documents.tsv:D19:counted	b	70	627	1135	2754	1200
+c10.e21	10	afd_all_17_documents_5.png	record	say the title means the party	R.c10.e21	part:documents.tsv:D19:counted	b	70	195	1218	1094	1283
+c10.e22	10	afd_all_17_documents_5.png	record	SEPTEMBER 2019	R.c10.e22	cell:documents.tsv:D20:date_as_printed	x	70	195	1364	783	1417
+c10.e23	10	afd_all_17_documents_5.png	label	·		label:sep	r	70	798	1386	813	1415
+c10.e24	10	afd_all_17_documents_5.png	record	outside study	R.c10.e24	cell:documents.tsv:D20:whose	b	70	830	1364	1261	1429
+c10.e25	10	afd_all_17_documents_5.png	record	"""Lessons from the Information War: Applying Effective Technological Solutions to"	R.c10.e25	cell:documents.tsv:D20:title	b	70	195	1451	2757	1516
+c10.e26	10	afd_all_17_documents_5.png	record	"the Problems of Online Disinformation and Propaganda"" (J.D. Maddox, George"	R.c10.e26	cell:documents.tsv:D20:title	b	70	195	1527	2649	1599
+c10.e27	10	afd_all_17_documents_5.png	record	Washington University Program on Extremism)	R.c10.e27	cell:documents.tsv:D20:title	b	70	195	1613	1675	1681
+c10.e28	10	afd_all_17_documents_5.png	label	·		label:sep	r	70	1690	1638	1705	1667
+c10.e29	10	afd_all_17_documents_5.png	record	State1, Part 11 pp. 315-328; State1,	R.c10.e29	cell:documents.tsv:D20:places	r	70	1723	1615	2751	1681
+c10.e30	10	afd_all_17_documents_5.png	record	Part 14 pp. 166-179	R.c10.e30	cell:documents.tsv:D20:places	r	70	195	1698	772	1764
+c10.e31	10	afd_all_17_documents_5.png	record	"The party stands only as ""afd"" inside the web address of a cited Atlantic article. The text"	R.c10.e31	part:documents.tsv:D20:pertains	r	70	195	1785	2858	1850
+c10.e32	10	afd_all_17_documents_5.png	record	says nothing of the party.	R.c10.e32	part:documents.tsv:D20:pertains	r	70	195	1868	958	1933
+c10.e33	10	afd_all_17_documents_5.png	label	Not counted:		label:afd_why	x	70	195	1955	612	2007
+c10.e34	10	afd_all_17_documents_5.png	record	the letters stand only inside the web address of a cited article	R.c10.e34	part:documents.tsv:D20:counted	b	70	627	1955	2557	2020
+c10.e35	10	afd_all_17_documents_5.png	record	Wed, 9 Dec 2020	R.c10.e35	cell:documents.tsv:D17:date_as_printed	x	70	195	2101	747	2163
+c10.e36	10	afd_all_17_documents_5.png	label	·		label:sep	r	70	762	2123	777	2152
+c10.e37	10	afd_all_17_documents_5.png	record	State Department staff	R.c10.e37	cell:documents.tsv:D17:whose	b	70	795	2101	1524	2166
+c10.e38	10	afd_all_17_documents_5.png	record	"E-mail thread, subject ""Re: Let's save this entry for when we have something more"	R.c10.e38	cell:documents.tsv:D17:title	b	70	195	2188	2784	2253
+c10.e39	10	afd_all_17_documents_5.png	record	"solid."""	R.c10.e39	cell:documents.tsv:D17:title	b	70	195	2270	385	2322
+c10.e40	10	afd_all_17_documents_5.png	label	·		label:sep	r	70	401	2292	416	2321
+c10.e41	10	afd_all_17_documents_5.png	record	State1, Part 08 pp. 122-124	R.c10.e41	cell:documents.tsv:D17:places	r	70	434	2269	1245	2335
+c10.e42	10	afd_all_17_documents_5.png	record	"A draft entry summarising a Counter Extremism Project report lists ""JA Junge Alternative"	R.c10.e42	part:documents.tsv:D17:pertains	r	70	195	2356	2865	2422
+c10.e43	10	afd_all_17_documents_5.png	record	"für Deutschland (Young Alternative for Germany)"" among groups of a transnational"	R.c10.e43	part:documents.tsv:D17:pertains	r	70	195	2433	2689	2505
+c10.e44	10	afd_all_17_documents_5.png	record	extreme right-wing movement; the thread holds the entry back. The page names the	R.c10.e44	part:documents.tsv:D17:pertains	r	70	195	2522	2753	2587
+c10.e45	10	afd_all_17_documents_5.png	record	youth organisation only, not the party.	R.c10.e45	part:documents.tsv:D17:pertains	r	70	195	2605	1330	2670
+c10.e46	10	afd_all_17_documents_5.png	label	Not counted:		label:afd_why	x	70	195	2691	612	2743
+c10.e47	10	afd_all_17_documents_5.png	record	names only the youth organisation Junge Alternative für Deutschland	R.c10.e47	part:documents.tsv:D17:counted	b	70	627	2691	2814	2756
+c10.e48	10	afd_all_17_documents_5.png	foot	Source: State Department records released on Senator Rand Paul's Senate page: each		cell:card.tsv:6:foot	r	70	135	2841	2752	2907
+c10.e49	10	afd_all_17_documents_5.png	foot	row names its places in the released set (file part and pages). The rows are the record's		cell:card.tsv:6:foot	r	70	135	2923	2767	2991
+c10.e50	10	afd_all_17_documents_5.png	foot	words, cut only at a sentence end.		cell:card.tsv:6:foot	r	70	135	3010	1169	3075

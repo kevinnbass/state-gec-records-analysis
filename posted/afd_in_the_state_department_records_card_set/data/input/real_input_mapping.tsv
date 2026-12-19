@@ -1,0 +1,11 @@
+table	their_file	ours	theirs
+documents.tsv	DOCUMENTS.tsv	year	year_for_count
+documents.tsv	DOCUMENTS.tsv	platform	sent_to_or_asked_of_a_platform
+documents.tsv	DOCUMENTS.tsv	pertains	what_the_mentions_pertain_to
+documents.tsv	DOCUMENTS.tsv	_drop_when	whose=not the party
+passages.tsv	PASSAGES_final.tsv	date_as_printed	doc_date
+passages.tsv	PASSAGES_final.tsv	pdf_page	page
+passages.tsv	PASSAGES_final.tsv	whose_words	speaker
+passages.tsv	PASSAGES_final.tsv	role	afd_role
+passages.tsv	PASSAGES_final.tsv	is_copy_of	same_as
+documents.tsv	DOCUMENTS.tsv	counted	names_the_party_in_its_own_text

@@ -1,0 +1,52 @@
+block	order	cut	x0	y0	x1	y1	key_x0	key_x1	gap_after	scale
+B1	1	D02_interagency_summary_p236.png	56	15	486	62			small	
+B1	2	D02_interagency_summary_p236.png	120	65	1151	112	196	1151	small	
+B1	3	D02_interagency_summary_p236.png	1152	65	2136	112	1152	2136	small	
+B1	4	D02_interagency_summary_p236.png	196	114	934	160	196	934	small	
+B1	5	D02_interagency_summary_p236.png	935	114	1673	160	935	1673	small	
+B1	6	D02_interagency_summary_p236.png	270	162	692	209			small	
+B2	1	D04_gec_rus_email_p60.png	64	86	760	131			small	
+B2	2	D04_gec_rus_email_p60.png	64	540	1306	610			small	
+B2	3	D04_gec_rus_email_p60.png	1307	540	1925	610	1452	1925	small	
+B2	4	D04_gec_rus_email_p60.png	64	611	1099	666	64	1099	small	
+B2	5	D04_gec_rus_email_p60.png	1100	611	2015	666	1100	2015	small	
+B2	6	D04_gec_rus_email_p60.png	63	667	1055	725	63	1055	small	
+B2	7	D04_gec_rus_email_p60.png	1056	667	1907	725	1056	1907	small	
+B2	8	D04_gec_rus_email_p60.png	64	726	1483	784	64	1475	small	
+B3	2	D03_baerbock_sentence_p205_b.png	899	86	2027	136	906	2027	small	1.9444444
+B3	3	D03_baerbock_sentence_p205_b.png	64	150	1121	203	64	1121	small	1.9444444
+B3	4	D03_baerbock_sentence_p205_b.png	1122	150	2025	203	1122	2025	small	1.9444444
+B3	5	D03_baerbock_sentence_p205_b.png	64	212	245	270	64	240	large	1.9444444
+B3	6	D03_footnote17_p205_b.png	64	0	997	37	64	997	small	
+B3	7	D03_footnote17_p205_b.png	998	0	1992	37	998	1992	small	
+B3	8	D03_footnote17_p205_b.png	64	37	763	76	64	763	small	
+B4	1	D05_contractor_draft_p65.png	40	57	1510	109			small	
+B4	2	D05_contractor_draft_p65.png	40	109	1510	160			small	
+B4	3	D05_contractor_draft_p65.png	40	160	1510	211			small	
+B4	4	D05_contractor_draft_p65.png	40	211	1510	263	1140	1428	small	
+B4	5	D05_contractor_draft_p65.png	40	263	1510	313	42	1503	small	
+B4	6	D05_contractor_draft_p65.png	40	313	1510	366	42	1053	small	
+B5	1	D03_ganserer_case_head_p189.png	75	26	1048	88			small	1.8
+B5	2	D03_ganserer_case_head_p189.png	75	88	1224	150	75	1224	large	1.8
+B5	3	D03_ganserer_perpetrator_p189.png	75	34	524	89			small	
+B5	4	D03_ganserer_perpetrator_p189.png	75	89	1485	150	75	1485	small	
+B7	2	D01_outside_report_opening_p71.png	139	734	1923	800	214	1923	small	
+B7	3	D01_outside_report_opening_p71.png	139	810	1750	884	213	1750	large	
+B7	4	D01_outside_report_effect_p90.png	64	1300	1091	1375	64	1091	small	
+B7	5	D01_outside_report_effect_p90.png	1092	1300	2024	1375	1092	2024	small	
+B7	6	D01_outside_report_effect_p90.png	63	1375	1086	1453	63	1086	small	
+B7	7	D01_outside_report_effect_p90.png	1087	1375	2017	1453	1087	2017	small	
+B7	8	D01_outside_report_effect_p90.png	64	1453	477	1530	64	477	small	
+B10	1	D06_resolve_finding_p349.png	942	160	2150	228	948	2150	small	
+B10	2	D06_resolve_finding_p349.png	38	228	1090	295	38	1090	small	
+B10	3	D06_resolve_finding_p349.png	1091	228	2150	295	1091	2150	small	
+B10	4	D06_resolve_finding_p349.png	38	295	1182	360	38	1182	large	
+B10	5	D06_resolve_finding_p349.png	40	712	1231	778	40	1231	small	
+B10	6	D06_resolve_finding_p349.png	1232	712	2152	778	1232	2152	small	
+B10	7	D06_resolve_finding_p349.png	40	778	1218	846	40	1218	small	
+B10	8	D06_resolve_finding_p349.png	1219	778	2154	846	1219	2154	small	
+B10	9	D06_resolve_finding_p349.png	38	846	358	910	38	358	small	
+B0	1	D02_interagency_summary_head_p235_b.png	318	333	1415	389			large	
+B0	2	D02_interagency_summary_head_p235_b.png	274	673	1244	730	282	1244	small	
+B0	3	D02_interagency_summary_head_p235_b.png	1245	673	2268	730	1245	2268	small	
+B0	4	D02_interagency_summary_head_p235_b.png	73	731	763	788	81	763	small	
