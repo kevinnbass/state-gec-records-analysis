@@ -8,7 +8,7 @@ the repository and its line changes when its picture is posted.
 | `posted/gec_usaid_platforms_card/` | 1 | posted on 2026-12-11 at 6:04 PM US Central (2026-12-12T00:04:42Z): https://x.com/kevinnbass/status/2131540711409373335 . The picture saved from the post (2026-12-12T00:19:00Z) is byte for byte the folder's: sha256 `ae6573df24b955b6a75f2c9464ecef3f41a540676d71360db8a83c270b245180` |
 | `posted/usaid_and_platforms_roster_card/` | 1 | not posted when this line was written (2026-12-11, US Central) |
 | `posted/gec_technology_engagement_two_slides_card/` | 2 | not posted when this line was written (2026-12-11, US Central) |
-| `posted/twitter_and_state_on_ethiopia_thread_card/` | 1 | not posted when this line was written (2026-12-11, US Central) |
+| `posted/twitter_and_state_on_ethiopia_thread_card/` | 1 | posted on 2026-12-18 at 10:30 PM US Central (2026-12-19T04:30:29Z): https://x.com/kevinnbass/status/2134144313625809351 . The file handed over for posting is byte for byte the folder's (sha256 `b7b309a52b5473d8`, first 16 characters); the picture was not saved back from the post |
 | `posted/twitter_and_gec_technology_engagement_team_2021_thread_card/` | 1 | not posted when this line was written (2026-12-11, US Central) |
 | `posted/twitter_and_state_on_ethiopia_what_came_after_card/` | 1 | not posted when this line was written (2026-12-12, US Central) |
 | `posted/gec_twitter_meeting_readout_dec_2021_card/` | 1 | not posted when this line was written (2026-12-12, US Central) |
