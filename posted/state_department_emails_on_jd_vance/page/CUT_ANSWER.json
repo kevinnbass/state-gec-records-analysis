@@ -1,0 +1,42 @@
+{
+ "sha256": "ba4c5421ba9768698821ac3df5c5cb43a2adec528ac56f4fe049be0a06ab37b2",
+ "document": "State Department records released by the Senate Homeland Security committee, part 4, page 204 of the PDF",
+ "box": [
+  145,
+  324,
+  558,
+  353
+ ],
+ "page": 204,
+ "words": "A ghost writer, clearly. The man is a moron.",
+ "marked_words": "The man is a moron.",
+ "marks": [
+  [
+   217,
+   2,
+   410,
+   27
+  ]
+ ],
+ "address": "https://www.paul.senate.gov/wp-content/uploads/2026/12/State1_Part_04_pp_01381-01840.pdf",
+ "page_sha256": "4d1c8098d078baf5e828936e9ae70175577e74fe80f6b1fbfe798a96261dbe80",
+ "how": "The page is a picture inside the PDF, 1275 by 1650 dots. This is a part of that picture, dot by dot, nothing set anew. The boxes over the names are in the release.",
+ "rows": [
+  [
+   0,
+   0,
+   216,
+   29
+  ],
+  [
+   216,
+   0,
+   413,
+   29
+  ]
+ ],
+ "row_words": [
+  "A ghost writer, clearly.",
+  "The man is a moron."
+ ]
+}

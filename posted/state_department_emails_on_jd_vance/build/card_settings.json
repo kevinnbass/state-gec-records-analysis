@@ -1,0 +1,58 @@
+{
+ "card": {
+  "title": [
+   "State Department emails on JD Vance,",
+   "now the Vice President"
+  ],
+  "foot": [
+   "February 12, 2024, an hour apart. Vance was a senator then.",
+   "The names are blanked in the release."
+  ],
+  "foot_size": 78
+ },
+ "picture": {
+  "kind": "papers",
+  "table": "quotations",
+  "tables": [
+   "quotations"
+  ],
+  "words": "words",
+  "high": 3560,
+  "blocks": [
+   {
+    "bare": true,
+    "scale": 1,
+    "scales": {
+     "CUT_ASKED": 3.4,
+     "CUT_QUESTION": 5.8
+    },
+    "cuts": [
+     "CUT_ASKED",
+     "CUT_QUESTION"
+    ]
+   },
+   {
+    "bare": true,
+    "scale": 1,
+    "scales": {
+     "CUT_SENT": 3.4,
+     "CUT_ANSWER": 12
+    },
+    "cuts": [
+     "CUT_SENT",
+     "CUT_ANSWER"
+    ]
+   },
+   {
+    "bare": true,
+    "scale": 1,
+    "scales": {
+     "CUT_STAMP": 0.46
+    },
+    "cuts": [
+     "CUT_STAMP"
+    ]
+   }
+  ]
+ }
+}

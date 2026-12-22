@@ -1,0 +1,17 @@
+{
+ "sha256": "763e0f2f10ae7555b963568545f48006e9ad2df6ec6f179d357183bf6cad63c6",
+ "document": "State Department records released by the Senate Homeland Security committee, part 4, page 204 of the PDF",
+ "box": [
+  141,
+  146,
+  704,
+  237
+ ],
+ "page": 204,
+ "words": "From: Sent: Mon, 12 Feb 2024 21:00:05 +0000 To:",
+ "marked_words": "",
+ "marks": [],
+ "address": "https://www.paul.senate.gov/wp-content/uploads/2026/12/State1_Part_04_pp_01381-01840.pdf",
+ "page_sha256": "4d1c8098d078baf5e828936e9ae70175577e74fe80f6b1fbfe798a96261dbe80",
+ "how": "The page is a picture inside the PDF, 1275 by 1650 dots. This is a part of that picture, dot by dot, nothing set anew. The boxes over the names are in the release."
+}

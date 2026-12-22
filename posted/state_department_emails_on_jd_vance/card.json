@@ -1,0 +1,236 @@
+{
+ "card": {
+  "blocks": [
+   {
+    "bare": true,
+    "big": "",
+    "cuts": [
+     {
+      "cut": "CUT_ASKED",
+      "ground": null,
+      "marks": [],
+      "pieces": [],
+      "says": "From @state.gov> Sent: Monday, February 12, 2024 3:02 PM To: @state.gov>",
+      "source": ""
+     },
+     {
+      "cut": "CUT_QUESTION",
+      "ground": null,
+      "marks": [],
+      "pieces": [
+       [
+        0,
+        0,
+        451,
+        29
+       ],
+       [
+        450,
+        0,
+        724,
+        29
+       ]
+      ],
+      "says": "How did JD Vance write a best selling book with this kind of written product?",
+      "source": ""
+     }
+    ],
+    "label": "",
+    "own": {
+     "CUT_ASKED": 3.4,
+     "CUT_QUESTION": 5.8
+    },
+    "scale": 1,
+    "size": 84,
+    "then": []
+   },
+   {
+    "bare": true,
+    "big": "",
+    "cuts": [
+     {
+      "cut": "CUT_SENT",
+      "ground": null,
+      "marks": [],
+      "pieces": [],
+      "says": "From: Sent: Mon, 12 Feb 2024 21:00:05 +0000 To:",
+      "source": ""
+     },
+     {
+      "cut": "CUT_ANSWER",
+      "ground": null,
+      "marks": [
+       [
+        217,
+        2,
+        410,
+        27
+       ]
+      ],
+      "pieces": [
+       [
+        0,
+        0,
+        216,
+        29
+       ],
+       [
+        216,
+        0,
+        413,
+        29
+       ]
+      ],
+      "says": "A ghost writer, clearly. The man is a moron.",
+      "source": ""
+     }
+    ],
+    "label": "",
+    "own": {
+     "CUT_ANSWER": 12,
+     "CUT_SENT": 3.4
+    },
+    "scale": 1,
+    "size": 84,
+    "then": []
+   },
+   {
+    "bare": true,
+    "big": "",
+    "cuts": [
+     {
+      "cut": "CUT_STAMP",
+      "ground": null,
+      "marks": [],
+      "pieces": [],
+      "says": "U.S. DEPARTMENT OF STATE - PRODUCED TO HSGAC NOT FOR PUBLIC RELEASE Released by Chairman Rand Paul",
+      "source": ""
+     }
+    ],
+    "label": "",
+    "own": {
+     "CUT_STAMP": 0.46
+    },
+    "scale": 1,
+    "size": 84,
+    "then": []
+   }
+  ],
+  "foot": [
+   "February 12, 2024, an hour apart. Vance was a senator then.",
+   "The names are blanked in the release."
+  ],
+  "foot_size": 78,
+  "high": 3560,
+  "kind": "papers",
+  "title": [
+   "State Department emails on JD Vance,",
+   "now the Vice President"
+  ],
+  "under": ""
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2612,
+    257
+   ],
+   "text": "State Department emails on JD Vance,"
+  },
+  {
+   "box": [
+    130,
+    291,
+    1619,
+    396
+   ],
+   "text": "now the Vice President"
+  },
+  {
+   "box": [
+    130,
+    3387,
+    1408,
+    3445
+   ],
+   "text": "The names are blanked in the release."
+  },
+  {
+   "box": [
+    130,
+    3288,
+    2152,
+    3361
+   ],
+   "text": "February 12, 2024, an hour apart. Vance was a senator then."
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    526,
+    2051,
+    859
+   ],
+   "name": "CUT_ASKED"
+  },
+  {
+   "box": [
+    130,
+    882,
+    2813,
+    1089
+   ],
+   "name": "CUT_QUESTION"
+  },
+  {
+   "box": [
+    130,
+    1112,
+    1786,
+    1319
+   ],
+   "name": "CUT_QUESTION"
+  },
+  {
+   "box": [
+    130,
+    1513,
+    2051,
+    1829
+   ],
+   "name": "CUT_SENT"
+  },
+  {
+   "box": [
+    130,
+    1852,
+    2789,
+    2239
+   ],
+   "name": "CUT_ANSWER"
+  },
+  {
+   "box": [
+    130,
+    2262,
+    2561,
+    2649
+   ],
+   "name": "CUT_ANSWER"
+  },
+  {
+   "box": [
+    130,
+    2843,
+    1587,
+    3102
+   ],
+   "name": "CUT_STAMP"
+  }
+ ],
+ "size": 1
+}

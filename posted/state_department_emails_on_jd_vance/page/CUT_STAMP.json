@@ -1,0 +1,18 @@
+{
+ "sha256": "e94c992f2d0b4db3ca52c4f4281f80ab458af12cc72e9f8c6e2f82008ba3d2bf",
+ "document": "State Department records released by the Senate Homeland Security committee, part 4, head of page 204 of the PDF",
+ "box": [
+  2096,
+  167,
+  5248,
+  627
+ ],
+ "pad": 44,
+ "page": 204,
+ "words": "U.S. DEPARTMENT OF STATE - PRODUCED TO HSGAC NOT FOR PUBLIC RELEASE Released by Chairman Rand Paul",
+ "marked_words": "",
+ "marks": [],
+ "address": "https://www.paul.senate.gov/wp-content/uploads/2026/12/State1_Part_04_pp_01381-01840.pdf",
+ "page_sha256": "4d1c8098d078baf5e828936e9ae70175577e74fe80f6b1fbfe798a96261dbe80",
+ "how": "Whole words of page 204, rendered from the PDF at 864 dots an inch, with blank paper above and below, nothing set anew."
+}

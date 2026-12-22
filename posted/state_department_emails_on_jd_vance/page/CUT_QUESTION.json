@@ -1,0 +1,35 @@
+{
+ "sha256": "c9fc5e806843b300179a938a59a3e7d03bd410dcd99bf2b809029a50b4c5ac9d",
+ "document": "State Department records released by the Senate Homeland Security committee, part 4, page 204 of the PDF",
+ "box": [
+  145,
+  655,
+  869,
+  684
+ ],
+ "page": 204,
+ "words": "How did JD Vance write a best selling book with this kind of written product?",
+ "marked_words": "",
+ "marks": [],
+ "address": "https://www.paul.senate.gov/wp-content/uploads/2026/12/State1_Part_04_pp_01381-01840.pdf",
+ "page_sha256": "4d1c8098d078baf5e828936e9ae70175577e74fe80f6b1fbfe798a96261dbe80",
+ "how": "The page is a picture inside the PDF, 1275 by 1650 dots. This is a part of that picture, dot by dot, nothing set anew. The boxes over the names are in the release.",
+ "rows": [
+  [
+   0,
+   0,
+   451,
+   29
+  ],
+  [
+   450,
+   0,
+   724,
+   29
+  ]
+ ],
+ "row_words": [
+  "How did JD Vance write a best selling book with",
+  "this kind of written product?"
+ ]
+}
