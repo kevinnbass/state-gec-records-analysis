@@ -1,6 +1,7 @@
 file	what	bytes	sha256
 CHECKS.md	what check_card.py checks	2369	6209b4054015d8b7b607029b190a8f54a5a0fba4fb14214280313e7303a4b18c
 LIMITS.md	what the pages do not show; limits of the cards	6854	8bee19dd501de92c627eb7f0a1c842f0e49b7cffcb3b06be8e2bd492d28cb6e8
+README.md	the folder's page: the finding, the card, its limits, its sources and the check	3859	0e6501cc0b07ce15ecb92f4b5b3153ca108fa8d3215109f9d3958614c9e54467
 REPRODUCE.md	how to rebuild the pictures from the released files	6202	98c1cd52c504b1f0e7ccdff8442256a9250ecdab49a67a0c8025c1ae2361854f
 afd_all_17_documents_1.png	a picture of the set	704502	095af9b249801b1b39a5aba040e3f626dfe84411b0e161a776e9b04221f41b1b
 afd_all_17_documents_2.png	a picture of the set	747910	88690512b07c36aaf22fedf543e22d44977356521bc7283f1cc08aced37ddc8b

@@ -1,4 +1,5 @@
 path	sha256	what it is
+README.md	bd9737174528ccbf2919eb7734402c7b95bbf76c61f28eb938071659373e4424	the folder's page: the finding, the card, its limits, its sources and the check
 REPRODUCE.md	7ea514936cbd28fc27304aefd9928cc223962f8003876ba2bb70223d019c4b18	how to make the picture again, fetch the pages and check every element; what the pages do not say
 RUN.txt	6991f681e93971dbf249302c1ffd535475a4e0f08e6df3a274f6e2dbbf242d37	the trial of REPRODUCE.md on a copy of this pack alone
 build/EXPECTED.sha256	56a4d871e1e938fca56647811281360cdce99a7a4b18e8fba57000c646be65a4	the files the command must write, with their sha256
