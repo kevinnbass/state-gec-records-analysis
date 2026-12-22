@@ -1,0 +1,17 @@
+{
+ "sha256": "7f82135718e23cad213e98d2455b6623acea2796d339a7c4ef162dd16c915f0b",
+ "document": "State Department records released by Senator Rand Paul, State3_Part_17_pp_07055-07494.pdf, page 206 of the PDF",
+ "box": [
+  700,
+  790,
+  820,
+  810
+ ],
+ "page": 206,
+ "words": "$749,233.00 USD",
+ "marked_words": "",
+ "marks": [],
+ "address": "https://www.paul.senate.gov/wp-content/uploads/2026/12/State3_Part_17_pp_07055-07494.pdf",
+ "page_sha256": "0c2701ae53840c9a67821943b8185a183e85ce2c06959d6f086c3e4e3085faf5",
+ "how": "The page is a picture inside the PDF, 1190 by 1588 dots. This is a part of that picture, dot by dot, nothing set anew."
+}

@@ -1,0 +1,288 @@
+{
+ "card": {
+  "blocks": [
+   {
+    "bare": true,
+    "big": "",
+    "cuts": [
+     {
+      "cut": "CUT_HEAD",
+      "ground": null,
+      "marks": [],
+      "pieces": [],
+      "says": "Meta bans a major anti-vax group led by Robert Kennedy Jr.",
+      "source": ""
+     },
+     {
+      "cut": "CUT_COMMEND",
+      "ground": null,
+      "marks": [
+       [
+        263,
+        1,
+        385,
+        24
+       ]
+      ],
+      "pieces": [],
+      "says": "While this multi-platform step is commendable,",
+      "source": ""
+     }
+    ],
+    "label": "",
+    "own": {
+     "CUT_COMMEND": 4.6,
+     "CUT_HEAD": 3.7
+    },
+    "scale": 1,
+    "size": 84,
+    "then": []
+   },
+   {
+    "bare": true,
+    "big": "",
+    "cuts": [
+     {
+      "cut": "CUT_BOLD",
+      "ground": null,
+      "marks": [
+       [
+        276,
+        27,
+        569,
+        49
+       ],
+       [
+        569,
+        27,
+        709,
+        49
+       ]
+      ],
+      "pieces": [
+       [
+        419,
+        0,
+        680,
+        22
+       ],
+       [
+        679,
+        0,
+        924,
+        22
+       ],
+       [
+        1,
+        27,
+        276,
+        49
+       ],
+       [
+        275,
+        27,
+        569,
+        49
+       ],
+       [
+        568,
+        27,
+        715,
+        49
+       ]
+      ],
+      "says": "Moves to ban or restrict actors with a clear impact on public health and safety should thus be quicker, bolder, and more effective across the world.",
+      "source": ""
+     }
+    ],
+    "label": "",
+    "own": {},
+    "scale": 8.4,
+    "size": 84,
+    "then": []
+   },
+   {
+    "bare": false,
+    "big": "",
+    "cuts": [
+     {
+      "cut": "CUT_NAME",
+      "ground": null,
+      "marks": [],
+      "pieces": [],
+      "says": "1. Recipient Name GLOBSEC",
+      "source": ""
+     },
+     {
+      "cut": "CUT_SUM",
+      "ground": null,
+      "marks": [],
+      "pieces": [],
+      "says": "$749,233.00 USD",
+      "source": ""
+     }
+    ],
+    "label": "Its award from the State Department",
+    "own": {
+     "CUT_NAME": 5.2,
+     "CUT_SUM": 7
+    },
+    "scale": 1,
+    "size": 92,
+    "then": []
+   }
+  ],
+  "foot": [
+   "The newsletter went to the State Department and was passed on there",
+   "the same day. No page says that the award paid for the newsletter."
+  ],
+  "foot_size": 78,
+  "high": 3600,
+  "kind": "papers",
+  "title": [
+   "The State Department was funding",
+   "this think tank in Slovakia"
+  ],
+  "under": "From its newsletter, August 24, 2022"
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2395,
+    258
+   ],
+   "text": "The State Department was funding"
+  },
+  {
+   "box": [
+    130,
+    292,
+    1769,
+    397
+   ],
+   "text": "this think tank in Slovakia"
+  },
+  {
+   "box": [
+    130,
+    445,
+    1780,
+    544
+   ],
+   "text": "From its newsletter, August 24, 2022"
+  },
+  {
+   "box": [
+    130,
+    3412,
+    2366,
+    3485
+   ],
+   "text": "the same day. No page says that the award paid for the newsletter."
+  },
+  {
+   "box": [
+    130,
+    3313,
+    2519,
+    3386
+   ],
+   "text": "The newsletter went to the State Department and was passed on there"
+  },
+  {
+   "box": [
+    130,
+    2608,
+    1685,
+    2696
+   ],
+   "text": "Its award from the State Department"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    660,
+    2819,
+    785
+   ],
+   "name": "CUT_HEAD"
+  },
+  {
+   "box": [
+    130,
+    808,
+    1936,
+    930
+   ],
+   "name": "CUT_COMMEND"
+  },
+  {
+   "box": [
+    130,
+    1163,
+    2389,
+    1387
+   ],
+   "name": "CUT_BOLD"
+  },
+  {
+   "box": [
+    130,
+    1410,
+    2255,
+    1634
+   ],
+   "name": "CUT_BOLD"
+  },
+  {
+   "box": [
+    130,
+    1657,
+    2507,
+    1881
+   ],
+   "name": "CUT_BOLD"
+  },
+  {
+   "box": [
+    130,
+    1904,
+    2667,
+    2128
+   ],
+   "name": "CUT_BOLD"
+  },
+  {
+   "box": [
+    130,
+    2151,
+    1432,
+    2375
+   ],
+   "name": "CUT_BOLD"
+  },
+  {
+   "box": [
+    130,
+    2734,
+    990,
+    2939
+   ],
+   "name": "CUT_NAME"
+  },
+  {
+   "box": [
+    130,
+    2962,
+    977,
+    3109
+   ],
+   "name": "CUT_SUM"
+  }
+ ],
+ "size": 1
+}

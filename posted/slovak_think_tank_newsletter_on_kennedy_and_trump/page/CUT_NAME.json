@@ -1,0 +1,17 @@
+{
+ "sha256": "ee6e322b4f4688664019ca8b653758a389b864e2f24ddebcc07a322ceb898c1f",
+ "document": "State Department records released by Senator Rand Paul, State3_Part_17_pp_07055-07494.pdf, page 206 of the PDF",
+ "box": [
+  136,
+  267,
+  300,
+  305
+ ],
+ "page": 206,
+ "words": "1. Recipient Name GLOBSEC",
+ "marked_words": "",
+ "marks": [],
+ "address": "https://www.paul.senate.gov/wp-content/uploads/2026/12/State3_Part_17_pp_07055-07494.pdf",
+ "page_sha256": "0c2701ae53840c9a67821943b8185a183e85ce2c06959d6f086c3e4e3085faf5",
+ "how": "The page is a picture inside the PDF, 1190 by 1588 dots. This is a part of that picture, dot by dot, nothing set anew."
+}

@@ -1,0 +1,57 @@
+{
+ "card": {
+  "title": [
+   "The State Department was funding",
+   "this think tank in Slovakia"
+  ],
+  "under": "From its newsletter, August 24, 2022",
+  "foot": [
+   "The newsletter went to the State Department and was passed on there",
+   "the same day. No page says that the award paid for the newsletter."
+  ],
+  "foot_size": 78
+ },
+ "picture": {
+  "kind": "papers",
+  "table": "quotations",
+  "tables": [
+   "quotations"
+  ],
+  "words": "words",
+  "high": 3600,
+  "blocks": [
+   {
+    "bare": true,
+    "scale": 1,
+    "scales": {
+     "CUT_HEAD": 3.7,
+     "CUT_COMMEND": 4.6
+    },
+    "cuts": [
+     "CUT_HEAD",
+     "CUT_COMMEND"
+    ]
+   },
+   {
+    "bare": true,
+    "scale": 8.4,
+    "cuts": [
+     "CUT_BOLD"
+    ]
+   },
+   {
+    "label": "Its award from the State Department",
+    "size": 92,
+    "scale": 1,
+    "scales": {
+     "CUT_NAME": 5.2,
+     "CUT_SUM": 7
+    },
+    "cuts": [
+     "CUT_NAME",
+     "CUT_SUM"
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,69 @@
+{
+ "sha256": "98763bb38ada0651ff1a7592aabf8b2c94309eb4df243a56f311af99b9068df2",
+ "document": "State Department records released by Senator Rand Paul, State1_Part_14_pp_05981-06440.pdf, page 57 of the PDF",
+ "box": [
+  175,
+  342,
+  1099,
+  391
+ ],
+ "page": 57,
+ "words": "Moves to ban or restrict actors with a clear impact on public health and safety should thus be quicker, bolder, and more effective across the world.",
+ "marked_words": "quicker, bolder, and more effective across the world",
+ "marks": [
+  [
+   276,
+   27,
+   569,
+   49
+  ],
+  [
+   569,
+   27,
+   709,
+   49
+  ]
+ ],
+ "address": "https://www.paul.senate.gov/wp-content/uploads/2026/12/State1_Part_14_pp_05981-06440.pdf",
+ "page_sha256": "1f678ced5897b2bcb164a898cc137c2046e0372787b752cfddbdf9b3a4a5cb76",
+ "how": "The page is a picture inside the PDF, 1275 by 1650 dots. This is a part of that picture, dot by dot, nothing set anew.",
+ "rows": [
+  [
+   419,
+   0,
+   680,
+   22
+  ],
+  [
+   679,
+   0,
+   924,
+   22
+  ],
+  [
+   1,
+   27,
+   276,
+   49
+  ],
+  [
+   275,
+   27,
+   569,
+   49
+  ],
+  [
+   568,
+   27,
+   715,
+   49
+  ]
+ ],
+ "row_words": [
+  "Moves to ban or restrict actors",
+  "with a clear impact on public",
+  "health and safety should thus be",
+  "quicker, bolder, and more effective",
+  "across the world."
+ ]
+}

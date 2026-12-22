@@ -1,0 +1,17 @@
+{
+ "sha256": "ae85800a85b3966251c39aee34485ad019753561300902a87b724c47b0f1e150",
+ "document": "State Department records released by Senator Rand Paul, State1_Part_14_pp_05981-06440.pdf, page 56 of the PDF",
+ "box": [
+  275,
+  1234,
+  1000,
+  1266
+ ],
+ "page": 56,
+ "words": "Meta bans a major anti-vax group led by Robert Kennedy Jr.",
+ "marked_words": "",
+ "marks": [],
+ "address": "https://www.paul.senate.gov/wp-content/uploads/2026/12/State1_Part_14_pp_05981-06440.pdf",
+ "page_sha256": "1f678ced5897b2bcb164a898cc137c2046e0372787b752cfddbdf9b3a4a5cb76",
+ "how": "The page is a picture inside the PDF, 1275 by 1650 dots. This is a part of that picture, dot by dot, nothing set anew."
+}

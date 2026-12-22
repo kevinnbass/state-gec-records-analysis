@@ -1,0 +1,24 @@
+{
+ "sha256": "dca5600881d822b0c0a08e06a747ff3061a9bca914d98360aa3127e00d3e3188",
+ "document": "State Department records released by Senator Rand Paul, State1_Part_14_pp_05981-06440.pdf, page 57 of the PDF",
+ "box": [
+  507,
+  233,
+  898,
+  258
+ ],
+ "page": 57,
+ "words": "While this multi-platform step is commendable,",
+ "marked_words": "commendable",
+ "marks": [
+  [
+   263,
+   1,
+   385,
+   24
+  ]
+ ],
+ "address": "https://www.paul.senate.gov/wp-content/uploads/2026/12/State1_Part_14_pp_05981-06440.pdf",
+ "page_sha256": "1f678ced5897b2bcb164a898cc137c2046e0372787b752cfddbdf9b3a4a5cb76",
+ "how": "The page is a picture inside the PDF, 1275 by 1650 dots. This is a part of that picture, dot by dot, nothing set anew."
+}
