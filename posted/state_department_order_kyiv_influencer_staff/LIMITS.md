@@ -1,0 +1,20 @@
+# What this page does not show
+
+- **What was paid out.** $3,080,160.99 is what the order stands at. The site shows "$0.00" as paid out, but that is an empty field and no zero: in all three lines of the accounts the place for payments has nothing in it. For all eight orders under the same contract, $7,701,897.31 together, the site has $13,489.66 as paid out. So nobody can say from it that the money was paid, or that it was not.
+- **That money came back at the end.** The $540 of February 2026 is the difference between two records of 2023. It is explained on the page.
+- **What an influencer got.** The records stop at the two subcontracts.
+- **Who the influencers were, how many were found, what they published, and whether they told their followers.** No record was found that says it. "25 to 40" is what was ordered.
+- **That the embassy wrote their content.** The job says "THEIR OWN SOCIAL MEDIA CONTENT".
+- **That the State Department wrote the words of the job.** They stand in the subcontracts as the contractor reported them. The order's own text is not public. The job says "the Embassy" and does not name it. The title of the order says Kyiv.
+- **50 to 80 influencers.** The words with "25 to 40" stand in two subcontracts. They are the same words, so this page counts one job.
+- **Where the influencers were.** The site gives Washington as the place of the order's work and London and Yorktown for the subcontracts.
+- **That people in the United States were the audience.** No record says so.
+- **That the influencers of the Kyiv order signed anything about keeping quiet.** No record says so. The report of Declassified UK is about Zinc's work for the British government, and it rests on former staff, leaked papers and a contract.
+- **What became of the rest of the money.** The two subcontracts are $1,229,167.36 of the first year. The site has none for the second year, and nothing on what CP Marine did itself.
+- **That anything was wrong with the way the order was given.** An order without competition to a company of an Alaska Native corporation is what the law allows.
+- **Why it was stopped.** The record gives no reason. On January 20, 2025, the President had ordered a "90-day pause in United States foreign development assistance" ([Executive Order 14169](https://www.govinfo.gov/content/pkg/FR-2025-01-30/pdf/2025-02091.pdf)), and almost all of this order was foreign aid. The record does not say that this was the reason. [Another order](https://www.usaspending.gov/award/CONT_AWD_19AQMM21F1795_1900_SAQMMA16D0102_1900) with a subcontract for Zinc, signed on May 27, 2021, got its "STOP WORK ORDER" on the same day, February 10, 2025.
+- **One president.** The order of 2018 was signed under President Trump, the Kyiv order under President Biden, and it was stopped under President Trump. Smaller orders for influencers go on: the embassy in San Salvador signed one on September 12, 2025, for $30,454.50 ("PD: SOCIAL MEDIA CAMPAIGN WITH DIGITAL INFLUENCERS"), and the one in Islamabad on September 30, 2026, for $44,990.07 ("INFLUENCER CONTRACT").
+- **That Zinc is out of American orders.** It has two new subcontracts, of October 15, 2026 ($2,666,529.45), and November 27, 2026 ($3,845,838.20, "MEDIA ADVERTISING"), under [an order](https://www.usaspending.gov/award/CONT_AWD_47QFCA26F0030_4732_47QRCA25DU060_4732) to CACI for the military's Central Command. The site does not say that influencers are a part of it.
+- **The sum of the order of 2018.** The site's record of it is not complete. It has three entries, numbered 0, P00011 and PDOB25, shows more paid out than ordered, and a subcontract four times as large as the order. So this page gives no sum for it.
+- **That the waiver of 2018 holds for this order.** It is a point of another agreement. Whether the Kyiv order had a rule on naming the State Department is not known.
+- **That embassies should not answer Russian disinformation.** Russia had begun its full invasion of Ukraine 17 months before the order was signed.

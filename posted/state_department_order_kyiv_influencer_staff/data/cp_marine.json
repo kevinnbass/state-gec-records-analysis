@@ -1,0 +1,62 @@
+{
+ "name": "CP MARINE, LLC",
+ "alternate_names": [
+  "CP MARINE LLC"
+ ],
+ "duns": "063340272",
+ "uei": "RFVGJGX8H5A8",
+ "recipient_id": "9b7505aa-dc92-3c98-68a1-ac23ac004be0-C",
+ "recipient_level": "C",
+ "parent_id": "82a9e78f-4fc6-2e67-d1ff-84a2018f1569-P",
+ "parent_name": "GOLDBELT, INCORPORATED",
+ "parent_duns": "096763800",
+ "parent_uei": "P9QQX7RT8E98",
+ "parents": [
+  {
+   "parent_duns": "096763800",
+   "parent_name": "GOLDBELT, INCORPORATED",
+   "parent_id": "82a9e78f-4fc6-2e67-d1ff-84a2018f1569-P",
+   "parent_uei": "P9QQX7RT8E98"
+  },
+  {
+   "parent_duns": "096763800",
+   "parent_name": "GOLDBELT, INCORPORATED",
+   "parent_id": "6d59dc30-f827-897c-6e09-5bf3e2e67b65-P",
+   "parent_uei": "GEERSC9A92C5"
+  }
+ ],
+ "business_types": [
+  "8a_program_participant",
+  "alaskan_native_corporation_owned_firm",
+  "category_business",
+  "corporate_entity_not_tax_exempt",
+  "dot_certified_disadvantaged_business_enterprise",
+  "historically_underutilized_business_firm",
+  "limited_liability_corporation",
+  "minority_owned_business",
+  "native_american_owned_business",
+  "self_certified_small_disadvanted_business",
+  "small_business",
+  "special_designations",
+  "us_owned_business"
+ ],
+ "location": {
+  "address_line1": "76 EGAN DRIVE",
+  "address_line2": "STE 310",
+  "address_line3": null,
+  "foreign_province": null,
+  "city_name": "JUNEAU",
+  "county_name": null,
+  "state_code": "AK",
+  "zip": "99801",
+  "zip4": "1753",
+  "foreign_postal_code": null,
+  "country_name": "UNITED STATES",
+  "country_code": "USA",
+  "congressional_code": "00"
+ },
+ "total_transaction_amount": 77046461.6,
+ "total_transactions": 251,
+ "total_face_value_loan_amount": 0.0,
+ "total_face_value_loan_transactions": 0
+}

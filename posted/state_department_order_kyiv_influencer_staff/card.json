@@ -1,0 +1,368 @@
+{
+ "card": {
+  "blocks": [
+   {
+    "bare": false,
+    "beside": [],
+    "big": "",
+    "cuts": [
+     {
+      "beside": [],
+      "cut": "CUT_WILL",
+      "ground": null,
+      "marks": [],
+      "pieces": [
+       [
+        0,
+        0,
+        1424,
+        136
+       ]
+      ],
+      "says": "INFLUENCERS WILL PRODUCE",
+      "source": ""
+     },
+     {
+      "beside": [],
+      "cut": "CUT_JOB",
+      "ground": null,
+      "marks": [
+       [
+        1430,
+        8,
+        3116,
+        128
+       ],
+       [
+        6,
+        176,
+        1314,
+        296
+       ],
+       [
+        1326,
+        176,
+        2082,
+        296
+       ]
+      ],
+      "pieces": [
+       [
+        1424,
+        0,
+        3124,
+        136
+       ],
+       [
+        0,
+        168,
+        1320,
+        304
+       ],
+       [
+        1320,
+        168,
+        2088,
+        304
+       ]
+      ],
+      "says": "AUTHENTIC, PERSUASIVE CONTENT IN LINE WITH THE EMBASSY MISSION GOALS",
+      "source": ""
+     },
+     {
+      "beside": [
+       1
+      ],
+      "cut": "CUT_AGAINST",
+      "ground": null,
+      "marks": [],
+      "pieces": [
+       [
+        2088,
+        0,
+        2988,
+        136
+       ],
+       [
+        0,
+        168,
+        2880,
+        304
+       ],
+       [
+        0,
+        336,
+        634,
+        472
+       ]
+      ],
+      "says": "AND COMBATTING DISINFORMATION BY REBUTTING RUSSIAN DISINFORMATION NARRATIVES.",
+      "source": ""
+     }
+    ],
+    "label": "The job, in the subcontract",
+    "own": {
+     "CUT_AGAINST": 0.68,
+     "CUT_JOB": 1.54,
+     "CUT_WILL": 0.68
+    },
+    "scale": 1,
+    "size": 92,
+    "then": []
+   }
+  ],
+  "foot": [
+   "An order, not a payment. The job was to answer Russian disinformation. Stopped",
+   "in February 2025. No record says how many were found, or what they got."
+  ],
+  "foot_size": 72,
+  "high": 3600,
+  "kind": "papers",
+  "route": {
+   "end": "25 to 40 influencers",
+   "stops": [
+    {
+     "place": "Washington",
+     "sum": "$3.1 million",
+     "who": "State Department"
+    },
+    {
+     "place": "Juneau, Alaska",
+     "sum": "",
+     "who": "CP Marine"
+    },
+    {
+     "place": "London",
+     "sum": "$1,067,359",
+     "who": "Zinc Network"
+    }
+   ]
+  },
+  "title": [
+   "The State Department’s order:",
+   "“Kyiv Public Affairs - Influencer Staff”"
+  ],
+  "under": ""
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2082,
+    257
+   ],
+   "text": "The State Department’s order:"
+  },
+  {
+   "box": [
+    130,
+    291,
+    2544,
+    423
+   ],
+   "text": "“Kyiv Public Affairs - Influencer Staff”"
+  },
+  {
+   "box": [
+    130,
+    3417,
+    2433,
+    3485
+   ],
+   "text": "in February 2025. No record says how many were found, or what they got."
+  },
+  {
+   "box": [
+    130,
+    3323,
+    2634,
+    3391
+   ],
+   "text": "An order, not a payment. The job was to answer Russian disinformation. Stopped"
+  },
+  {
+   "box": [
+    130,
+    574,
+    708,
+    673
+   ],
+   "text": "Washington"
+  },
+  {
+   "box": [
+    130,
+    704,
+    703,
+    774
+   ],
+   "text": "State Department"
+  },
+  {
+   "box": [
+    130,
+    815,
+    820,
+    925
+   ],
+   "text": "$3.1 million"
+  },
+  {
+   "box": [
+    1142,
+    575,
+    1870,
+    667
+   ],
+   "text": "Juneau, Alaska"
+  },
+  {
+   "box": [
+    1142,
+    705,
+    1480,
+    760
+   ],
+   "text": "CP Marine"
+  },
+  {
+   "box": [
+    2192,
+    575,
+    2555,
+    653
+   ],
+   "text": "London"
+  },
+  {
+   "box": [
+    2192,
+    705,
+    2624,
+    760
+   ],
+   "text": "Zinc Network"
+  },
+  {
+   "box": [
+    2192,
+    815,
+    2870,
+    934
+   ],
+   "text": "$1,067,359"
+  },
+  {
+   "box": [
+    130,
+    1203,
+    2858,
+    1422
+   ],
+   "text": "25 to 40 influencers"
+  },
+  {
+   "box": [
+    130,
+    1640,
+    1258,
+    1728
+   ],
+   "text": "The job, in the subcontract"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    866,
+    583,
+    1096,
+    643
+   ],
+   "name": "an arrow"
+  },
+  {
+   "box": [
+    1916,
+    583,
+    2146,
+    643
+   ],
+   "name": "an arrow"
+  },
+  {
+   "box": [
+    2214,
+    967,
+    2290,
+    1151
+   ],
+   "name": "an arrow"
+  },
+  {
+   "box": [
+    130,
+    1766,
+    1165,
+    1897
+   ],
+   "name": "CUT_WILL"
+  },
+  {
+   "box": [
+    130,
+    1920,
+    2815,
+    2168
+   ],
+   "name": "CUT_JOB"
+  },
+  {
+   "box": [
+    130,
+    2191,
+    2230,
+    2439
+   ],
+   "name": "CUT_JOB"
+  },
+  {
+   "box": [
+    130,
+    2462,
+    1380,
+    2710
+   ],
+   "name": "CUT_JOB"
+  },
+  {
+   "box": [
+    130,
+    2733,
+    809,
+    2864
+   ],
+   "name": "CUT_AGAINST"
+  },
+  {
+   "box": [
+    832,
+    2733,
+    2857,
+    2864
+   ],
+   "name": "CUT_AGAINST"
+  },
+  {
+   "box": [
+    130,
+    2887,
+    628,
+    3018
+   ],
+   "name": "CUT_AGAINST"
+  }
+ ],
+ "size": 1
+}

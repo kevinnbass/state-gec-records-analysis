@@ -1,0 +1,28 @@
+{
+ "sha256": "3bfbfe06d3eae73e5202b3ff2246dc692e96c76653bb8809a973b8e87fe334c9",
+ "document": "USAspending.gov, order 19AQMM23F1227, tab Sub-Awards, the description of the subcontract with Zinc Network Limited, as a browser showed it on December 22, 2026",
+ "box": [
+  116,
+  580,
+  1540,
+  716
+ ],
+ "words": "INFLUENCERS WILL PRODUCE",
+ "marked_words": "",
+ "marks": [],
+ "address": "https://www.usaspending.gov/award/CONT_AWD_19AQMM23F1227_1900_19AQMM23D0059_1900",
+ "page_sha256": "c7919465bc54b4e5b5ff8a06c3c59b4506c1fbfd24ac3ec957c36680d2ea98fc",
+ "picture_sha256": "540df7aa71c602c037f546798ccb8752d3098fa823e1f8c2a856da64db36b2b5",
+ "how": "A part of the page as a browser showed it, eight times enlarged, dot by dot, nothing set anew. page_sha256 is the hash of data/order_subcontracts.json, the site's own answer with the same words.",
+ "rows": [
+  [
+   0,
+   0,
+   1424,
+   136
+  ]
+ ],
+ "row_words": [
+  "INFLUENCERS WILL PRODUCE"
+ ]
+}

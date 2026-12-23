@@ -1,0 +1,113 @@
+{
+ "spending_level": "subawards",
+ "limit": 100,
+ "results": [
+  {
+   "internal_id": "CPM-23-01-00-02-00-S01",
+   "prime_award_internal_id": 110842293,
+   "Sub-Award ID": "CPM-23-01-00-02-00-S01",
+   "Sub-Awardee Name": "ZINC NETWORK LIMITED",
+   "Sub-Award Date": "2023-07-19",
+   "Sub-Award Amount": 1067358.52,
+   "Prime Award ID": "19AQMM23F1227",
+   "Prime Recipient Name": "CP MARINE, LLC",
+   "Sub-Award Description": "TO IDENTIFY, TRAIN, AND ENGAGE 25 TO 40 SOCIAL MEDIA INFLUENCERS WHO PRODUCE AND PUBLISH THEIR OWN SOCIAL MEDIA CONTENT IN LINE WITH U.S. FOREIGN POLICY OBJECTIVES. INFLUENCERS WILL PRODUCE AUTHENTIC, PERSUASIVE CONTENT IN LINE WITH THE EMBASSY MISSION GOALS AND COMBATTING DISINFORMATION BY REBUTTING RUSSIAN DISINFORMATION NARRATIVES.",
+   "Sub-Recipient Location": {
+    "location_country_code": "GB",
+    "country_name": null,
+    "state_code": null,
+    "state_name": null,
+    "city_name": "LONDON",
+    "county_code": null,
+    "county_name": null,
+    "address_line1": "230 BLACKFRIARS ROAD",
+    "congressional_code": null,
+    "zip4": null,
+    "zip5": "",
+    "foreign_postal_code": null
+   },
+   "Sub-Award Primary Place of Performance": {
+    "location_country_code": "GB",
+    "country_name": null,
+    "state_code": null,
+    "state_name": null,
+    "city_name": "LONDON",
+    "county_code": null,
+    "county_name": null,
+    "congressional_code": null,
+    "zip4": null,
+    "zip5": null
+   },
+   "Sub-Award Type": "sub-contract",
+   "Sub-Recipient UEI": "FUXHH3UC1NN9",
+   "Prime Award Recipient UEI": "RFVGJGX8H5A8",
+   "NAICS": {
+    "code": "541611",
+    "description": "ADMINISTRATIVE MANAGEMENT AND GENERAL MANAGEMENT CONSULTING SERVICES"
+   },
+   "PSC": {
+    "code": "R408",
+    "description": "SUPPORT- PROFESSIONAL: PROGRAM MANAGEMENT/SUPPORT"
+   },
+   "prime_award_generated_internal_id": "CONT_AWD_19AQMM23F1227_1900_19AQMM23D0059_1900"
+  },
+  {
+   "internal_id": "CPM-23-01-00-02-00-S02",
+   "prime_award_internal_id": 110842293,
+   "Sub-Award ID": "CPM-23-01-00-02-00-S02",
+   "Sub-Awardee Name": "PEREGRINE TECHNICAL SOLUTIONS, LLC",
+   "Sub-Award Date": "2023-07-19",
+   "Sub-Award Amount": 161808.84,
+   "Prime Award ID": "19AQMM23F1227",
+   "Prime Recipient Name": "CP MARINE, LLC",
+   "Sub-Award Description": "TO IDENTIFY, TRAIN, AND ENGAGE 25 TO 40 SOCIAL MEDIA INFLUENCERS WHO PRODUCE AND PUBLISH THEIR OWN SOCIAL MEDIA CONTENT IN LINE WITH U.S. FOREIGN POLICY OBJECTIVES. INFLUENCERS WILL PRODUCE AUTHENTIC, PERSUASIVE CONTENT IN LINE WITH THE EMBASSY MISSION GOALS AND COMBATTING DISINFORMATION BY REBUTTING RUSSIAN DISINFORMATION NARRATIVES.",
+   "Sub-Recipient Location": {
+    "location_country_code": "USA",
+    "country_name": "UNITED STATES",
+    "state_code": "VA",
+    "state_name": "Virginia",
+    "city_name": "YORKTOWN",
+    "county_code": "199",
+    "county_name": "YORK",
+    "address_line1": "114 BALLARD STREET",
+    "congressional_code": "02",
+    "zip4": "0520",
+    "zip5": "23690",
+    "foreign_postal_code": null
+   },
+   "Sub-Award Primary Place of Performance": {
+    "location_country_code": "USA",
+    "country_name": "UNITED STATES",
+    "state_code": "VA",
+    "state_name": "Virginia",
+    "city_name": "YORKTOWN",
+    "county_code": "199",
+    "county_name": "YORK",
+    "congressional_code": "02",
+    "zip4": "0520",
+    "zip5": "23690"
+   },
+   "Sub-Award Type": "sub-contract",
+   "Sub-Recipient UEI": "QCV1G7RNQUN5",
+   "Prime Award Recipient UEI": "RFVGJGX8H5A8",
+   "NAICS": {
+    "code": "541611",
+    "description": "ADMINISTRATIVE MANAGEMENT AND GENERAL MANAGEMENT CONSULTING SERVICES"
+   },
+   "PSC": {
+    "code": "R408",
+    "description": "SUPPORT- PROFESSIONAL: PROGRAM MANAGEMENT/SUPPORT"
+   },
+   "prime_award_generated_internal_id": "CONT_AWD_19AQMM23F1227_1900_19AQMM23D0059_1900"
+  }
+ ],
+ "page_metadata": {
+  "page": 1,
+  "hasNext": false,
+  "last_record_unique_id": null,
+  "last_record_sort_value": "None"
+ },
+ "messages": [
+  "For searches, time period start and end dates are currently limited to an earliest date of 2007-10-01.  For data going back to 2000-10-01, use either the Custom Award Download feature on the website or one of our download or bulk_download API endpoints as listed on https://api.usaspending.gov/docs/endpoints. "
+ ]
+}

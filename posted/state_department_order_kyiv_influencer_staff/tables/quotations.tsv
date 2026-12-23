@@ -1,0 +1,31 @@
+id	source_id	file	page	words	where_used
+Q01	S01	data/order.json	description	KYIV PUBLIC AFFAIRS - INFLUENCER STAFF	card, post, page
+Q02	S02	data/order_subcontracts.json	Sub-Award Description, both	TO IDENTIFY, TRAIN, AND ENGAGE 25 TO 40 SOCIAL MEDIA INFLUENCERS WHO PRODUCE AND PUBLISH THEIR OWN SOCIAL MEDIA CONTENT IN LINE WITH U.S. FOREIGN POLICY OBJECTIVES. INFLUENCERS WILL PRODUCE AUTHENTIC, PERSUASIVE CONTENT IN LINE WITH THE EMBASSY MISSION GOALS AND COMBATTING DISINFORMATION BY REBUTTING RUSSIAN DISINFORMATION NARRATIVES.	card, post, page
+Q03	S01	data/order_changes.json	entry P00001	KYIV PUBLIC AFFAIRS - INFLUENCER STAFF UPDATE COR	page
+Q04	S01	data/order_changes.json	entry P00002	KYIV PUBLIC AFFAIRS - INFLUENCER STAFF-ADMIN ACTION	page
+Q05	S01	data/order_changes.json	entry P00003	KYIV PUBLIC AFFAIRS - INFLUENCER STAFF- EXERCISE OPTION YEAR AND ADD FUNDING	page
+Q06	S01	data/order_changes.json	entry P00004	KYIV PUBLIC AFFAIRS - INFLUENCER STAFF- UPDATE INVOICE INSTRUCTIONS	page
+Q07	S01	data/order_changes.json	entry P00005	KYIV PUBLIC AFFAIRS - STOP WORK ORDER	page
+Q08	S01	data/order_changes.json	entry P00006	KYIV PUBLIC AFFAIRS - TERMINATE FOR CONVENIENCE	page
+Q09	S01	data/order_changes.json	entry P00007	KYIV PUBLIC AFFAIRS - TERMINATE FOR CONVENIENCE. CLOSEOUT	page
+Q10	S01	data/order.json	solicitation_procedures_description	ONLY ONE SOURCE	page
+Q11	S01	data/order.json	extent_competed_description	NOT AVAILABLE FOR COMPETITION	page
+Q12	S01	data/order.json	other_than_full_and_open_description	AUTHORIZED BY STATUTE (FAR 6.302-5(A)(2)(I))	page
+Q13	S01	data/order.json	business_categories	Alaskan Native Corporation Owned Firm	page
+Q14	S03	data/contract_above.json	type_set_aside_description	8(A) SOLE SOURCE	page
+Q15	S04	data/order_2018.json	description	THE CONTRACT FOR THE SOCIAL MEDIA INFLUENCER PROJECT SHOULD BE BILLED TO  AEECA 2  (PAS FY18 SAAA).	post, page
+Q16	S04	data/order_2018_subcontracts.json	description	THE PROJECT AIMS TO MITIGATE THE EFFECTS OF RUSSIAN DISINFORMATION AND ENGAGE ONLINE AUDIENCES PRIMARILY IN THE EAST OF UKRAINE BY AMPLIFYING TRUSTED LOCAL VOICES THAT PROMOTE CRITICAL THINKING AND CAN PRESENT A POSITIVE, DEMOCRATIC VERSION OF A UNIFIED UKRAINE	page
+Q17	S05	data/order_2025_san_salvador.json	description	PD: SOCIAL MEDIA CAMPAIGN WITH DIGITAL INFLUENCERS	limits
+Q18	S06	data/order_2026_islamabad.json	description	INFLUENCER CONTRACT	limits
+Q19	S07	data/far_52_204-10.xml	(d)(2)(v)	A description of the products or services (including construction) being provided under the subcontract, including the overall purpose and expected outcomes or results of the subcontract.	page
+Q20	S09	data/cfr_13_124_506.xml	(b)(1)	A Participant concern owned and controlled by an Indian Tribe or an ANC may be awarded a sole source 8(a) contract where the anticipated value of the procurement exceeds the applicable competitive threshold if SBA has not accepted the requirement into the 8(a) BD program as a competitive procurement.	page
+Q21	S10	State3_Part_17_pp_07055-07494.pdf	329	cultivate and build the capacity of activists and social media/digital influencers in designated foreign countries	page, read on the picture
+Q22	S10	State3_Part_17_pp_07055-07494.pdf	329	a sub-award to ZINC Network	page, read on the picture
+Q23	S10	State3_Part_17_pp_07055-07494.pdf	329	Establishment of auditable system for providing compensation to influencers.	page, read on the picture
+Q24	S10	State3_Part_17_pp_07055-07494.pdf	323	the Recipient is not required to publicly display Department of State and/or U.S. government branding and marking for materials produced under this award	page, read on the picture
+Q25	S11	2025-02091.pdf	8619	90-day pause in United States foreign development assistance	limits, read at the address
+Q26	S13	matt-taibbi	the article of March 3, 2025	identify, train, and engage 25 to 40 social media influencers	page, read at the address
+Q28	S18	declassified-uk	the report of July 16, 2025	made to sign legal contracts banning them from disclosing the government's involvement	page, read at the address
+Q29	S19	data/order_2021_changes.json	description	STOP WORK ORDER	limits
+Q30	S20	data/zinc_subcontracts.json	Sub-Award Description	MEDIA ADVERTISING	limits
+Q27	S01	data/order_accounts.json	account_title	Funds Appropriated to the President, US Agency for International Development	page

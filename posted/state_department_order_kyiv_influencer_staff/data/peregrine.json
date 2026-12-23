@@ -1,0 +1,61 @@
+{
+ "name": "PEREGRINE TECHNICAL SOLUTIONS, LLC",
+ "alternate_names": [
+  "PEREGRINE TECHNICAL SOLUTIONS  LLC"
+ ],
+ "duns": "966658028",
+ "uei": "QCV1G7RNQUN5",
+ "recipient_id": "261260fd-c3a4-32e5-c159-0e5daf8a3497-C",
+ "recipient_level": "C",
+ "parent_id": "82a9e78f-4fc6-2e67-d1ff-84a2018f1569-P",
+ "parent_name": "GOLDBELT, INCORPORATED",
+ "parent_duns": "096763800",
+ "parent_uei": "P9QQX7RT8E98",
+ "parents": [
+  {
+   "parent_duns": "096763800",
+   "parent_name": "GOLDBELT, INCORPORATED",
+   "parent_id": "82a9e78f-4fc6-2e67-d1ff-84a2018f1569-P",
+   "parent_uei": "P9QQX7RT8E98"
+  },
+  {
+   "parent_duns": "966658028",
+   "parent_name": "PEREGRINE TECHNICAL SOLUTIONS, LLC",
+   "parent_id": "261260fd-c3a4-32e5-c159-0e5daf8a3497-P",
+   "parent_uei": "QCV1G7RNQUN5"
+  }
+ ],
+ "business_types": [
+  "8a_program_participant",
+  "alaskan_native_corporation_owned_firm",
+  "category_business",
+  "corporate_entity_not_tax_exempt",
+  "dot_certified_disadvantaged_business_enterprise",
+  "limited_liability_corporation",
+  "minority_owned_business",
+  "native_american_owned_business",
+  "self_certified_small_disadvanted_business",
+  "small_business",
+  "special_designations",
+  "us_owned_business"
+ ],
+ "location": {
+  "address_line1": "76 EGAN DR STE 306",
+  "address_line2": null,
+  "address_line3": null,
+  "foreign_province": null,
+  "city_name": "JUNEAU",
+  "county_name": null,
+  "state_code": "AK",
+  "zip": "99801",
+  "zip4": "1753",
+  "foreign_postal_code": null,
+  "country_name": "UNITED STATES",
+  "country_code": "USA",
+  "congressional_code": "00"
+ },
+ "total_transaction_amount": 217974895.1,
+ "total_transactions": 651,
+ "total_face_value_loan_amount": 0.0,
+ "total_face_value_loan_transactions": 0
+}

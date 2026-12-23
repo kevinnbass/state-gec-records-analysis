@@ -1,0 +1,241 @@
+{
+ "id": 188502333,
+ "generated_unique_award_id": "CONT_IDV_19AQMM23D0059_1900",
+ "piid": "19AQMM23D0059",
+ "category": "idv",
+ "type": "IDV_B_B",
+ "type_description": "INDEFINITE DELIVERY / INDEFINITE QUANTITY",
+ "description": "STAFFING IDIQ PROFESSIONAL SERVICES",
+ "total_obligation": 3600000.0,
+ "subaward_count": 0,
+ "total_subaward_amount": null,
+ "date_signed": "2023-03-15",
+ "base_exercised_options": null,
+ "base_and_all_options": 18600000.0,
+ "total_account_outlay": 0,
+ "total_account_obligation": 0,
+ "account_outlays_by_defc": [],
+ "account_obligations_by_defc": [],
+ "parent_award": null,
+ "latest_transaction_contract_data": {
+  "idv_type_description": "IDC",
+  "type_of_idc_description": "INDEFINITE DELIVERY / INDEFINITE QUANTITY",
+  "referenced_idv_agency_iden": null,
+  "referenced_idv_agency_desc": null,
+  "solicitation_identifier": "19AQMM23R0101",
+  "solicitation_procedures": "SSS",
+  "number_of_offers_received": "1",
+  "extent_competed": "B",
+  "type_set_aside": "8AN",
+  "type_set_aside_description": "8(A) SOLE SOURCE",
+  "evaluated_preference": "NONE",
+  "fed_biz_opps": "X",
+  "fed_biz_opps_description": "NOT APPLICABLE",
+  "small_business_competitive": false,
+  "product_or_service_code": "R408",
+  "naics": "541611",
+  "naics_description": "ADMINISTRATIVE MANAGEMENT AND GENERAL MANAGEMENT CONSULTING SERVICES",
+  "sea_transportation": null,
+  "clinger_cohen_act_planning": "N",
+  "labor_standards": "X",
+  "cost_or_pricing_data": "N",
+  "domestic_or_foreign_entity": "A",
+  "foreign_funding": "X",
+  "major_program": null,
+  "program_acronym": null,
+  "subcontracting_plan": "B",
+  "multi_year_contract": "N",
+  "consolidated_contract": "D",
+  "type_of_contract_pricing": "Z",
+  "national_interest_action": null,
+  "multiple_or_single_award_description": "SINGLE AWARD",
+  "solicitation_procedures_description": "ONLY ONE SOURCE",
+  "extent_competed_description": "NOT AVAILABLE FOR COMPETITION",
+  "other_than_full_and_open": "OTH",
+  "other_than_full_and_open_description": "AUTHORIZED BY STATUTE (FAR 6.302-5(A)(2)(I))",
+  "commercial_item_acquisition": "A",
+  "commercial_item_acquisition_description": "COMMERCIAL PRODUCTS/SERVICES",
+  "commercial_item_test_program": "N",
+  "commercial_item_test_program_description": "NO",
+  "evaluated_preference_description": "NO PREFERENCE USED",
+  "fair_opportunity_limited": null,
+  "fair_opportunity_limited_description": null,
+  "product_or_service_description": "SUPPORT- PROFESSIONAL: PROGRAM MANAGEMENT/SUPPORT",
+  "dod_claimant_program": null,
+  "dod_claimant_program_description": null,
+  "dod_acquisition_program": null,
+  "dod_acquisition_program_description": null,
+  "information_technology_commercial_item_category": null,
+  "information_technology_commercial_item_category_description": null,
+  "sea_transportation_description": null,
+  "clinger_cohen_act_planning_description": "NO",
+  "construction_wage_rate": "X",
+  "construction_wage_rate_description": "NOT APPLICABLE",
+  "labor_standards_description": "NOT APPLICABLE",
+  "materials_supplies": "X",
+  "materials_supplies_description": "NOT APPLICABLE",
+  "cost_or_pricing_data_description": "NO",
+  "domestic_or_foreign_entity_description": "U.S. OWNED BUSINESS",
+  "foreign_funding_description": "NOT APPLICABLE",
+  "interagency_contracting_authority": "X",
+  "interagency_contracting_authority_description": "NOT APPLICABLE",
+  "price_evaluation_adjustment": null,
+  "subcontracting_plan_description": "PLAN NOT REQUIRED",
+  "multi_year_contract_description": "NO",
+  "purchase_card_as_payment_method": null,
+  "purchase_card_as_payment_method_description": null,
+  "consolidated_contract_description": "NOT CONSOLIDATED",
+  "type_of_contract_pricing_description": "LABOR HOURS",
+  "national_interest_action_description": null
+ },
+ "funding_agency": {
+  "id": 315,
+  "has_agency_page": true,
+  "toptier_agency": {
+   "name": "Department of State",
+   "code": "019",
+   "abbreviation": "DOS",
+   "slug": "department-of-state"
+  },
+  "subtier_agency": {
+   "name": "Department of State",
+   "code": "1900",
+   "abbreviation": "DOS"
+  },
+  "office_agency_name": "ACQUISITIONS - AQM MOMENTUM"
+ },
+ "awarding_agency": {
+  "id": 315,
+  "has_agency_page": true,
+  "toptier_agency": {
+   "name": "Department of State",
+   "code": "019",
+   "abbreviation": "DOS",
+   "slug": "department-of-state"
+  },
+  "subtier_agency": {
+   "name": "Department of State",
+   "code": "1900",
+   "abbreviation": "DOS"
+  },
+  "office_agency_name": "ACQUISITIONS - AQM MOMENTUM"
+ },
+ "period_of_performance": {
+  "start_date": "2023-03-14",
+  "end_date": "2027-03-14",
+  "last_modified_date": "2026-10-02",
+  "potential_end_date": null
+ },
+ "recipient": {
+  "recipient_hash": "9b7505aa-dc92-3c98-68a1-ac23ac004be0-C",
+  "recipient_name": "CP MARINE, LLC",
+  "recipient_uei": "RFVGJGX8H5A8",
+  "recipient_unique_id": null,
+  "parent_recipient_hash": "6d59dc30-f827-897c-6e09-5bf3e2e67b65-P",
+  "parent_recipient_name": "GOLDBELT, INCORPORATED",
+  "parent_recipient_uei": "GEERSC9A92C5",
+  "parent_recipient_unique_id": null,
+  "business_categories": [
+   "8(a) Program Participant",
+   "Alaskan Native Corporation Owned Firm",
+   "Category Business",
+   "Corporate Entity Not Tax Exempt",
+   "HUBZone Firm",
+   "Limited Liability Corporation",
+   "Minority Owned Business",
+   "Native American Owned Business",
+   "Self-Certified Small Disadvantaged Business",
+   "Small Business",
+   "Special Designations",
+   "U.S.-Owned Business"
+  ],
+  "location": {
+   "location_country_code": "USA",
+   "country_name": "UNITED STATES",
+   "state_code": "AK",
+   "state_name": "ALASKA",
+   "city_name": "JUNEAU",
+   "county_code": "110",
+   "county_name": "JUNEAU",
+   "address_line1": "76 EGAN DRIVE",
+   "address_line2": "STE 310",
+   "address_line3": null,
+   "congressional_code": "00",
+   "zip4": "1753",
+   "zip5": "99801",
+   "foreign_postal_code": null,
+   "foreign_province": null
+  }
+ },
+ "executive_details": {
+  "officers": [
+   {
+    "name": null,
+    "amount": null
+   },
+   {
+    "name": null,
+    "amount": null
+   },
+   {
+    "name": null,
+    "amount": null
+   },
+   {
+    "name": null,
+    "amount": null
+   },
+   {
+    "name": null,
+    "amount": null
+   }
+  ]
+ },
+ "place_of_performance": {
+  "location_country_code": null,
+  "country_name": null,
+  "county_code": null,
+  "county_name": null,
+  "city_name": null,
+  "state_code": null,
+  "state_name": null,
+  "congressional_code": null,
+  "zip4": null,
+  "zip5": null,
+  "address_line1": null,
+  "address_line2": null,
+  "address_line3": null,
+  "foreign_province": null,
+  "foreign_postal_code": null
+ },
+ "psc_hierarchy": {
+  "toptier_code": {
+   "code": "R",
+   "description": "SUPPORT SVCS (PROF, ADMIN, MGMT)"
+  },
+  "midtier_code": {
+   "code": "R4",
+   "description": "PROFESSIONAL SERVICES"
+  },
+  "subtier_code": {},
+  "base_code": {
+   "code": "R408",
+   "description": "SUPPORT- PROFESSIONAL: PROGRAM MANAGEMENT/SUPPORT"
+  }
+ },
+ "naics_hierarchy": {
+  "toptier_code": {
+   "code": "54",
+   "description": "Professional, Scientific, and Technical Services"
+  },
+  "midtier_code": {
+   "code": "5416",
+   "description": "Management, Scientific, and Technical Consulting Services"
+  },
+  "base_code": {
+   "code": "541611",
+   "description": "Administrative Management and General Management Consulting Services"
+  }
+ },
+ "total_outlay": null
+}

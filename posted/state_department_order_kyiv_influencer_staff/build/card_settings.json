@@ -1,0 +1,81 @@
+{
+ "card": {
+  "title": [
+   "The State Department's order:",
+   "\"Kyiv Public Affairs - Influencer Staff\""
+  ],
+  "foot": [
+   "An order, not a payment. The job was to answer Russian disinformation. Stopped",
+   "in February 2025. No record says how many were found, or what they got."
+  ],
+  "foot_size": 72
+ },
+ "picture": {
+  "kind": "papers",
+  "table": "quotations",
+  "tables": [
+   "quotations",
+   "order_changes",
+   "subcontracts"
+  ],
+  "words": "words",
+  "high": 3600,
+  "row_of": {
+   "CUT_WILL": [
+    "quotations",
+    "Q02"
+   ],
+   "CUT_JOB": [
+    "quotations",
+    "Q02"
+   ],
+   "CUT_AGAINST": [
+    "quotations",
+    "Q02"
+   ]
+  },
+  "route": {
+   "stops": [
+    {
+     "place": "Washington",
+     "who": "State Department",
+     "table": "order_changes",
+     "usd": "dollars",
+     "short": true
+    },
+    {
+     "place": "Juneau, Alaska",
+     "who": "CP Marine"
+    },
+    {
+     "place": "London",
+     "who": "Zinc Network",
+     "table": "subcontracts",
+     "usd": "dollars",
+     "where": {
+      "company": "ZINC NETWORK LIMITED"
+     }
+    }
+   ],
+   "end": "25 to 40 social media influencers",
+   "said": "25 to 40 influencers"
+  },
+  "blocks": [
+   {
+    "label": "The job, in the subcontract",
+    "size": 92,
+    "scale": 1,
+    "scales": {
+     "CUT_WILL": 0.68,
+     "CUT_JOB": 1.54,
+     "CUT_AGAINST": 0.68
+    },
+    "cuts": [
+     "CUT_WILL",
+     "CUT_JOB",
+     "CUT_AGAINST"
+    ]
+   }
+  ]
+ }
+}

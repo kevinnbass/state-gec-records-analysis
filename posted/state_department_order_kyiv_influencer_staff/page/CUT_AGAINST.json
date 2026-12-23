@@ -1,0 +1,45 @@
+{
+ "sha256": "7b7a822c1a69cf013453f9b2512f5a9b4669a782bf5cfa5d34bcb62f4651df80",
+ "document": "USAspending.gov, order 19AQMM23F1227, tab Sub-Awards, the description of the subcontract with Zinc Network Limited, as a browser showed it on December 22, 2026",
+ "box": [
+  116,
+  748,
+  3104,
+  1220
+ ],
+ "words": "AND COMBATTING DISINFORMATION BY REBUTTING RUSSIAN DISINFORMATION NARRATIVES.",
+ "marked_words": "",
+ "marks": [],
+ "address": "https://www.usaspending.gov/award/CONT_AWD_19AQMM23F1227_1900_19AQMM23D0059_1900",
+ "page_sha256": "c7919465bc54b4e5b5ff8a06c3c59b4506c1fbfd24ac3ec957c36680d2ea98fc",
+ "picture_sha256": "540df7aa71c602c037f546798ccb8752d3098fa823e1f8c2a856da64db36b2b5",
+ "how": "A part of the page as a browser showed it, eight times enlarged, dot by dot, nothing set anew. page_sha256 is the hash of data/order_subcontracts.json, the site's own answer with the same words.",
+ "rows": [
+  [
+   2088,
+   0,
+   2988,
+   136
+  ],
+  [
+   0,
+   168,
+   2880,
+   304
+  ],
+  [
+   0,
+   336,
+   634,
+   472
+  ]
+ ],
+ "row_words": [
+  "AND COMBATTING",
+  "DISINFORMATION BY REBUTTING RUSSIAN DISINFORMATION",
+  "NARRATIVES."
+ ],
+ "beside": [
+  1
+ ]
+}
