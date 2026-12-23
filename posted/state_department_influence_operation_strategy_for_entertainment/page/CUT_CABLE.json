@@ -1,0 +1,37 @@
+{
+ "sha256": "2f4e4f634bbf533a0e042e1f8ebad750fab33bb92dfae247e442bc2d00bba75a",
+ "document": "State Department records released by Senator Rand Paul, State2_Part_09_pp_03574-04019.pdf, page 207 of the PDF",
+ "box": [
+  1274,
+  5200,
+  5667,
+  5467
+ ],
+ "pad": 39,
+ "page": 207,
+ "words": "This cable outlines the GEC’s priorities, coordination nodes, and strategic lines of effort to advance Department-wide efforts to",
+ "marked_words": "",
+ "marks": [],
+ "rows": [
+  [
+   13,
+   39,
+   4380,
+   170
+  ],
+  [
+   13,
+   175,
+   1768,
+   306
+  ]
+ ],
+ "row_words": [
+  "This cable outlines the GEC’s priorities, coordination nodes, and strategic lines of effort to",
+  "advance Department-wide efforts to"
+ ],
+ "address": "https://www.paul.senate.gov/wp-content/uploads/2026/12/State2_Part_09_pp_03574-04019.pdf",
+ "page_sha256": "2bf4375db424e27ecab0004d3dfea0d8dab017dcd887e60a267c6839a613dd7b",
+ "how": "Whole words of page 207, rendered from the PDF at 864 dots an inch, with blank paper above and below, nothing set anew.",
+ "beside": []
+}

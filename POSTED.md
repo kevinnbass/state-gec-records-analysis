@@ -20,3 +20,4 @@ the repository and its line changes when its picture is posted.
 | `posted/state_department_game_half_of_players_in_the_united_states/` | 1 | not posted when this line was written (2026-12-22, US Central) |
 | `posted/state_department_paid_influencers_and_the_waived_label/` | 1 | not posted when this line was written (2026-12-22, US Central) |
 | `posted/state_department_order_kyiv_influencer_staff/` | 1 | not posted when this line was written (2026-12-22, US Central) |
+| `posted/state_department_influence_operation_strategy_for_entertainment/` | 1 | not posted when this line was written (2026-12-22, US Central) |

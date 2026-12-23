@@ -1,0 +1,299 @@
+{
+ "card": {
+  "blocks": [
+   {
+    "bare": false,
+    "beside": [],
+    "big": "",
+    "cuts": [
+     {
+      "beside": [],
+      "cut": "CUT_CABLE",
+      "ground": null,
+      "marks": [],
+      "pieces": [
+       [
+        13,
+        39,
+        4380,
+        170
+       ],
+       [
+        13,
+        175,
+        1768,
+        306
+       ]
+      ],
+      "says": "This cable outlines the GEC’s priorities, coordination nodes, and strategic lines of effort to advance Department-wide efforts to",
+      "source": ""
+     },
+     {
+      "beside": [
+       1
+      ],
+      "cut": "CUT_BEIJING",
+      "ground": null,
+      "marks": [
+       [
+        16,
+        37,
+        2161,
+        175
+       ]
+      ],
+      "pieces": [
+       [
+        11,
+        39,
+        1179,
+        170
+       ],
+       [
+        1182,
+        39,
+        2212,
+        170
+       ]
+      ],
+      "says": "address Beijing’s global influence operations.",
+      "source": ""
+     }
+    ],
+    "label": "Beijing’s, in a cable to every embassy, April 2021",
+    "own": {
+     "CUT_BEIJING": 1.15,
+     "CUT_CABLE": 0.6
+    },
+    "scale": 1,
+    "size": 92,
+    "then": []
+   },
+   {
+    "bare": false,
+    "beside": [],
+    "big": "",
+    "cuts": [
+     {
+      "beside": [],
+      "cut": "CUT_GAIN",
+      "ground": null,
+      "marks": [],
+      "pieces": [
+       [
+        6,
+        0,
+        193,
+        30
+       ]
+      ],
+      "says": "Gain the ability to",
+      "source": ""
+     },
+     {
+      "beside": [],
+      "cut": "CUT_OWN",
+      "ground": null,
+      "marks": [
+       [
+        195,
+        1,
+        802,
+        28
+       ],
+       [
+        7,
+        32,
+        297,
+        57
+       ]
+      ],
+      "pieces": [
+       [
+        193,
+        0,
+        481,
+        30
+       ],
+       [
+        481,
+        0,
+        806,
+        30
+       ],
+       [
+        6,
+        30,
+        305,
+        59
+       ]
+      ],
+      "says": "implement a comprehensive influence operation strategy for entertainment type programs.",
+      "source": ""
+     }
+    ],
+    "label": "In its own agreement, goal number seven, March 2020",
+    "own": {
+     "CUT_GAIN": 3.6,
+     "CUT_OWN": 7.2
+    },
+    "scale": 1,
+    "size": 92,
+    "then": []
+   }
+  ],
+  "foot": [
+   "The GEC was the department’s office against foreign propaganda.",
+   "Goal seven was a study of TV and the internet in six Arab countries, for fighting",
+   "terrorism. The files do not say that a show was ever made."
+  ],
+  "foot_size": 72,
+  "high": 3400,
+  "kind": "papers",
+  "title": [
+   "The State Department",
+   "on influence operations"
+  ],
+  "under": ""
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    1572,
+    257
+   ],
+   "text": "The State Department"
+  },
+  {
+   "box": [
+    130,
+    291,
+    1649,
+    423
+   ],
+   "text": "on influence operations"
+  },
+  {
+   "box": [
+    130,
+    3218,
+    1934,
+    3285
+   ],
+   "text": "terrorism. The files do not say that a show was ever made."
+  },
+  {
+   "box": [
+    130,
+    3124,
+    2585,
+    3192
+   ],
+   "text": "Goal seven was a study of TV and the internet in six Arab countries, for fighting"
+  },
+  {
+   "box": [
+    130,
+    3030,
+    2186,
+    3098
+   ],
+   "text": "The GEC was the department’s office against foreign propaganda."
+  },
+  {
+   "box": [
+    130,
+    653,
+    2145,
+    742
+   ],
+   "text": "Beijing’s, in a cable to every embassy, April 2021"
+  },
+  {
+   "box": [
+    130,
+    1645,
+    2421,
+    1734
+   ],
+   "text": "In its own agreement, goal number seven, March 2020"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    779,
+    2817,
+    897
+   ],
+   "name": "CUT_CABLE"
+  },
+  {
+   "box": [
+    130,
+    920,
+    1250,
+    1038
+   ],
+   "name": "CUT_CABLE"
+  },
+  {
+   "box": [
+    130,
+    1061,
+    1540,
+    1251
+   ],
+   "name": "CUT_BEIJING"
+  },
+  {
+   "box": [
+    1563,
+    1061,
+    2814,
+    1251
+   ],
+   "name": "CUT_BEIJING"
+  },
+  {
+   "box": [
+    130,
+    1771,
+    870,
+    1918
+   ],
+   "name": "CUT_GAIN"
+  },
+  {
+   "box": [
+    130,
+    1941,
+    2271,
+    2196
+   ],
+   "name": "CUT_OWN"
+  },
+  {
+   "box": [
+    130,
+    2219,
+    2537,
+    2474
+   ],
+   "name": "CUT_OWN"
+  },
+  {
+   "box": [
+    130,
+    2497,
+    2350,
+    2745
+   ],
+   "name": "CUT_OWN"
+  }
+ ],
+ "size": 1
+}

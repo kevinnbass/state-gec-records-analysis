@@ -1,0 +1,28 @@
+{
+ "sha256": "d301e3fe97bbb8c7124f396b2c973aec0f8250393e39c804064824760a072313",
+ "document": "State Department records released by Senator Rand Paul, State3_Part_17_pp_07055-07494.pdf, page 173 of the PDF",
+ "box": [
+  216,
+  804,
+  409,
+  834
+ ],
+ "page": 173,
+ "words": "Gain the ability to",
+ "marked_words": "",
+ "marks": [],
+ "address": "https://www.paul.senate.gov/wp-content/uploads/2026/12/State3_Part_17_pp_07055-07494.pdf",
+ "page_sha256": "0c2701ae53840c9a67821943b8185a183e85ce2c06959d6f086c3e4e3085faf5",
+ "how": "The page is a picture inside the PDF, 1275 by 1650 dots. This is a part of that picture, dot by dot, nothing set anew.",
+ "rows": [
+  [
+   6,
+   0,
+   193,
+   30
+  ]
+ ],
+ "row_words": [
+  "Gain the ability to"
+ ]
+}

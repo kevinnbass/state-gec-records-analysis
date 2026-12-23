@@ -1,0 +1,69 @@
+{
+ "card": {
+  "title": [
+   "The State Department",
+   "on influence operations"
+  ],
+  "foot": [
+   "The GEC was the department's office against foreign propaganda.",
+   "Goal seven was a study of TV and the internet in six Arab countries, for fighting",
+   "terrorism. The files do not say that a show was ever made."
+  ],
+  "foot_size": 72
+ },
+ "picture": {
+  "kind": "papers",
+  "table": "quotations",
+  "tables": [
+   "quotations"
+  ],
+  "words": "words",
+  "high": 3400,
+  "row_of": {
+   "CUT_CABLE": [
+    "quotations",
+    "Q02"
+   ],
+   "CUT_BEIJING": [
+    "quotations",
+    "Q02"
+   ],
+   "CUT_GAIN": [
+    "quotations",
+    "Q01"
+   ],
+   "CUT_OWN": [
+    "quotations",
+    "Q01"
+   ]
+  },
+  "blocks": [
+   {
+    "label": "Beijing's, in a cable to every embassy, April 2021",
+    "size": 92,
+    "scale": 1,
+    "scales": {
+     "CUT_CABLE": 0.6,
+     "CUT_BEIJING": 1.15
+    },
+    "cuts": [
+     "CUT_CABLE",
+     "CUT_BEIJING"
+    ]
+   },
+   {
+    "label": "In its own agreement, goal number seven, March 2020",
+    "size": 92,
+    "scale": 1,
+    "scales": {
+     "CUT_GAIN": 3.6,
+     "CUT_OWN": 7.2
+    },
+    "cuts": [
+     "CUT_GAIN",
+     "CUT_OWN"
+    ]
+   }
+  ]
+ }
+}
