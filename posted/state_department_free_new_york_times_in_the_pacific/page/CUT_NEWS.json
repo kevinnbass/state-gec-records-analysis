@@ -1,0 +1,35 @@
+{
+ "sha256": "08634a15a0c80b320e8998a145a24d5a90e8bd65c2dccfe0fc9f19178b9c57cd",
+ "document": "State Department, U.S. Engagement in the Pacific Islands: 2020 Pacific Pledge, October 1, 2020, the saved page",
+ "box": [
+  4278,
+  80,
+  5997,
+  216
+ ],
+ "words": "credible and independent news",
+ "marked_words": "credible and independent news",
+ "marks": [
+  [
+   8,
+   1,
+   1712,
+   141
+  ]
+ ],
+ "address": "https://2017-2021.state.gov/u-s-engagement-in-the-pacific-islands-2020-pacific-pledge/",
+ "page_sha256": "14f46c07db26be752b5fdce1d3145e0cb02585458179e7d7858966eacc525395",
+ "how": "A part of the page as a browser showed it, eight times enlarged, dot by dot, nothing set anew. Shown from the saved bytes of the page without any network, so in the browser's plain letters and not in the site's own. The bold words are bold on the page.",
+ "rows": [
+  [
+   0,
+   0,
+   1719,
+   136
+  ]
+ ],
+ "row_words": [
+  "credible and independent news"
+ ],
+ "picture_sha256": "f05e039311cde57f0057012f9f1948221717c8388982325dac9fae8e8b5088c0"
+}

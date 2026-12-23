@@ -1,0 +1,358 @@
+{
+ "card": {
+  "blocks": [
+   {
+    "bare": false,
+    "beside": [],
+    "big": "",
+    "cuts": [
+     {
+      "beside": [],
+      "cut": "CUT_FAKE",
+      "ground": null,
+      "marks": [
+       [
+        16,
+        27,
+        1263,
+        185
+       ]
+      ],
+      "pieces": [
+       [
+        0,
+        0,
+        1275,
+        184
+       ]
+      ],
+      "says": "It’s totally fake news.",
+      "source": ""
+     }
+    ],
+    "label": "President Trump, September 27, on a story in it",
+    "own": {
+     "CUT_FAKE": 1.057
+    },
+    "scale": 2,
+    "size": 76,
+    "then": []
+   },
+   {
+    "bare": false,
+    "beside": [],
+    "big": "",
+    "cuts": [
+     {
+      "beside": [],
+      "cut": "CUT_ENSURE",
+      "ground": null,
+      "marks": [],
+      "pieces": [
+       [
+        0,
+        0,
+        4150,
+        136
+       ]
+      ],
+      "says": "The State Department’s Global Engagement Center (GEC) is ensuring access to",
+      "source": ""
+     },
+     {
+      "beside": [],
+      "cut": "CUT_NEWS",
+      "ground": null,
+      "marks": [
+       [
+        8,
+        1,
+        1712,
+        141
+       ]
+      ],
+      "pieces": [
+       [
+        0,
+        0,
+        1719,
+        136
+       ]
+      ],
+      "says": "credible and independent news",
+      "source": ""
+     },
+     {
+      "beside": [],
+      "cut": "CUT_FREE",
+      "ground": null,
+      "marks": [],
+      "pieces": [
+       [
+        0,
+        0,
+        4597,
+        136
+       ],
+       [
+        4597,
+        0,
+        9644,
+        136
+       ]
+      ],
+      "says": "by giving media outlets in the Pacific Islands the ability to publish Associated Press (AP) content in English and New York Times (NYT) reporting in English and Mandarin free of charge.",
+      "source": ""
+     }
+    ],
+    "label": "His State Department, October 1, on giving it away in the Pacific",
+    "own": {
+     "CUT_ENSURE": 0.565,
+     "CUT_FREE": 0.565,
+     "CUT_NEWS": 1.254
+    },
+    "scale": 2,
+    "size": 76,
+    "then": []
+   },
+   {
+    "bare": false,
+    "beside": [],
+    "big": "",
+    "cuts": [
+     {
+      "beside": [],
+      "cut": "CUT_UPDATE",
+      "ground": null,
+      "marks": [],
+      "pieces": [
+       [
+        0,
+        0,
+        445,
+        28
+       ],
+       [
+        445,
+        0,
+        951,
+        28
+       ]
+      ],
+      "says": "I wanted to update you on our outreach efforts to media outlets in PNG, Solomons and Vanuatu since",
+      "source": ""
+     },
+     {
+      "beside": [],
+      "cut": "CUT_STRUGGLE",
+      "ground": null,
+      "marks": [
+       [
+        1,
+        1,
+        308,
+        27
+       ],
+       [
+        310,
+        1,
+        415,
+        27
+       ]
+      ],
+      "pieces": [
+       [
+        0,
+        0,
+        309,
+        28
+       ],
+       [
+        309,
+        0,
+        555,
+        28
+       ],
+       [
+        555,
+        0,
+        870,
+        28
+       ]
+      ],
+      "says": "it’s been a struggle to get people to respond to our offer of New York Times content licenses.",
+      "source": ""
+     }
+    ],
+    "label": "The group that ran it for the State Department, November 11, on how it went",
+    "own": {
+     "CUT_STRUGGLE": 8.3,
+     "CUT_UPDATE": 4.1
+    },
+    "scale": 9,
+    "size": 76,
+    "then": []
+   }
+  ],
+  "foot": [
+   "One embassy had picked 9 newsrooms. 4 had said yes by then.",
+   "In the end 16 newsrooms in the Pacific had a license."
+  ],
+  "foot_size": 72,
+  "high": 3600,
+  "kind": "papers",
+  "title": [
+   "The New York Times, fall 2020"
+  ],
+  "under": ""
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2087,
+    250
+   ],
+   "text": "The New York Times, fall 2020"
+  },
+  {
+   "box": [
+    130,
+    3431,
+    1764,
+    3485
+   ],
+   "text": "In the end 16 newsrooms in the Pacific had a license."
+  },
+  {
+   "box": [
+    130,
+    3337,
+    2114,
+    3405
+   ],
+   "text": "One embassy had picked 9 newsrooms. 4 had said yes by then."
+  },
+  {
+   "box": [
+    130,
+    379,
+    1752,
+    449
+   ],
+   "text": "President Trump, September 27, on a story in it"
+  },
+  {
+   "box": [
+    130,
+    913,
+    2339,
+    984
+   ],
+   "text": "His State Department, October 1, on giving it away in the Pacific"
+  },
+  {
+   "box": [
+    130,
+    1831,
+    2754,
+    1902
+   ],
+   "text": "The group that ran it for the State Department, November 11, on how it went"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    489,
+    1545,
+    722
+   ],
+   "name": "CUT_FAKE"
+  },
+  {
+   "box": [
+    130,
+    1023,
+    2542,
+    1139
+   ],
+   "name": "CUT_ENSURE"
+  },
+  {
+   "box": [
+    130,
+    1162,
+    2353,
+    1372
+   ],
+   "name": "CUT_NEWS"
+  },
+  {
+   "box": [
+    130,
+    1395,
+    2631,
+    1506
+   ],
+   "name": "CUT_FREE"
+  },
+  {
+   "box": [
+    130,
+    1529,
+    2869,
+    1640
+   ],
+   "name": "CUT_FREE"
+  },
+  {
+   "box": [
+    130,
+    1941,
+    2021,
+    2095
+   ],
+   "name": "CUT_UPDATE"
+  },
+  {
+   "box": [
+    130,
+    2118,
+    2272,
+    2272
+   ],
+   "name": "CUT_UPDATE"
+  },
+  {
+   "box": [
+    130,
+    2295,
+    2762,
+    2566
+   ],
+   "name": "CUT_STRUGGLE"
+  },
+  {
+   "box": [
+    130,
+    2589,
+    2239,
+    2860
+   ],
+   "name": "CUT_STRUGGLE"
+  },
+  {
+   "box": [
+    130,
+    2883,
+    2811,
+    3154
+   ],
+   "name": "CUT_STRUGGLE"
+  }
+ ],
+ "size": 1
+}

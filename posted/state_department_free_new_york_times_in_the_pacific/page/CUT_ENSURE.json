@@ -1,0 +1,28 @@
+{
+ "sha256": "d4c779afa7120843d4d03f313eb23ae853e6bc62dfe700e9077dfe65f60ed74a",
+ "document": "State Department, U.S. Engagement in the Pacific Islands: 2020 Pacific Pledge, October 1, 2020, the saved page",
+ "box": [
+  128,
+  80,
+  4278,
+  216
+ ],
+ "words": "The State Department’s Global Engagement Center (GEC) is ensuring access to",
+ "marked_words": "",
+ "marks": [],
+ "address": "https://2017-2021.state.gov/u-s-engagement-in-the-pacific-islands-2020-pacific-pledge/",
+ "page_sha256": "14f46c07db26be752b5fdce1d3145e0cb02585458179e7d7858966eacc525395",
+ "how": "A part of the page as a browser showed it, eight times enlarged, dot by dot, nothing set anew. Shown from the saved bytes of the page without any network, so in the browser's plain letters and not in the site's own. The bold words are bold on the page.",
+ "rows": [
+  [
+   0,
+   0,
+   4150,
+   136
+  ]
+ ],
+ "row_words": [
+  "The State Department’s Global Engagement Center (GEC) is ensuring access to"
+ ],
+ "picture_sha256": "f05e039311cde57f0057012f9f1948221717c8388982325dac9fae8e8b5088c0"
+}

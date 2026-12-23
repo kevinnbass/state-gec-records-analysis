@@ -1,0 +1,37 @@
+id	source_id	file	page	words	where_used
+Q01	S1	data/white_house_september_27_2020.html	briefing	It's totally fake news. Made up. Fake.	post, page
+Q02	S1	data/white_house_september_27_2020.html	briefing	But that's just fake news. The New York Times tried it	page
+Q03	S1	data/white_house_september_27_2020.html	briefing	Their reporting was so bad.	page
+Q04	S2	data/state_department_october_1_2020.html	fact sheet	The State Department's Global Engagement Center (GEC) is ensuring access to credible and independent news by giving media outlets in the Pacific Islands the ability to publish Associated Press (AP) content in English and New York Times (NYT) reporting in English and Mandarin free of charge.	post, page
+Q05	S4	State1_Part_04_pp_01381-01840.pdf	349	I am writing to you as the East-West Center is administering a project for the Department of State which provides licensing agreement to use New York Times content in select Pacific Islands newsrooms.	page
+Q06	S4	State1_Part_04_pp_01381-01840.pdf	349	The year-long license (valued at $6,000) would allow the Journal to republish New York Times content (in both English and Mandarin languages) in its paper and online presence (if any).	page
+Q07	S4	State1_Part_04_pp_01381-01840.pdf	349	The funds are drawn from the GEC Information Access Fund which we are accessing through a sub-award with the Institute for War and Peace Reporting.	page
+Q08	S4	State1_Part_04_pp_01381-01840.pdf	348	I mentioned this to Giff a few months ago, but he didn't seem that interested. I think the MIJ prefers to focus on local and regional news. But we can give it another try!	page
+Q09	S4	State1_Part_04_pp_01381-01840.pdf	363	I wanted to update you on our outreach efforts to media outlets in PNG, Solomons and Vanuatu since it's been a struggle to get people to respond to our offer of New York Times content licenses.	post, page
+Q10	S4	State1_Part_04_pp_01381-01840.pdf	363	Sorry this has been such a struggle.	page
+Q11	S4	State1_Part_04_pp_01381-01840.pdf	363	Perhaps they think it's something they need to pay for? Please reiterate that this is a service we are providing at no cost to them.	post, page
+Q12	S4	State1_Part_04_pp_01381-01840.pdf	364	Of the 9 media outlets originally proposed for the project by your Embassy we have been able to bring on-board only 4.	post, page
+Q13	S4	State1_Part_04_pp_01381-01840.pdf	364	eventually declined the offer	page
+Q14	S4	State1_Part_04_pp_01381-01840.pdf	364	no response at all	page
+Q15	S4	State1_Part_04_pp_01381-01840.pdf	364	we have received no response	page
+Q16	S4	State1_Part_04_pp_01381-01840.pdf	364	No response at all.	page
+Q17	S4	State1_Part_04_pp_01381-01840.pdf	364	Or would you prefer to take another stab at squeezing answers out of the original outlet?	page
+Q18	S4	State1_Part_04_pp_01381-01840.pdf	364	no longer in charge of full editorial duties	limits
+Q19	S6	State2_Part_13_pp_05358-05803.pdf	170	DO NOT DISSEMINATE	page, read on the picture
+Q20	S6	State2_Part_13_pp_05358-05803.pdf	170	Countering Disinformation and Propaganda	post, page
+Q21	S6	State2_Part_13_pp_05358-05803.pdf	170	Lessons from practitioners	page, read on the picture
+Q22	S6	State2_Part_13_pp_05358-05803.pdf	207	NYT content usage licenses provided to 16 media outlets	post, page
+Q23	S6	State2_Part_13_pp_05358-05803.pdf	207	NYT subscriptions granted to 79 members of the Pacific Islands News Association	page, read on the picture
+Q24	S6	State2_Part_13_pp_05358-05803.pdf	207	The NYT broadens our world views.	page, read on the picture
+Q25	S6	State2_Part_13_pp_05358-05803.pdf	207	We find that, over time, reading the variety of writing styles found in The New York Times, influences the way we navigate the presentation of our own articles. And possibly, how we as reporters might frame our questions.	post, page, read on the picture
+Q26	S6	State2_Part_13_pp_05358-05803.pdf	173	The views and information in this document are those of IWPR and do not represent the views or policies of the U.S. Government.	limits
+Q27	S4	State1_Part_04_pp_01381-01840.pdf	364	we still have funding for 4 licenses and our funder the GEC is potentially open to alternatives	page
+Q28	S4	State1_Part_04_pp_01381-01840.pdf	305	several of the users need to verify accounts or change their passwords.	page
+Q29	S4	State1_Part_04_pp_01381-01840.pdf	305	We'd like to reach out to all of them again to encourage them to use the service	page
+Q30	S5	State1_Part_15_pp_06441-06899.pdf	381	Outlets like Xinhua provide wire service content for free or significantly low cost to media outlets in emerging markets.	page, read on the picture
+Q31	S6	State2_Part_13_pp_05358-05803.pdf	168	reducing the appeal of free or subsidized wire services from PRC state media outlets.	page
+Q32	S6	State2_Part_13_pp_05358-05803.pdf	166	$8.67 million from GEC and $5 million from DoD	page
+Q33	S7	data/ap_SFJ60019GR0010.json	description	PROVIDE AP ASIA AND AP TOP NEWS TO NEWS OUTLETS IN UP TO 13 PACIFIC ISLAND NATIONS OR TERRITORIES.	page
+Q34	S8	data/ap_SFJ60020GR0008.json	description	PROVIDE AP ASIA AND AP TOP NEWS OUTLETS IN UP TO 13 PACIFIC ISLAND NATIONS OR TERRITORIES FOR TWO YEARS.	page
+Q35	S9	data/ap_SFJ60022GR0011.json	description	PROVIDING HIGH-QUALITY, ACCURATE, AND OBJECTIVE AP NEWS CONTENT TO MEDIA OUTLETS ACROSS THE PACIFIC, THIS PROJECT WILL COUNTER PRC EFFORTS TO DOMINATE THE INFORMATION SPACE THROUGH THEIR OWN PROVISION OF XINHUA AND CGTN CONTENT.	page
+Q36	S10	data/ap_SAS20022GR0048.json	description	ASSOCIATED PRESS NEWS CONTENT TO PACIFIC ISLANDS, LAOS, AND TIMOR-LESTE MEDIA OUTLETS	page

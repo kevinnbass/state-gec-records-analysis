@@ -1,0 +1,88 @@
+{
+ "card": {
+  "title": [
+   "The New York Times, fall 2020"
+  ],
+  "foot": [
+   "One embassy had picked 9 newsrooms. 4 had said yes by then.",
+   "In the end 16 newsrooms in the Pacific had a license."
+  ],
+  "foot_size": 72
+ },
+ "picture": {
+  "kind": "papers",
+  "table": "quotations",
+  "tables": [
+   "quotations"
+  ],
+  "words": "words",
+  "high": 3600,
+  "row_of": {
+   "CUT_FAKE": [
+    "quotations",
+    "Q01"
+   ],
+   "CUT_ENSURE": [
+    "quotations",
+    "Q04"
+   ],
+   "CUT_NEWS": [
+    "quotations",
+    "Q04"
+   ],
+   "CUT_FREE": [
+    "quotations",
+    "Q04"
+   ],
+   "CUT_UPDATE": [
+    "quotations",
+    "Q09"
+   ],
+   "CUT_STRUGGLE": [
+    "quotations",
+    "Q09"
+   ]
+  },
+  "blocks": [
+   {
+    "label": "President Trump, September 27, on a story in it",
+    "size": 76,
+    "scale": 2,
+    "scales": {
+     "CUT_FAKE": 1.057
+    },
+    "cuts": [
+     "CUT_FAKE"
+    ]
+   },
+   {
+    "label": "His State Department, October 1, on giving it away in the Pacific",
+    "size": 76,
+    "scale": 2,
+    "scales": {
+     "CUT_ENSURE": 0.565,
+     "CUT_NEWS": 1.254,
+     "CUT_FREE": 0.565
+    },
+    "cuts": [
+     "CUT_ENSURE",
+     "CUT_NEWS",
+     "CUT_FREE"
+    ]
+   },
+   {
+    "label": "The group that ran it for the State Department, November 11, on how it went",
+    "size": 76,
+    "scale": 9,
+    "scales": {
+     "CUT_UPDATE": 4.1,
+     "CUT_STRUGGLE": 8.3
+    },
+    "cuts": [
+     "CUT_UPDATE",
+     "CUT_STRUGGLE"
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,35 @@
+{
+ "sha256": "bad6064eb4312ef2da2f83e48a1bed827e166c11381eb035d38e588f19ef8900",
+ "document": "State Department records released by Senator Rand Paul, State1_Part_04_pp_01381-01840.pdf, page 363 of the PDF",
+ "box": [
+  148,
+  1401,
+  1099,
+  1429
+ ],
+ "page": 363,
+ "words": "I wanted to update you on our outreach efforts to media outlets in PNG, Solomons and Vanuatu since",
+ "marked_words": "",
+ "marks": [],
+ "address": "https://www.paul.senate.gov/wp-content/uploads/2026/12/State1_Part_04_pp_01381-01840.pdf",
+ "page_sha256": "4d1c8098d078baf5e828936e9ae70175577e74fe80f6b1fbfe798a96261dbe80",
+ "how": "The page is a picture inside the PDF, 1275 by 1650 dots. This is a part of that picture, dot by dot, nothing set anew.",
+ "rows": [
+  [
+   0,
+   0,
+   445,
+   28
+  ],
+  [
+   445,
+   0,
+   951,
+   28
+  ]
+ ],
+ "row_words": [
+  "I wanted to update you on our outreach efforts",
+  "to media outlets in PNG, Solomons and Vanuatu since"
+ ]
+}

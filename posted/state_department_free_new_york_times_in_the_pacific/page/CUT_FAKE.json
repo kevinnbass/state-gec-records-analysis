@@ -1,0 +1,35 @@
+{
+ "sha256": "aa80edfcfb7a7eb76f1d0fc50b4250c83b35b1db613a4d95a1935bca3f7883e3",
+ "document": "The White House, remarks by President Trump in the press briefing of September 27, 2020, as a browser showed the page on December 22, 2026",
+ "box": [
+  2505,
+  104,
+  3780,
+  288
+ ],
+ "words": "It’s totally fake news.",
+ "marked_words": "It’s totally fake news.",
+ "marks": [
+  [
+   16,
+   27,
+   1263,
+   185
+  ]
+ ],
+ "address": "https://trumpwhitehouse.archives.gov/briefings-statements/remarks-president-trump-press-briefing-september-27-2020/",
+ "page_sha256": "f4c9efafe672876fb387e6fa28c12701d9bf16007b7be09bdb4382144ed6c463",
+ "how": "A part of the page as a browser showed it, eight times enlarged, dot by dot, nothing set anew.",
+ "rows": [
+  [
+   0,
+   0,
+   1275,
+   184
+  ]
+ ],
+ "row_words": [
+  "It’s totally fake news."
+ ],
+ "picture_sha256": "a1fd422f481a04174033bd848a42d81bc53e862db696015cbfc10cdd3743f37b"
+}

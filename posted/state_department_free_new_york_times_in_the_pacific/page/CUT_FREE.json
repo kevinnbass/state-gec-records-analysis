@@ -1,0 +1,35 @@
+{
+ "sha256": "a001e403daf90cd00eec800c0f020b6de29c9b04e693885d9d957c50138bf3d1",
+ "document": "State Department, U.S. Engagement in the Pacific Islands: 2020 Pacific Pledge, October 1, 2020, the saved page",
+ "box": [
+  5997,
+  80,
+  15641,
+  216
+ ],
+ "words": "by giving media outlets in the Pacific Islands the ability to publish Associated Press (AP) content in English and New York Times (NYT) reporting in English and Mandarin free of charge.",
+ "marked_words": "",
+ "marks": [],
+ "address": "https://2017-2021.state.gov/u-s-engagement-in-the-pacific-islands-2020-pacific-pledge/",
+ "page_sha256": "14f46c07db26be752b5fdce1d3145e0cb02585458179e7d7858966eacc525395",
+ "how": "A part of the page as a browser showed it, eight times enlarged, dot by dot, nothing set anew. Shown from the saved bytes of the page without any network, so in the browser's plain letters and not in the site's own. The bold words are bold on the page.",
+ "rows": [
+  [
+   0,
+   0,
+   4597,
+   136
+  ],
+  [
+   4597,
+   0,
+   9644,
+   136
+  ]
+ ],
+ "row_words": [
+  "by giving media outlets in the Pacific Islands the ability to publish Associated Press (AP)",
+  "content in English and New York Times (NYT) reporting in English and Mandarin free of charge."
+ ],
+ "picture_sha256": "f05e039311cde57f0057012f9f1948221717c8388982325dac9fae8e8b5088c0"
+}

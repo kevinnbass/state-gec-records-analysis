@@ -1,0 +1,156 @@
+{
+ "id": 102954696,
+ "generated_unique_award_id": "ASST_NON_SFJ60019GR0010_019",
+ "fain": "SFJ60019GR0010",
+ "uri": null,
+ "category": "grant",
+ "type": "04",
+ "type_description": "PROJECT GRANT (B)",
+ "description": "PROVIDE AP ASIA AND AP TOP NEWS TO NEWS OUTLETS IN UP TO 13 PACIFIC ISLAND NATIONS OR TERRITORIES.",
+ "subaward_count": 0,
+ "total_subaward_amount": null,
+ "total_subsidy_cost": 0.0,
+ "total_loan_value": 0.0,
+ "total_obligation": 72000.0,
+ "date_signed": "2019-04-02",
+ "base_and_all_options": null,
+ "base_exercised_options": null,
+ "non_federal_funding": null,
+ "total_funding": 72000.0,
+ "total_account_outlay": 0,
+ "total_account_obligation": 0,
+ "account_outlays_by_defc": [],
+ "account_obligations_by_defc": [],
+ "record_type": 2,
+ "cfda_info": [
+  {
+   "applicant_eligibility": "See specific announcement in www.grants.gov.",
+   "beneficiary_eligibility": "Local organizations, See specific announcement in www.grants.gov.\r\nCitizens throughout the world as determined by post.",
+   "cfda_federal_agency": "OFFICE OF THE UNDER SECRETARY FOR PUBLIC DIPLOMACY AND PUBLIC AFFAIRS, STATE, DEPARTMENT OF",
+   "cfda_number": "19.040",
+   "cfda_objectives": "To support the achievement of U.S. foreign policy goals and objectives, advance national interests, and enhance national security by informing and influencing foreign publics and by expanding and strengthening the relationship between the people and government of the United States and citizens of the rest of the world.",
+   "cfda_obligations": "(Project Grants) FY 22 FY 23 Estimate Not Available  FY 24 Estimate Not Available  FY 21$128,999,999.00; FY 20$129,979,440.00; FY 18$129,428,262.00; FY 19 est $34,549,598.00; FY 17 FY 16 - Public Diplomacy funds are for use by Embassies worldwide",
+   "cfda_popular_name": "Public Diplomacy Programs",
+   "cfda_title": "Public Diplomacy Programs",
+   "cfda_website": "Not Applicable",
+   "federal_action_obligation_amount": 72000.0,
+   "non_federal_funding_amount": 0.0,
+   "sam_website": "https://sam.gov/fal/b46f108001414cec8b6d67f7f80013bf/view",
+   "total_funding_amount": 72000.0
+  }
+ ],
+ "transaction_obligated_amount": null,
+ "funding_agency": {
+  "id": 315,
+  "has_agency_page": true,
+  "toptier_agency": {
+   "name": "Department of State",
+   "code": "019",
+   "abbreviation": "DOS",
+   "slug": "department-of-state"
+  },
+  "subtier_agency": {
+   "name": "Department of State",
+   "code": "1900",
+   "abbreviation": "DOS"
+  },
+  "office_agency_name": "BUREAU OF INTERNATIONAL INFORMATION"
+ },
+ "awarding_agency": {
+  "id": 315,
+  "has_agency_page": true,
+  "toptier_agency": {
+   "name": "Department of State",
+   "code": "019",
+   "abbreviation": "DOS",
+   "slug": "department-of-state"
+  },
+  "subtier_agency": {
+   "name": "Department of State",
+   "code": "1900",
+   "abbreviation": "DOS"
+  },
+  "office_agency_name": "U.S. EMBASSY SUVA"
+ },
+ "period_of_performance": {
+  "start_date": "2019-04-02",
+  "end_date": "2020-06-30",
+  "last_modified_date": "2019-04-19"
+ },
+ "recipient": {
+  "recipient_hash": "7d4ac83c-018d-ab86-fbae-b9d399f8a4c2-C",
+  "recipient_name": "THE ASSOCIATED PRESS",
+  "recipient_uei": "HLMNWNLKY2J6",
+  "recipient_unique_id": "006980395",
+  "parent_recipient_hash": "7d4ac83c-018d-ab86-fbae-b9d399f8a4c2-P",
+  "parent_recipient_name": "THE ASSOCIATED PRESS",
+  "parent_recipient_uei": "HLMNWNLKY2J6",
+  "parent_recipient_unique_id": "006980395",
+  "business_categories": [
+   "Nonprofit Organization"
+  ],
+  "location": {
+   "location_country_code": "USA",
+   "country_name": "UNITED STATES",
+   "state_code": "NY",
+   "state_name": "NEW YORK",
+   "city_name": "NEW YORK",
+   "county_code": "061",
+   "county_name": "NEW YORK",
+   "address_line1": "ATTN. EDNA MUSTAFA 200 LIBERTY STREET",
+   "address_line2": null,
+   "address_line3": null,
+   "congressional_code": "10",
+   "zip4": "1003",
+   "zip5": "10281",
+   "foreign_postal_code": null,
+   "foreign_province": null
+  }
+ },
+ "executive_details": {
+  "officers": [
+   {
+    "name": null,
+    "amount": null
+   },
+   {
+    "name": null,
+    "amount": null
+   },
+   {
+    "name": null,
+    "amount": null
+   },
+   {
+    "name": null,
+    "amount": null
+   },
+   {
+    "name": null,
+    "amount": null
+   }
+  ]
+ },
+ "place_of_performance": {
+  "location_country_code": "FJI",
+  "country_name": "FIJI",
+  "county_code": null,
+  "county_name": null,
+  "city_name": null,
+  "state_code": null,
+  "state_name": null,
+  "congressional_code": null,
+  "zip4": null,
+  "zip5": null,
+  "address_line1": null,
+  "address_line2": null,
+  "address_line3": null,
+  "foreign_province": "//FJI",
+  "foreign_postal_code": null
+ },
+ "total_outlay": null,
+ "funding_opportunity": {
+  "number": null,
+  "goals": null
+ }
+}
