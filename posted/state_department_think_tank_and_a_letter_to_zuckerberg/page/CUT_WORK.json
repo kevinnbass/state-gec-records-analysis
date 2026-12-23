@@ -1,0 +1,45 @@
+{
+ "sha256": "8796b60fe57a17b2219b026982fc628f61a103c731cd99160753d4e599612704",
+ "document": "State Department records released by Senator Rand Paul, State1_Part_02_pp_00461-00920.pdf, page 373 of the PDF",
+ "box": [
+  147,
+  706,
+  1125,
+  761
+ ],
+ "page": 373,
+ "words": "Our work with GLOBSEC contributed to the work cited by Congress in this letter.",
+ "marked_words": "",
+ "marks": [],
+ "address": "https://www.paul.senate.gov/wp-content/uploads/2026/12/State1_Part_02_pp_00461-00920.pdf",
+ "page_sha256": "0069aae7ce547bc10ac578617fdb326f63dbc253938670fe83dd975d3a4e6b5b",
+ "how": "The page is a picture inside the PDF, 1275 by 1650 dots. This is a part of that picture, dot by dot, nothing set anew.",
+ "rows": [
+  [
+   837,
+   0,
+   978,
+   27
+  ],
+  [
+   0,
+   28,
+   320,
+   55
+  ],
+  [
+   320,
+   28,
+   613,
+   55
+  ]
+ ],
+ "row_words": [
+  "Our work with",
+  "GLOBSEC contributed to the work",
+  "cited by Congress in this letter."
+ ],
+ "beside": [
+  1
+ ]
+}

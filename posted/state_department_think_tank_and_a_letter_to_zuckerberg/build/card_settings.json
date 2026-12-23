@@ -1,0 +1,62 @@
+{
+ "card": {
+  "title": [
+   "Five members of Congress",
+   "wrote to Mark Zuckerberg"
+  ],
+  "under": "A State Department email on that letter, June 7, 2022",
+  "foot": [
+   "The letter, on pro-Russian posts in Slovakia, does not say who funds GLOBSEC.",
+   "The two GLOBSEC reports it cites were supported by the National Endowment",
+   "for Democracy. The names of the two writers are blanked in the release."
+  ],
+  "foot_size": 74
+ },
+ "picture": {
+  "kind": "papers",
+  "table": "quotations",
+  "tables": [
+   "quotations"
+  ],
+  "words": "words",
+  "high": 3600,
+  "blocks": [
+   {
+    "bare": true,
+    "scale": 5.9,
+    "cuts": [
+     "CUT_HINT"
+    ]
+   },
+   {
+    "label": "The email it answers, on the think tank that the letter cites",
+    "size": 84,
+    "scale": 4.9,
+    "cuts": [
+     "CUT_WORK"
+    ]
+   },
+   {
+    "label": "State Department awards to that think tank, 2018 and 2021",
+    "size": 84,
+    "scale": 1,
+    "scales": {
+     "CUT_NAME_1": 5.4,
+     "CUT_NAME_2": 5.4,
+     "CUT_SUM_1": 8.2,
+     "CUT_SUM_2": 8.2
+    },
+    "cuts": [
+     "CUT_NAME_1",
+     "CUT_SUM_1",
+     "CUT_NAME_2",
+     "CUT_SUM_2"
+    ],
+    "beside": [
+     "CUT_SUM_1",
+     "CUT_SUM_2"
+    ]
+   }
+  ]
+ }
+}

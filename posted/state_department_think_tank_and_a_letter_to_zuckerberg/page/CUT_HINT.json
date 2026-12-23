@@ -1,0 +1,66 @@
+{
+ "sha256": "ae61ab50f5e41e0d161115bca389f6f2da20d824e3a9b3660f39b46894f3e525",
+ "document": "State Department records released by Senator Rand Paul, State1_Part_02_pp_00461-00920.pdf, page 373 of the PDF",
+ "box": [
+  146,
+  327,
+  1112,
+  416
+ ],
+ "page": 373,
+ "words": "We decided to raise it with Meta two weeks ago to both give them a heads up and to sort of imply that “we are aware of this letter...hint hint.”",
+ "marked_words": "“we are aware of this letter...hint hint.”",
+ "marks": [
+  [
+   49,
+   61,
+   454,
+   89
+  ]
+ ],
+ "address": "https://www.paul.senate.gov/wp-content/uploads/2026/12/State1_Part_02_pp_00461-00920.pdf",
+ "page_sha256": "0069aae7ce547bc10ac578617fdb326f63dbc253938670fe83dd975d3a4e6b5b",
+ "how": "The page is a picture inside the PDF, 1275 by 1650 dots. This is a part of that picture, dot by dot, nothing set anew.",
+ "rows": [
+  [
+   893,
+   0,
+   935,
+   28
+  ],
+  [
+   0,
+   31,
+   299,
+   59
+  ],
+  [
+   299,
+   31,
+   643,
+   59
+  ],
+  [
+   643,
+   31,
+   966,
+   59
+  ],
+  [
+   0,
+   61,
+   456,
+   89
+  ]
+ ],
+ "row_words": [
+  "We",
+  "decided to raise it with Meta",
+  "two weeks ago to both give them",
+  "a heads up and to sort of imply",
+  "that “we are aware of this letter...hint hint.”"
+ ],
+ "beside": [
+  1
+ ]
+}

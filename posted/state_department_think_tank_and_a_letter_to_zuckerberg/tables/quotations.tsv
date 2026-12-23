@@ -1,0 +1,13 @@
+id	source_id	file	page	words	where_used
+Q01	S1	State1_Part_02_pp_00461-00920.pdf	373	We decided to raise it with Meta two weeks ago to both give them a heads up and to sort of imply that "we are aware of this letter...hint hint."	post, card, page
+Q02	S1	State1_Part_02_pp_00461-00920.pdf	373	Looks like our work with GLOBSEC and the trickle-down effects of RSP Slovakia is paying off!	post, page
+Q03	S1	State1_Part_02_pp_00461-00920.pdf	373	Our work with GLOBSEC contributed to the work cited by Congress in this letter.	post, card, page
+Q04	S1	State1_Part_02_pp_00461-00920.pdf	374	The constant pressure and calls for addressing the strong impact of disinformation on the public sphere even in such a small country as Slovakia can bear fruits.	page
+Q05	S2	State3_Part_17_pp_07055-07494.pdf	231	$1,999,381.36 USD	card, page, read on the picture
+Q06	S2	State3_Part_17_pp_07055-07494.pdf	206	$749,233.00 USD	card, page, read on the picture
+Q07	S2	State3_Part_17_pp_07055-07494.pdf	236	The Department of State Standard Terms and Conditions for Federal Awards requires that materials produced under a federal award be marked appropriately to acknowledge the support of the U.S. Department of State. However, the Department of State has determined that for the purposes of this award, the Recipient is not required to publicly display Department of State and/or U.S. government branding and marking for materials produced under this award, nor insert the disclaimers required in the Standard Terms and Conditions.	post, page, read on the picture
+Q08	S2	State3_Part_17_pp_07055-07494.pdf	206	This project aims to increase the resilience of Slovak society against state-sponsored disinformation and influence operation campaigns	page, read on the picture
+Q09	S2	State3_Part_17_pp_07055-07494.pdf	231	Provide decision makers and others with overview of networks, tools and techniques used by Region Four information actors	page, read on the picture
+Q10	S3	State2_Part_15_pp_06250-06695.pdf	142	That is why we provide grants to civil society organizations, like Slovakia's GLOBSEC think tank, to enable them to work on issues that they are experts in.	page
+Q11	S2	State3_Part_17_pp_07055-07494.pdf	231	1. Recipient Name GLOBSEC	card, read on the picture
+Q12	S2	State3_Part_17_pp_07055-07494.pdf	206	1. Recipient Name GLOBSEC	card, read on the picture

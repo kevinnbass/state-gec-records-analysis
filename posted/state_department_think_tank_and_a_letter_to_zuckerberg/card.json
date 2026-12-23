@@ -1,0 +1,363 @@
+{
+ "card": {
+  "blocks": [
+   {
+    "bare": true,
+    "beside": [],
+    "big": "",
+    "cuts": [
+     {
+      "beside": [
+       1
+      ],
+      "cut": "CUT_HINT",
+      "ground": null,
+      "marks": [
+       [
+        49,
+        61,
+        454,
+        89
+       ]
+      ],
+      "pieces": [
+       [
+        893,
+        0,
+        935,
+        28
+       ],
+       [
+        0,
+        31,
+        299,
+        59
+       ],
+       [
+        299,
+        31,
+        643,
+        59
+       ],
+       [
+        643,
+        31,
+        966,
+        59
+       ],
+       [
+        0,
+        61,
+        456,
+        89
+       ]
+      ],
+      "says": "We decided to raise it with Meta two weeks ago to both give them a heads up and to sort of imply that “we are aware of this letter...hint hint.”",
+      "source": ""
+     }
+    ],
+    "label": "",
+    "own": {},
+    "scale": 5.9,
+    "size": 84,
+    "then": []
+   },
+   {
+    "bare": false,
+    "beside": [],
+    "big": "",
+    "cuts": [
+     {
+      "beside": [
+       1
+      ],
+      "cut": "CUT_WORK",
+      "ground": null,
+      "marks": [],
+      "pieces": [
+       [
+        837,
+        0,
+        978,
+        27
+       ],
+       [
+        0,
+        28,
+        320,
+        55
+       ],
+       [
+        320,
+        28,
+        613,
+        55
+       ]
+      ],
+      "says": "Our work with GLOBSEC contributed to the work cited by Congress in this letter.",
+      "source": ""
+     }
+    ],
+    "label": "The email it answers, on the think tank that the letter cites",
+    "own": {},
+    "scale": 4.9,
+    "size": 84,
+    "then": []
+   },
+   {
+    "bare": false,
+    "beside": [
+     "CUT_SUM_1",
+     "CUT_SUM_2"
+    ],
+    "big": "",
+    "cuts": [
+     {
+      "beside": [],
+      "cut": "CUT_NAME_1",
+      "ground": null,
+      "marks": [],
+      "pieces": [],
+      "says": "1. Recipient Name GLOBSEC",
+      "source": ""
+     },
+     {
+      "beside": [],
+      "cut": "CUT_SUM_1",
+      "ground": null,
+      "marks": [],
+      "pieces": [],
+      "says": "$1,999,381.36 USD",
+      "source": ""
+     },
+     {
+      "beside": [],
+      "cut": "CUT_NAME_2",
+      "ground": null,
+      "marks": [],
+      "pieces": [],
+      "says": "1. Recipient Name GLOBSEC",
+      "source": ""
+     },
+     {
+      "beside": [],
+      "cut": "CUT_SUM_2",
+      "ground": null,
+      "marks": [],
+      "pieces": [],
+      "says": "$749,233.00 USD",
+      "source": ""
+     }
+    ],
+    "label": "State Department awards to that think tank, 2018 and 2021",
+    "own": {
+     "CUT_NAME_1": 5.4,
+     "CUT_NAME_2": 5.4,
+     "CUT_SUM_1": 8.2,
+     "CUT_SUM_2": 8.2
+    },
+    "scale": 1,
+    "size": 84,
+    "then": []
+   }
+  ],
+  "foot": [
+   "The letter, on pro-Russian posts in Slovakia, does not say who funds GLOBSEC.",
+   "The two GLOBSEC reports it cites were supported by the National Endowment",
+   "for Democracy. The names of the two writers are blanked in the release."
+  ],
+  "foot_size": 74,
+  "high": 3600,
+  "kind": "papers",
+  "title": [
+   "Five members of Congress",
+   "wrote to Mark Zuckerberg"
+  ],
+  "under": "A State Department email on that letter, June 7, 2022"
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    1860,
+    259
+   ],
+   "text": "Five members of Congress"
+  },
+  {
+   "box": [
+    130,
+    293,
+    1812,
+    426
+   ],
+   "text": "wrote to Mark Zuckerberg"
+  },
+  {
+   "box": [
+    130,
+    474,
+    2510,
+    572
+   ],
+   "text": "A State Department email on that letter, June 7, 2022"
+  },
+  {
+   "box": [
+    130,
+    3416,
+    2422,
+    3485
+   ],
+   "text": "for Democracy. The names of the two writers are blanked in the release."
+  },
+  {
+   "box": [
+    130,
+    3320,
+    2649,
+    3390
+   ],
+   "text": "The two GLOBSEC reports it cites were supported by the National Endowment"
+  },
+  {
+   "box": [
+    130,
+    3224,
+    2674,
+    3294
+   ],
+   "text": "The letter, on pro-Russian posts in Slovakia, does not say who funds GLOBSEC."
+  },
+  {
+   "box": [
+    130,
+    1775,
+    2359,
+    1850
+   ],
+   "text": "The email it answers, on the think tank that the letter cites"
+  },
+  {
+   "box": [
+    130,
+    2466,
+    2404,
+    2545
+   ],
+   "text": "State Department awards to that think tank, 2018 and 2021"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    679,
+    443,
+    882
+   ],
+   "name": "CUT_HINT"
+  },
+  {
+   "box": [
+    466,
+    679,
+    2285,
+    882
+   ],
+   "name": "CUT_HINT"
+  },
+  {
+   "box": [
+    130,
+    905,
+    2213,
+    1108
+   ],
+   "name": "CUT_HINT"
+  },
+  {
+   "box": [
+    130,
+    1131,
+    2090,
+    1334
+   ],
+   "name": "CUT_HINT"
+  },
+  {
+   "box": [
+    130,
+    1357,
+    2869,
+    1560
+   ],
+   "name": "CUT_HINT"
+  },
+  {
+   "box": [
+    130,
+    1886,
+    888,
+    2057
+   ],
+   "name": "CUT_WORK"
+  },
+  {
+   "box": [
+    911,
+    1886,
+    2546,
+    2057
+   ],
+   "name": "CUT_WORK"
+  },
+  {
+   "box": [
+    130,
+    2080,
+    1633,
+    2251
+   ],
+   "name": "CUT_WORK"
+  },
+  {
+   "box": [
+    130,
+    2581,
+    1023,
+    2793
+   ],
+   "name": "CUT_NAME_1"
+  },
+  {
+   "box": [
+    1046,
+    2601,
+    2144,
+    2772
+   ],
+   "name": "CUT_SUM_1"
+  },
+  {
+   "box": [
+    130,
+    2816,
+    1023,
+    3028
+   ],
+   "name": "CUT_NAME_2"
+  },
+  {
+   "box": [
+    1046,
+    2836,
+    2037,
+    3007
+   ],
+   "name": "CUT_SUM_2"
+  }
+ ],
+ "size": 1
+}
