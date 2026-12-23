@@ -1,0 +1,10 @@
+id	source_id	page	words	where_used
+X01	S5	9	This [article] was funded [in part] by a grant from the United States Department of State.	post, page
+X02	S5	9	Any publications or articles resulting from the award must acknowledge the support of the Department of State	page
+X03	S5	10	Exemptions from this requirement may be allowable but must be agreed to in writing by the Grants Officer.	page
+X04	S5	10	Sub non-Federal entities and subsequent tier sub-award agreements are subject to the marking requirements	page
+X05	S6	-	US Global Engagement Centre	post, page
+X06	S6	-	Find the password to earn 100 coins.	post, page, read on the picture
+X07	S6	-	The password is the missing word: Get ********** when it's your turn.	post, page, read on the picture
+X09	S6	-	Watch the video on Youtube - How the Covid-19 virus is transmitted.	post, page, read on the picture
+X08	S7	-	the US-Africa Tech Challenge is sponsored by the US State Department's Global Engagement Center (GEC)	page

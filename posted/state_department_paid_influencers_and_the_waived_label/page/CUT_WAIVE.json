@@ -1,0 +1,55 @@
+{
+ "sha256": "0ddae30afbd24d26e2324a57df132df11912ca54e405fec9cb25c295120476ff",
+ "document": "State Department records released by Senator Rand Paul, State3_Part_17_pp_07055-07494.pdf, page 323 of the PDF",
+ "box": [
+  98,
+  1098,
+  1012,
+  1153
+ ],
+ "page": 323,
+ "words": "the Recipient is not required to publicly display Department of State and/or U.S. government branding and marking",
+ "marked_words": "is not required to publicly display",
+ "marks": [
+  [
+   632,
+   1,
+   893,
+   25
+  ],
+  [
+   2,
+   28,
+   82,
+   53
+  ]
+ ],
+ "address": "https://www.paul.senate.gov/wp-content/uploads/2026/12/State3_Part_17_pp_07055-07494.pdf",
+ "page_sha256": "0c2701ae53840c9a67821943b8185a183e85ce2c06959d6f086c3e4e3085faf5",
+ "how": "The page is a picture inside the PDF, 1240 by 1654 dots. This is a part of that picture, dot by dot, nothing set anew.",
+ "rows": [
+  [
+   488,
+   0,
+   895,
+   28
+  ],
+  [
+   2,
+   27,
+   295,
+   55
+  ],
+  [
+   295,
+   27,
+   779,
+   55
+  ]
+ ],
+ "row_words": [
+  "the Recipient is not required to publicly",
+  "display Department of State",
+  "and/or U.S. government branding and marking"
+ ]
+}

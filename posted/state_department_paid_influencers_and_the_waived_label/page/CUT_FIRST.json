@@ -1,0 +1,38 @@
+{
+ "sha256": "aa9400b1cdc59c85d33a3a43202b8cc06c900324e673600607f67f6275a30360",
+ "document": "State Department records released by Senator Rand Paul, State3_Part_17_pp_07055-07494.pdf, page 323 of the PDF",
+ "box": [
+  98,
+  1070,
+  1012,
+  1126
+ ],
+ "page": 323,
+ "words": "However, the Department of State has determined that for the purposes of this award,",
+ "marked_words": "",
+ "marks": [],
+ "address": "https://www.paul.senate.gov/wp-content/uploads/2026/12/State3_Part_17_pp_07055-07494.pdf",
+ "page_sha256": "0c2701ae53840c9a67821943b8185a183e85ce2c06959d6f086c3e4e3085faf5",
+ "how": "The page is a picture inside the PDF, 1240 by 1654 dots. This is a part of that picture, dot by dot, nothing set anew.",
+ "rows": [
+  [
+   462,
+   0,
+   863,
+   28
+  ],
+  [
+   2,
+   28,
+   488,
+   56
+  ]
+ ],
+ "row_words": [
+  "However, the Department of State has",
+  "determined that for the purposes of this award,"
+ ],
+ "beside": [
+  1
+ ]
+}

@@ -1,0 +1,481 @@
+{
+ "card": {
+  "blocks": [
+   {
+    "bare": false,
+    "beside": [],
+    "big": "",
+    "cuts": [
+     {
+      "beside": [],
+      "cut": "CUT_ASK",
+      "ground": null,
+      "marks": [
+       [
+        1449,
+        224,
+        2762,
+        393
+       ]
+      ],
+      "pieces": [
+       [
+        3399,
+        48,
+        5510,
+        208
+       ],
+       [
+        47,
+        227,
+        1939,
+        387
+       ],
+       [
+        1943,
+        227,
+        4174,
+        387
+       ]
+      ],
+      "says": "Do these financial ties change at all YouTube’s approach to labeling their accounts as state-backed media?",
+      "source": ""
+     }
+    ],
+    "label": "Paid by Beijing: the State Department asks YouTube",
+    "own": {},
+    "scale": 1.0,
+    "size": 84,
+    "then": []
+   },
+   {
+    "bare": false,
+    "beside": [],
+    "big": "",
+    "cuts": [
+     {
+      "beside": [
+       1
+      ],
+      "cut": "CUT_FIRST",
+      "ground": null,
+      "marks": [],
+      "pieces": [
+       [
+        462,
+        0,
+        863,
+        28
+       ],
+       [
+        2,
+        28,
+        488,
+        56
+       ]
+      ],
+      "says": "However, the Department of State has determined that for the purposes of this award,",
+      "source": ""
+     },
+     {
+      "beside": [],
+      "cut": "CUT_WAIVE",
+      "ground": null,
+      "marks": [
+       [
+        632,
+        1,
+        893,
+        25
+       ],
+       [
+        2,
+        28,
+        82,
+        53
+       ]
+      ],
+      "pieces": [
+       [
+        488,
+        0,
+        895,
+        28
+       ],
+       [
+        2,
+        27,
+        295,
+        55
+       ],
+       [
+        295,
+        27,
+        779,
+        55
+       ]
+      ],
+      "says": "the Recipient is not required to publicly display Department of State and/or U.S. government branding and marking",
+      "source": ""
+     }
+    ],
+    "label": "With State Department money: the agreement says",
+    "own": {
+     "CUT_FIRST": 2.9,
+     "CUT_WAIVE": 5.2
+    },
+    "scale": 1,
+    "size": 84,
+    "then": []
+   }
+  ],
+  "foot": [
+   "The question of December 15, 2021, and all 19 agreements are of the department’s",
+   "Global Engagement Center. The agreement above is of 2018 and was replaced in",
+   "2020. Only these two speak of paying influencers, all abroad.",
+   "Not required is no order to hide. No page says whether they told their followers."
+  ],
+  "foot_size": 74,
+  "high": 3600,
+  "kind": "papers",
+  "squares": {
+   "all": 19,
+   "filled": 17,
+   "said": "17 of the 19 agreements in the release waive the label"
+  },
+  "title": [
+   "Do influencers paid by a",
+   "government need a label?"
+  ],
+  "under": ""
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    1672,
+    257
+   ],
+   "text": "Do influencers paid by a"
+  },
+  {
+   "box": [
+    130,
+    291,
+    1795,
+    425
+   ],
+   "text": "government need a label?"
+  },
+  {
+   "box": [
+    130,
+    3415,
+    2652,
+    3485
+   ],
+   "text": "Not required is no order to hide. No page says whether they told their followers."
+  },
+  {
+   "box": [
+    130,
+    3318,
+    2079,
+    3389
+   ],
+   "text": "2020. Only these two speak of paying influencers, all abroad."
+  },
+  {
+   "box": [
+    130,
+    3221,
+    2721,
+    3292
+   ],
+   "text": "Global Engagement Center. The agreement above is of 2018 and was replaced in"
+  },
+  {
+   "box": [
+    130,
+    3124,
+    2758,
+    3195
+   ],
+   "text": "The question of December 15, 2021, and all 19 agreements are of the department’s"
+  },
+  {
+   "box": [
+    130,
+    2771,
+    2362,
+    2860
+   ],
+   "text": "17 of the 19 agreements in the release waive the label"
+  },
+  {
+   "box": [
+    130,
+    619,
+    2123,
+    699
+   ],
+   "text": "Paid by Beijing: the State Department asks YouTube"
+  },
+  {
+   "box": [
+    130,
+    1699,
+    2116,
+    1779
+   ],
+   "text": "With State Department money: the agreement says"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    2900,
+    238,
+    3008
+   ],
+   "name": "a square"
+  },
+  {
+   "box": [
+    276,
+    2900,
+    384,
+    3008
+   ],
+   "name": "a square"
+  },
+  {
+   "box": [
+    422,
+    2900,
+    530,
+    3008
+   ],
+   "name": "a square"
+  },
+  {
+   "box": [
+    569,
+    2900,
+    677,
+    3008
+   ],
+   "name": "a square"
+  },
+  {
+   "box": [
+    715,
+    2900,
+    823,
+    3008
+   ],
+   "name": "a square"
+  },
+  {
+   "box": [
+    861,
+    2900,
+    969,
+    3008
+   ],
+   "name": "a square"
+  },
+  {
+   "box": [
+    1007,
+    2900,
+    1115,
+    3008
+   ],
+   "name": "a square"
+  },
+  {
+   "box": [
+    1154,
+    2900,
+    1262,
+    3008
+   ],
+   "name": "a square"
+  },
+  {
+   "box": [
+    1300,
+    2900,
+    1408,
+    3008
+   ],
+   "name": "a square"
+  },
+  {
+   "box": [
+    1446,
+    2900,
+    1554,
+    3008
+   ],
+   "name": "a square"
+  },
+  {
+   "box": [
+    1592,
+    2900,
+    1700,
+    3008
+   ],
+   "name": "a square"
+  },
+  {
+   "box": [
+    1738,
+    2900,
+    1846,
+    3008
+   ],
+   "name": "a square"
+  },
+  {
+   "box": [
+    1885,
+    2900,
+    1993,
+    3008
+   ],
+   "name": "a square"
+  },
+  {
+   "box": [
+    2031,
+    2900,
+    2139,
+    3008
+   ],
+   "name": "a square"
+  },
+  {
+   "box": [
+    2177,
+    2900,
+    2285,
+    3008
+   ],
+   "name": "a square"
+  },
+  {
+   "box": [
+    2323,
+    2900,
+    2431,
+    3008
+   ],
+   "name": "a square"
+  },
+  {
+   "box": [
+    2470,
+    2900,
+    2578,
+    3008
+   ],
+   "name": "a square"
+  },
+  {
+   "box": [
+    2616,
+    2900,
+    2724,
+    3008
+   ],
+   "name": "a square"
+  },
+  {
+   "box": [
+    2762,
+    2900,
+    2870,
+    3008
+   ],
+   "name": "a square"
+  },
+  {
+   "box": [
+    130,
+    735,
+    2308,
+    934
+   ],
+   "name": "CUT_ASK"
+  },
+  {
+   "box": [
+    130,
+    957,
+    2089,
+    1156
+   ],
+   "name": "CUT_ASK"
+  },
+  {
+   "box": [
+    130,
+    1179,
+    2428,
+    1378
+   ],
+   "name": "CUT_ASK"
+  },
+  {
+   "box": [
+    130,
+    1815,
+    1360,
+    1935
+   ],
+   "name": "CUT_FIRST"
+  },
+  {
+   "box": [
+    1383,
+    1815,
+    2859,
+    1935
+   ],
+   "name": "CUT_FIRST"
+  },
+  {
+   "box": [
+    130,
+    1958,
+    2313,
+    2143
+   ],
+   "name": "CUT_WAIVE"
+  },
+  {
+   "box": [
+    130,
+    2166,
+    1721,
+    2351
+   ],
+   "name": "CUT_WAIVE"
+  },
+  {
+   "box": [
+    130,
+    2374,
+    2714,
+    2559
+   ],
+   "name": "CUT_WAIVE"
+  }
+ ],
+ "size": 1
+}

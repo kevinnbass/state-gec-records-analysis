@@ -1,0 +1,50 @@
+{
+ "sha256": "f728dcf7af26682e231958f8274608099180de82d8d86b98984bc81ef353c4fe",
+ "document": "State Department records released by Senator Rand Paul, State2_Part_15, page 162 of the PDF",
+ "box": [
+  703,
+  847,
+  6229,
+  1186
+ ],
+ "pad": 48,
+ "page": 162,
+ "words": "Do these financial ties change at all YouTube’s approach to labeling their accounts as state-backed media?",
+ "marked_words": "labeling their accounts",
+ "marks": [
+  [
+   1449,
+   224,
+   2762,
+   393
+  ]
+ ],
+ "rows": [
+  [
+   3399,
+   48,
+   5510,
+   208
+  ],
+  [
+   47,
+   227,
+   1939,
+   387
+  ],
+  [
+   1943,
+   227,
+   4174,
+   387
+  ]
+ ],
+ "row_words": [
+  "Do these financial ties change at all",
+  "YouTube’s approach to labeling",
+  "their accounts as state-backed media?"
+ ],
+ "address": "https://www.paul.senate.gov/wp-content/uploads/2026/12/State2_Part_15_pp_06250-06695.pdf",
+ "page_sha256": "c560b879bcb598988d7a39dce998aec789d16932dca3d000b508a20aa43c5e3f",
+ "how": "Whole words of page 162, rendered from the PDF at 864 dots an inch, with blank paper above and below, nothing set anew."
+}

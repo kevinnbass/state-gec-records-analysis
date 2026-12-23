@@ -1,0 +1,68 @@
+{
+ "card": {
+  "title": [
+   "Do influencers paid by a",
+   "government need a label?"
+  ],
+  "foot": [
+   "The question of December 15, 2021, and all 19 agreements are of the department’s",
+   "Global Engagement Center. The agreement above is of 2018 and was replaced in",
+   "2020. Only these two speak of paying influencers, all abroad.",
+   "Not required is no order to hide. No page says whether they told their followers."
+  ],
+  "foot_size": 74
+ },
+ "picture": {
+  "kind": "papers",
+  "table": "quotations",
+  "tables": [
+   "quotations",
+   "agreements"
+  ],
+  "words": "words",
+  "high": 3600,
+  "squares": {
+   "table": "agreements",
+   "by": "point_14",
+   "is": "waived",
+   "said": "17 of the 19 agreements in the release waive the label"
+  },
+  "blocks": [
+   {
+    "label": "Paid by Beijing: the State Department asks YouTube",
+    "size": 84,
+    "scale": 1.0,
+    "cuts": [
+     "CUT_ASK"
+    ]
+   },
+   {
+    "label": "With State Department money: the agreement says",
+    "size": 84,
+    "scale": 1,
+    "scales": {
+     "CUT_FIRST": 2.9,
+     "CUT_WAIVE": 5.2
+    },
+    "cuts": [
+     "CUT_FIRST",
+     "CUT_WAIVE"
+    ]
+   }
+  ],
+  "row_of": {
+   "CUT_ASK": [
+    "quotations",
+    "Q27"
+   ],
+   "CUT_FIRST": [
+    "quotations",
+    "Q28"
+   ],
+   "CUT_WAIVE": [
+    "quotations",
+    "Q28"
+   ]
+  }
+ }
+}
