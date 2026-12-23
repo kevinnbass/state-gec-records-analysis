@@ -1,0 +1,39 @@
+{
+ "sha256": "cee65631899ee30070977f1882e5ae8a9f801d9b65da168c0bc03615dbf1ad96",
+ "document": "Hearing of the House Subcommittee on Oversight and Accountability, The Global Engagement Center: Helping or Hurting U.S. Foreign Policy, October 25, 2023, page 31 of the PDF, printed page 27",
+ "box": [
+  1719,
+  3282,
+  5624,
+  3517
+ ],
+ "pad": 34,
+ "page": 31,
+ "words": "nor engage in domestic discussions of United States policy.",
+ "marked_words": "",
+ "marks": [],
+ "rows": [
+  [
+   1601,
+   34,
+   3894,
+   149
+  ],
+  [
+   15,
+   154,
+   1299,
+   269
+  ]
+ ],
+ "row_words": [
+  "nor engage in domestic discussions of",
+  "United States policy."
+ ],
+ "address": "https://www.govinfo.gov/content/pkg/CHRG-118hhrg55694/pdf/CHRG-118hhrg55694.pdf",
+ "page_sha256": "a21e5bb7349fb32917a59dc9835aebd8087b4ff90b52879daf5248de4557868d",
+ "how": "Whole words of page 31, rendered from the PDF at 864 dots an inch, with blank paper above and below, nothing set anew.",
+ "beside": [
+  1
+ ]
+}

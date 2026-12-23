@@ -1,0 +1,61 @@
+{
+ "card": {
+  "title": [
+   "About half the players of this State",
+   "Department game were in America"
+  ],
+  "under": "A game that teaches about disinformation, free on the web",
+  "foot": [
+   "50,000 of more than 95,000 users, from the grantee’s report to that office.",
+   "The rule is from the hearing record of October 25, 2023."
+  ],
+  "foot_size": 74
+ },
+ "picture": {
+  "kind": "papers",
+  "table": "quotations",
+  "tables": [
+   "quotations",
+   "other_papers"
+  ],
+  "words": "words",
+  "high": 3500,
+  "blocks": [
+   {
+    "label": "Players by country, end of September 2021",
+    "size": 84,
+    "scale": 7.6,
+    "cuts": [
+     "CUT_COUNTRY"
+    ]
+   },
+   {
+    "label": "The office behind the game, GEC, told Congress:",
+    "size": 84,
+    "scale": 1,
+    "cuts": [
+     "CUT_RULE",
+     "CUT_REST"
+    ],
+    "scales": {
+     "CUT_RULE": 1.3,
+     "CUT_REST": 0.721
+    }
+   }
+  ],
+  "row_of": {
+   "CUT_COUNTRY": [
+    "quotations",
+    "Q01"
+   ],
+   "CUT_RULE": [
+    "other_papers",
+    "X01"
+   ],
+   "CUT_REST": [
+    "other_papers",
+    "X01"
+   ]
+  }
+ }
+}

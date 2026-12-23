@@ -1,0 +1,32 @@
+id	source_id	file	page	words	where_used
+Q01	S1	State3_Part_01_pp_00001-00441.pdf	290	COUNTRY USERS United States 50K Germany 8.9K United Kingdom 6.3K France 5K Canada 3.8K Netherlands 3K Belgium 2.5K	card, post, page, read on the picture
+Q02	S1	State3_Part_01_pp_00001-00441.pdf	290	over 95,000 users had played the game	card, post, page
+Q03	S1	State3_Part_01_pp_00001-00441.pdf	290	Park implemented two paid Ad campaigns during Q3 on Google and LinkedIn in French and German.	post, page
+Q04	S1	State3_Part_01_pp_00001-00441.pdf	290	19,000 new users during Q3	page
+Q05	S1	State3_Part_01_pp_00001-00441.pdf	284	Grantee: Park Capital Investment Group LLC, dba Park Advisors	card, post, page, read on the picture
+Q06	S2	State2_Part_01_pp_00001-00447.pdf	48	GEC does not address United States domestic audiences, nor engage in domestic discussions of United States policy. Therefore, no activities supported under this scope of work shall be directed toward U.S. persons.	page, the draft of X04
+Q07	S2	State2_Part_01_pp_00001-00447.pdf	61	This includes specific language in all such awards that "no activities supported under this scope of work shall be directed toward U.S. persons."	page, the draft of X05
+Q08	S2	State2_Part_01_pp_00001-00447.pdf	62	The grantees are obligated to provide regular reports detailing their progress and outcomes, which allows the GEC to assess compliance.	page, the draft of X06
+Q09	S2	State2_Part_01_pp_00001-00447.pdf	110	Yes, the peer-reviewed studies, more than 500,000 plays in 18 languages, and enduring popularity and consistent numbers of players repeatedly playing Harmony Square and Cat Park demonstrate that they are successful tools to combat foreign information manipulation and influence.	page, the draft of X07
+Q10	S3	State1_Part_14_pp_05981-06440.pdf	189	There is a bit of a concern about utilizing those tools in a domestic setting as they are intended for a global audience.	post, page
+Q11	S3	State1_Part_14_pp_05981-06440.pdf	189	It would be nice to contribute the cause but know that we've got some red lines to follow.	page
+Q12	S3	State1_Part_14_pp_05981-06440.pdf	189	I will admit I don't know what would make it unsuitable for domestic audiences, but I wonder if it would be possible to make a US oriented version for the prevention resource without too much heartburn (maybe working with DHS?)	page
+Q13	S3	State1_Part_14_pp_05981-06440.pdf	189	Disinformation Governance Board 'paused' after just 3 weeks - The Washington Post	page
+Q14	S3	State1_Part_14_pp_05981-06440.pdf	188	One point though is that Harmony Square was partially funded with DHS funds, so that one seems like an option.	post, page
+Q15	S3	State1_Part_14_pp_05981-06440.pdf	188	Harmony Square is the only tool I've clicked through myself, and I thought it was a useful tool for domestic audiences, so that makes sense.	post, page
+Q16	S3	State1_Part_14_pp_05981-06440.pdf	188	As long as we get some other voices to weigh in (CT/PA and L) that works for me. CT had a program on gender in Kenya in the last administration that got a lot of attention so we just need to CYA as best as we can.	post, page
+Q17	S3	State1_Part_14_pp_05981-06440.pdf	188	Unless others feel strongly, I can pull this off the table. It's probably best to keep things on the down low at the moment.	post, page
+Q18	S3	State1_Part_14_pp_05981-06440.pdf	187	Here's what I am trying to avoid: State Department spending $592,500 to 'explore gender identities of boys and men in Kenya' | Fox News	post, page, read on the picture
+Q19	S3	State1_Part_14_pp_05981-06440.pdf	187	If it was included under the DHS umbrella, would the GEC provenance be explicit?	post, page, read on the picture
+Q20	S3	State1_Part_14_pp_05981-06440.pdf	186	From my side, I am taking off the table the GEC game. Not the right time.	post, page
+Q21	S3	State1_Part_14_pp_05981-06440.pdf	186	We would definitely need to explore with L the legal/authorities aspect even with DHS co-funding, but it is up to you whether to try to include it and when.	page
+Q22	S3	State1_Part_14_pp_05981-06440.pdf	186	the long-awaited DHS Prevention Resource Clearinghouse website	page
+Q23	S3	State1_Part_14_pp_05981-06440.pdf	190	COUNTER TERRORISM GLOBAL ENGAGEMENT CENTER	page
+Q24	S4	State2_Part_03_pp_00895-01341.pdf	288	In addition, participants were asked (at the end of the game) to indicate their age group, gender, education level, country/region of origin, and political ideology.	post, page
+Q25	S4	State2_Part_03_pp_00895-01341.pdf	288	In addition, we excluded participants who are not from the United States.	post, page
+Q26	S4	State2_Part_03_pp_00895-01341.pdf	289	we collected data without feedback between the 1st of October and the 24th of November 2022, and with feedback between the 25th of November 2022 and the 14th of February 2023	post, page, read on the picture
+Q27	S4	State2_Part_03_pp_00895-01341.pdf	256	On this topic, Cambridge is seeking publication of a new paper, which I'm attaching if folks are interested.	page
+Q28	S5	State3_Part_17_pp_07055-07494.pdf	404	The Global Engagement Center's (GEC) mandate is to coordinate, integrate and synchronize U.S. Government public communications to foreign audiences abroad	page, read on the picture
+Q29	S5	State3_Part_17_pp_07055-07494.pdf	403	the Recipient is not required to publicly display Department of State and/or U.S. government branding and marking for materials produced under this award	page, read on the picture
+Q30	S6	State1_Part_08_pp_03221-03680.pdf	117	an online counter disinformation game co-developed by the GEC and the Department of Homeland Security, has drawn over 37,000 players across the globe since the November 6 release	page
+Q31	S7	State2_Part_13_pp_05358-05803.pdf	149	that would educate global internet users about common political disinformation tactics	page

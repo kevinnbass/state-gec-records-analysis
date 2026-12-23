@@ -1,0 +1,24 @@
+{
+ "sha256": "5b008b335dfe6fdf44cb1252038c26cc6f7d0714ddf93c2dcaea0842c30a05ff",
+ "document": "State Department records released by Senator Rand Paul, State3_Part_01_pp_00001-00441.pdf, page 290 of the PDF",
+ "box": [
+  349,
+  50,
+  592,
+  178
+ ],
+ "page": 290,
+ "words": "COUNTRY USERS United States 50K Germany 8.9K United Kingdom 6.3K",
+ "marked_words": "United States 50K",
+ "marks": [
+  [
+   3,
+   34,
+   240,
+   55
+  ]
+ ],
+ "address": "https://www.paul.senate.gov/wp-content/uploads/2026/12/State3_Part_01_pp_00001-00441.pdf",
+ "page_sha256": "3ec743271e88295d64fbe64efe4c77bcba563fe5efbe64f2ea1a85dc1ae0ef6f",
+ "how": "The table is a picture of its own on the page, 594 by 328 dots inside the PDF. This is a part of that picture, dot by dot, nothing set anew."
+}
