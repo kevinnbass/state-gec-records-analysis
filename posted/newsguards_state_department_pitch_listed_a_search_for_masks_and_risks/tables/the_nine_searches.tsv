@@ -1,0 +1,10 @@
+number	search as printed	first word	second word	what the second word is	group	both words in the PJ Media article as saved
+1	“Masks” AND “Carbon Dioxide”	Masks	Carbon Dioxide	a gas	carbon dioxide or oxygen	yes
+2	“Masks” AND “c02 poisoning”	Masks	c02 poisoning	the same gas, typed so on the slide	carbon dioxide or oxygen	no
+3	“Masks” AND “Russell Blaylock”	Masks	Russell Blaylock	a neurosurgeon, quoted in the PJ Media article	a doctor	yes
+4	“Masks” AND “lower oxygen levels”	Masks	lower oxygen levels	low oxygen	carbon dioxide or oxygen	no
+5	“Masks” AND “Risks”	Masks	Risks	an everyday word	an everyday word	yes
+6	“Masks” AND “Hypercapnia”	Masks	Hypercapnia	medical word: too much carbon dioxide in the blood	carbon dioxide or oxygen	yes
+7	“Masks” AND “Hypoxia”	Masks	Hypoxia	medical word: too little oxygen	carbon dioxide or oxygen	yes
+8	“COVID” AND “Hypercapnia”	COVID	Hypercapnia	medical word: too much carbon dioxide in the blood	carbon dioxide or oxygen	yes
+9	“COVID” AND “Hypoxia”	COVID	Hypoxia	medical word: too little oxygen	carbon dioxide or oxygen	yes

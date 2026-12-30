@@ -23,3 +23,4 @@ the repository and its line changes when its picture is posted.
 | `posted/state_department_influence_operation_strategy_for_entertainment/` | 1 | not posted when this line was written (2026-12-22, US Central) |
 | `posted/state_department_free_new_york_times_in_the_pacific/` | 1 | not posted when this line was written (2026-12-22, US Central) |
 | `posted/six_of_eleven_who_picked_a_news_rater_had_state_department_titles/` | 1 | not posted when this line was written (2026-12-30, US Central) |
+| `posted/newsguards_state_department_pitch_listed_a_search_for_masks_and_risks/` | 1 | not posted when this line was written (2026-12-30, US Central) |

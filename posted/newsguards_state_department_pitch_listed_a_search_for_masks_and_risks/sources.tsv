@@ -1,0 +1,27 @@
+file	what it is	address	sha256
+315_306.txt	words of PDF page 306 of the released State Department file, machine transcription	https://www.paul.senate.gov/wp-content/uploads/2026/12/State3_Part_15_pp_06175-06614.pdf	3b6951d2f95716790aab57c4eb3167a768a9a8d5a75ca08ec892ee5027244cb0
+315_362.txt	words of PDF page 362 of the released State Department file, machine transcription	https://www.paul.senate.gov/wp-content/uploads/2026/12/State3_Part_15_pp_06175-06614.pdf	aa5c68854f9daeba3dd35e673d58f45f02d6b18be072de29f29907ceee3654db
+315_366.txt	words of PDF page 366 of the released State Department file, machine transcription	https://www.paul.senate.gov/wp-content/uploads/2026/12/State3_Part_15_pp_06175-06614.pdf	821903922018a6e70955a6763b3e5c514ebcef69b4f5fa84f089a3f5881c1756
+315_368.txt	words of PDF page 368 of the released State Department file, machine transcription	https://www.paul.senate.gov/wp-content/uploads/2026/12/State3_Part_15_pp_06175-06614.pdf	27e2e2e23c5689bc47b79b90ff14afccbb8ece7e6b5e7f2b179b4c6e4e83e2ae
+315_369.txt	words of PDF page 369 of the released State Department file, machine transcription	https://www.paul.senate.gov/wp-content/uploads/2026/12/State3_Part_15_pp_06175-06614.pdf	bd3f49fc5132364813442e849115bf0766c82f2ccda10f2e497aaff98f64704f
+315_372.txt	words of PDF page 372 of the released State Department file, machine transcription	https://www.paul.senate.gov/wp-content/uploads/2026/12/State3_Part_15_pp_06175-06614.pdf	13bf94d5b9ab70b6fb67998cf3cbab3fb5f123d806976bf37003eb4328b6339e
+315_377.txt	words of PDF page 377 of the released State Department file, machine transcription	https://www.paul.senate.gov/wp-content/uploads/2026/12/State3_Part_15_pp_06175-06614.pdf	060a53907fe9ce8ce440f9b5a7fab339b20a10ce6fc4e6e5d68a1f144d324dea
+315_378.txt	words of PDF page 378 of the released State Department file, machine transcription	https://www.paul.senate.gov/wp-content/uploads/2026/12/State3_Part_15_pp_06175-06614.pdf	9f8dc5d73f6e66b821001ba2504bc2928620f4fe8633062f87b5cf4385f136d9
+315_379.txt	words of PDF page 379 of the released State Department file, machine transcription	https://www.paul.senate.gov/wp-content/uploads/2026/12/State3_Part_15_pp_06175-06614.pdf	f8f5282e48b516d054e45c7322e52db29c1e96e3806351146cf3d08ba4c9d609
+315_380.txt	words of PDF page 380 of the released State Department file, machine transcription	https://www.paul.senate.gov/wp-content/uploads/2026/12/State3_Part_15_pp_06175-06614.pdf	6ee364928c7863100d1a6d04e0b38f7100fff9aee9d331d1c5fd1fea943266b0
+315_369.png	picture of PDF page 369 of the same file	https://www.paul.senate.gov/wp-content/uploads/2026/12/State3_Part_15_pp_06175-06614.pdf	7c9112363076d7744c01a940b80007c83ccd5209424424c51241741251188704
+315_378.png	picture of PDF page 378 of the same file	https://www.paul.senate.gov/wp-content/uploads/2026/12/State3_Part_15_pp_06175-06614.pdf	0295a6041e45f97e332068a482fb5dfdcaa01ccac5dc909484b38a18dc4c0a6c
+315_379.png	picture of PDF page 379 of the same file	https://www.paul.senate.gov/wp-content/uploads/2026/12/State3_Part_15_pp_06175-06614.pdf	b5ee2d14c7ed58da626f21364c537f9b21c02c0c6441de541861f579f013939a
+pj.txt	PJ Media, the article with its correction, words of the page	https://pjmedia.com/news-and-politics/megan-fox/2020/05/14/neurosurgeon-says-face-masks-pose-serious-risk-to-healthy-people-n392431	6a9222f405ffa65cbdc1e0eead81993e2f125c3dcdbc8a440c336bac6babe1c8
+pj.html	the page as saved	https://pjmedia.com/news-and-politics/megan-fox/2020/05/14/neurosurgeon-says-face-masks-pose-serious-risk-to-healthy-people-n392431	6e38abb90e81b7eb53db93bcb5279913c6680c183717fb593ce22f90d96455b3
+about.txt	PJ Media, About Us, words of the page	https://pjmedia.com/about	c3ade28632c23d21d99f44b22708f6110a4198990405296ccb251dc98b7ba68c
+about.html	the page as saved	https://pjmedia.com/about	e30eb7ce3e6179ecf80e368d010379f5ad6f38ca544d28ef6b1c1a06e932145f
+process.txt	NewsGuard, False Claim Fingerprints Process, words of the page	https://www.newsguardtech.com/ratings/false-claim-fingerprints-process/	7f09dfc1992be4065e7a514d249403df7d6b8b2dea6c7b1cf1c4f344ed1ad2f8
+process.html	the page as saved	https://www.newsguardtech.com/ratings/false-claim-fingerprints-process/	be4acae46d55ca287a990407c488af27c4c001095398acd28c506bffa45efc4d
+house.txt	House Small Business Committee staff report, September 2024, words	https://smallbusiness.house.gov/UploadedFiles/House_Committee_on_Small_Business_-_CIC_Report_September_2024.pdf	1103d82792a0ec70ac490d1910e284c35e930c31b7202a04299480a879c6de0d
+house.pdf	the report as saved	https://smallbusiness.house.gov/UploadedFiles/House_Committee_on_Small_Business_-_CIC_Report_September_2024.pdf	91e15c0dfb131b832ebaed4d2c4a65f0029dda60ae9df47e9d09d1e9bea02b48
+award.json	USAspending, Air Force award FA864921P1569	https://www.usaspending.gov/award/CONT_AWD_FA864921P1569_9700_-NONE-_-NONE-	1e3afde48edf9704af36975a7b65df6a40ca94b7efba9192244492c8f3379565
+the_nine_searches.tsv	table of this page	tables/the_nine_searches.tsv	fe87c1b04ac0da26e1600e915995e075ffde668a78b52597cb3965e59d1b0859
+the_seven_hashtags.tsv	table of this page	tables/the_seven_hashtags.tsv	73bd69b1b258b6821589d612e9eaf99ecb5c1ec2040a71c770ab9e7cd7888a79
+the_nineteen_examples.tsv	table of this page	tables/the_nineteen_examples.tsv	3071e5fc4d07c42bb232a57b1834ed123523c98634213911c4eac8c6a2990ea0
+the_words.tsv	table of this page	tables/the_words.tsv	48740608370ef82299286c45ce44fc1f7d644ccbbea008cd194d3265820b9769
